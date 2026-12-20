@@ -1,0 +1,77 @@
+# Task-C Multi-V2 v19 candidate. This is an opt-in orientation-only extension
+# over the v18 command/safety profile. It never enables Live or selects MUX.
+# Rollback: use task_c_multi_stage_flexible_level2_ramp9p5_v18.yaml and
+# BRIDGE_TRANSITION_PROFILE_ID=v18_fixed_bridge.
+strategy:
+  type: task_c_multi_live_v2
+  handoff_mode: async_window_v2
+  bridge_admission_mode: flexible_level2
+  runtime_command_profile_id: a0509_ramp9p5_ack_span2_cart300_v1
+
+  bridge_transition_profile_id: v19_preview_orientation_align
+  enable_bridge_preview_orientation_alignment: true
+  bridge_preview_window_steps: 120
+  bridge_preview_consistent_results: 2
+  bridge_preview_orientation_stability_deg: 5.0
+  bridge_preview_max_total_rotation_deg: 45.0
+
+  multi_stage_plan: /absolute/path/to/v19_multi_stage_plan.json
+  runtime_manifest: /absolute/path/to/v19_runtime_support_manifest.json
+  semantic_authority: external_planner
+  successor_runtime_phase_gate: false
+  source_trigger_mode: median_sphere
+
+  handoff_window_steps: 24
+  b_prefix_steps: 15
+  crossfade_steps: 15
+  max_b_result_age_sec: 0.30
+  max_inflight_b_requests: 1
+  adaptive_b_max_splice_index: 8
+  adaptive_b_max_candidates: 6
+
+  flexible_bridge_max_result_age_sec: 0.30
+  flexible_bridge_max_candidates: 64
+  flexible_bridge_max_search_time_s: 0.50
+  flexible_tangent_handle_chord_ratios: [0.0, 0.05, 0.10, 0.20, 0.25]
+  flexible_duration_multipliers: [1.0, 1.25, 1.50]
+  flexible_enable_settle_connector: true
+  flexible_enable_alignment_connector: true
+  flexible_enable_lift_transport_connector: true
+  flexible_enable_generic_safe_connector: false
+  allow_intermediate_release: false
+
+  downstream_control_hz: 30.0
+  downstream_linear_ramp_mm_per_tick: 9.5
+  downstream_cartesian_ramp_mm_per_tick: 10.0
+  downstream_orientation_ramp_deg_per_tick: 1.25
+  bridge_ack_mode: bounded_pipeline
+  bridge_max_ack_lag_steps: 1
+  max_prefix_velocity_mm_s: 300.0
+  bridge_acceleration_limit_mm_s2: 4000.0
+  bridge_jerk_limit_mm_s3: 4000.0
+  bridge_integrated_squared_jerk_limit: 10000000.0
+  max_prefix_acceleration_mm_s2: null
+  max_crossfade_command_acceleration_mm_s2: 4000.0
+  enable_soft_handoff: true
+  enable_endpoint_fallback: true
+
+runtime_contract:
+  inherited_from: v18
+  axis_velocity_hard_limit_mm_s: 285.0
+  acknowledged_command_span_steps: 2
+  max_acknowledged_xyz_axis_span_mm: 9.5
+  ack_safe_axis_speed_envelope_mm_s: 142.5
+  cartesian_velocity_limit_mm_s: 300.0
+  streamer_cartesian_ramp_mm_per_tick: 10.0
+  acceleration_limit_mm_s2: 4000.0
+  jerk_limit_mm_s3: 4000.0
+  orientation_ramp_deg_per_tick: 1.25
+  orientation_overlay_xyz: unchanged
+  orientation_overlay_gripper: unchanged
+  orientation_target: stable_consensus_then_latched
+  crossfade_ack_span_admission: mandatory_before_emission
+  final_streamer_cartesian_clamp: mandatory
+  live_and_mux_authority: external_trial_gate
+  physical_validation_performed: false
+  rollback_transition_profile_id: v18_fixed_bridge
+  rollback_runtime_config: config/realtime/task_c_multi_stage_flexible_level2_ramp9p5_v18.yaml

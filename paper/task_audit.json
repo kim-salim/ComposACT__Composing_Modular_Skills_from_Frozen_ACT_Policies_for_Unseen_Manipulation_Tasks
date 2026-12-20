@@ -1,0 +1,586 @@
+{
+  "T1": {
+    "task_id": "T1",
+    "dataset_root": "external/datasets/a0509_blue_block_t1_throw_away_inthe_container",
+    "dataset_task_description": "Open the White Container throw away the blue block",
+    "semantic_task_description": "Open the White Container throw away the blue block",
+    "episode_count": 30,
+    "total_frames": 36000,
+    "fps": 30,
+    "semantic_artifact": "docs/artifacts/t1_semantic_only_graph_v3_2026-08-23/semantic_graph_v3.json",
+    "phase_support_artifact": "docs/artifacts/t1_semantic_only_graph_v3_2026-08-23/standardized_semantic_phase_trajectories.npz",
+    "checkpoint": "external/checkpoints/act_a0509_blue_block_t1_throw_away_inthe_container_bs32_50k_20260820_2323/050000/pretrained_model",
+    "checkpoint_type": "act",
+    "chunk_size": 100,
+    "n_action_steps": 100,
+    "input_contract": {
+      "observation.state": [
+        13
+      ],
+      "observation.images.front": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.side": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.zed_rgb": [
+        3,
+        376,
+        672
+      ]
+    },
+    "action_shape": [
+      7
+    ],
+    "semantic_segments": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "event_grammar": [
+      "C1",
+      "O1",
+      "C2",
+      "O2"
+    ],
+    "representative_kind": "component median XYZ at each semantic phase",
+    "representative_episode_selected": false,
+    "semantic_robot_executable": false,
+    "semantic_sha256_verified": true,
+    "phase_support_sha256_verified": true
+  },
+  "T2": {
+    "task_id": "T2",
+    "dataset_root": "external/datasets/a0509_blue_block_t2_table",
+    "dataset_task_description": "bring the blue block to black table",
+    "semantic_task_description": "bring the blue block to black table",
+    "episode_count": 31,
+    "total_frames": 27899,
+    "fps": 30,
+    "semantic_artifact": "docs/artifacts/t2_semantic_only_graph_v3_2026-08-23/semantic_graph_v3.json",
+    "phase_support_artifact": "docs/artifacts/t2_semantic_only_graph_v3_2026-08-23/standardized_semantic_phase_trajectories.npz",
+    "checkpoint": "external/checkpoints/act_a0509_blue_block_t2_table_bs32_40k_20260821/040000/pretrained_model",
+    "checkpoint_type": "act",
+    "chunk_size": 100,
+    "n_action_steps": 100,
+    "input_contract": {
+      "observation.state": [
+        13
+      ],
+      "observation.images.front": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.side": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.zed_rgb": [
+        3,
+        376,
+        672
+      ]
+    },
+    "action_shape": [
+      7
+    ],
+    "semantic_segments": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "event_grammar": [
+      "C1",
+      "O1"
+    ],
+    "representative_kind": "component median XYZ at each semantic phase",
+    "representative_episode_selected": false,
+    "semantic_robot_executable": false,
+    "semantic_sha256_verified": true,
+    "phase_support_sha256_verified": true
+  },
+  "T3": {
+    "task_id": "T3",
+    "dataset_root": "external/datasets/a0509_blue_block_t3",
+    "dataset_task_description": "Move the blue block off the black table",
+    "semantic_task_description": "Move the blue block off the black table",
+    "episode_count": 30,
+    "total_frames": 27000,
+    "fps": 30,
+    "semantic_artifact": "docs/artifacts/t3_semantic_only_graph_v3_2026-08-23/semantic_graph_v3.json",
+    "phase_support_artifact": "docs/artifacts/t3_semantic_only_graph_v3_2026-08-23/standardized_semantic_phase_trajectories.npz",
+    "checkpoint": "external/checkpoints/act_a0509_blue_block_t3_bs32_40k_20260822/040000/pretrained_model",
+    "checkpoint_type": "act",
+    "chunk_size": 100,
+    "n_action_steps": 100,
+    "input_contract": {
+      "observation.state": [
+        13
+      ],
+      "observation.images.front": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.side": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.zed_rgb": [
+        3,
+        376,
+        672
+      ]
+    },
+    "action_shape": [
+      7
+    ],
+    "semantic_segments": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "event_grammar": [
+      "C1",
+      "O1"
+    ],
+    "representative_kind": "component median XYZ at each semantic phase",
+    "representative_episode_selected": false,
+    "semantic_robot_executable": false,
+    "semantic_sha256_verified": true,
+    "phase_support_sha256_verified": true
+  },
+  "T4": {
+    "task_id": "T4",
+    "dataset_root": "external/datasets/a0509_blue_block_t4_zyz_positive_b_v1_20260909",
+    "dataset_task_description": "Open the drawer, pick up the blue block, place it inside the drawer, and then close the drawer",
+    "semantic_task_description": "Open the drawer, pick up the blue block, place it inside the drawer, and then close the drawer",
+    "episode_count": 30,
+    "total_frames": 54000,
+    "fps": 30,
+    "semantic_artifact": "docs/artifacts/t4_semantic_only_graph_v3_2026-08-23/semantic_graph_v3.json",
+    "phase_support_artifact": "docs/artifacts/t4_semantic_only_graph_v3_2026-08-23/standardized_semantic_phase_trajectories.npz",
+    "checkpoint": "external/checkpoints/act_a0509_blue_block_t4_zyz_positive_b_v1_bs32_80k_20260909/080000/pretrained_model",
+    "checkpoint_type": "act",
+    "chunk_size": 100,
+    "n_action_steps": 100,
+    "input_contract": {
+      "observation.state": [
+        13
+      ],
+      "observation.images.front": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.side": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.zed_rgb": [
+        3,
+        376,
+        672
+      ]
+    },
+    "action_shape": [
+      7
+    ],
+    "semantic_segments": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "event_grammar": [
+      "C1",
+      "O1",
+      "C2",
+      "O2"
+    ],
+    "representative_kind": "component median XYZ at each semantic phase",
+    "representative_episode_selected": false,
+    "semantic_robot_executable": false,
+    "semantic_sha256_verified": true,
+    "phase_support_sha256_verified": true
+  },
+  "T5": {
+    "task_id": "T5",
+    "dataset_root": "external/datasets/a0509_blue_block_t5_zyz_positive_b_v1_20260909",
+    "dataset_task_description": "Open the drawer, take out the blue block, place it on the black table, and close the drawer.",
+    "semantic_task_description": "Open the drawer, take out the blue block, place it on the black table, and close the drawer.",
+    "episode_count": 30,
+    "total_frames": 54000,
+    "fps": 30,
+    "semantic_artifact": "docs/artifacts/t5_semantic_only_graph_v3_2026-08-24/semantic_graph_v3.json",
+    "phase_support_artifact": "docs/artifacts/t5_semantic_only_graph_v3_2026-08-24/standardized_semantic_phase_trajectories.npz",
+    "checkpoint": "external/checkpoints/act_a0509_blue_block_t5_zyz_positive_b_v1_bs32_80k_20260909/080000/pretrained_model",
+    "checkpoint_type": "act",
+    "chunk_size": 100,
+    "n_action_steps": 100,
+    "input_contract": {
+      "observation.state": [
+        13
+      ],
+      "observation.images.front": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.side": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.zed_rgb": [
+        3,
+        376,
+        672
+      ]
+    },
+    "action_shape": [
+      7
+    ],
+    "semantic_segments": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+    ],
+    "event_grammar": [
+      "C1",
+      "O1",
+      "C2",
+      "O2"
+    ],
+    "representative_kind": "component median XYZ at each semantic phase",
+    "representative_episode_selected": false,
+    "semantic_robot_executable": false,
+    "semantic_sha256_verified": true,
+    "phase_support_sha256_verified": true
+  },
+  "T6": {
+    "task_id": "T6",
+    "dataset_root": "external/datasets/a0509_blue_block_t6",
+    "dataset_task_description": "Stack the blue block on top of the other blue block on the black table.",
+    "semantic_task_description": "Stack the blue block on top of the other blue block on the black table.",
+    "episode_count": 30,
+    "total_frames": 27000,
+    "fps": 30,
+    "semantic_artifact": "docs/artifacts/t6_semantic_only_graph_v3_2026-08-25/semantic_graph_v3.json",
+    "phase_support_artifact": "docs/artifacts/t6_semantic_only_graph_v3_2026-08-25/standardized_semantic_phase_trajectories.npz",
+    "checkpoint": "external/checkpoints/act_a0509_blue_block_t6_bs32_50k_20260824/050000/pretrained_model",
+    "checkpoint_type": "act",
+    "chunk_size": 100,
+    "n_action_steps": 100,
+    "input_contract": {
+      "observation.state": [
+        13
+      ],
+      "observation.images.front": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.side": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.zed_rgb": [
+        3,
+        376,
+        672
+      ]
+    },
+    "action_shape": [
+      7
+    ],
+    "semantic_segments": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "event_grammar": [
+      "C1",
+      "O1"
+    ],
+    "representative_kind": "component median XYZ at each semantic phase",
+    "representative_episode_selected": false,
+    "semantic_robot_executable": false,
+    "semantic_sha256_verified": true,
+    "phase_support_sha256_verified": true
+  },
+  "T7": {
+    "task_id": "T7",
+    "dataset_root": "external/datasets/a0509_blue_block_t7_zyz_positive_b_v1_20260909",
+    "dataset_task_description": "Place the blue block on top of the drawer onto the black table.",
+    "semantic_task_description": "Place the blue block on top of the drawer onto the black table.",
+    "episode_count": 30,
+    "total_frames": 27000,
+    "fps": 30,
+    "semantic_artifact": "docs/artifacts/t7_semantic_only_graph_v3_2026-08-29/semantic_graph_v3.json",
+    "phase_support_artifact": "docs/artifacts/t7_semantic_only_graph_v3_2026-08-29/standardized_semantic_phase_trajectories.npz",
+    "checkpoint": "external/checkpoints/act_a0509_blue_block_t7_zyz_positive_b_v1_bs32_40k_20260909/040000/pretrained_model",
+    "checkpoint_type": "act",
+    "chunk_size": 100,
+    "n_action_steps": 100,
+    "input_contract": {
+      "observation.state": [
+        13
+      ],
+      "observation.images.front": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.side": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.zed_rgb": [
+        3,
+        376,
+        672
+      ]
+    },
+    "action_shape": [
+      7
+    ],
+    "semantic_segments": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "event_grammar": [
+      "C1",
+      "O1"
+    ],
+    "representative_kind": "component median XYZ at each semantic phase",
+    "representative_episode_selected": false,
+    "semantic_robot_executable": false,
+    "semantic_sha256_verified": true,
+    "phase_support_sha256_verified": true
+  },
+  "T8": {
+    "task_id": "T8",
+    "dataset_root": "external/datasets/a0509_blue_block_t8_zyz_positive_b_v1_20260909",
+    "dataset_task_description": "Pick up the blue block on top of the other block and place it on the black table.",
+    "semantic_task_description": "Pick up the blue block on top of the other block and place it on the black table.",
+    "episode_count": 30,
+    "total_frames": 27000,
+    "fps": 30,
+    "semantic_artifact": "docs/artifacts/t8_semantic_only_graph_v3_2026-08-29/semantic_graph_v3.json",
+    "phase_support_artifact": "docs/artifacts/t8_semantic_only_graph_v3_2026-08-29/standardized_semantic_phase_trajectories.npz",
+    "checkpoint": "external/checkpoints/act_a0509_blue_block_t8_zyz_positive_b_v1_bs32_50k_20260909/050000/pretrained_model",
+    "checkpoint_type": "act",
+    "chunk_size": 100,
+    "n_action_steps": 100,
+    "input_contract": {
+      "observation.state": [
+        13
+      ],
+      "observation.images.front": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.side": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.zed_rgb": [
+        3,
+        376,
+        672
+      ]
+    },
+    "action_shape": [
+      7
+    ],
+    "semantic_segments": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "event_grammar": [
+      "C1",
+      "O1"
+    ],
+    "representative_kind": "component median XYZ at each semantic phase",
+    "representative_episode_selected": false,
+    "semantic_robot_executable": false,
+    "semantic_sha256_verified": true,
+    "phase_support_sha256_verified": true
+  },
+  "T9": {
+    "task_id": "T9",
+    "dataset_root": "external/datasets/a0509_blue_block_t9_zyz_positive_b_v1_20260909",
+    "dataset_task_description": "Place the blue block on the black table onto the top of the drawer",
+    "semantic_task_description": "Place the blue block on the black table onto the top of the drawer",
+    "episode_count": 30,
+    "total_frames": 27000,
+    "fps": 30,
+    "semantic_artifact": "docs/artifacts/t9_semantic_only_graph_v3_2026-09-07/semantic_graph_v3.json",
+    "phase_support_artifact": "docs/artifacts/t9_semantic_only_graph_v3_2026-09-07/standardized_semantic_phase_trajectories.npz",
+    "checkpoint": "external/checkpoints/act_a0509_blue_block_t9_zyz_positive_b_v1_bs32_50k_20260909/050000/pretrained_model",
+    "checkpoint_type": "act",
+    "chunk_size": 100,
+    "n_action_steps": 100,
+    "input_contract": {
+      "observation.state": [
+        13
+      ],
+      "observation.images.front": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.side": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.zed_rgb": [
+        3,
+        376,
+        672
+      ]
+    },
+    "action_shape": [
+      7
+    ],
+    "semantic_segments": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "event_grammar": [
+      "C1",
+      "O1"
+    ],
+    "representative_kind": "component median XYZ at each semantic phase",
+    "representative_episode_selected": false,
+    "semantic_robot_executable": false,
+    "semantic_sha256_verified": true,
+    "phase_support_sha256_verified": true
+  },
+  "T10": {
+    "task_id": "T10",
+    "dataset_root": "external/datasets/a0509_blue_block_t10_1_zyz_positive_b_v1_20260914",
+    "dataset_task_description": "Pick up the blue block from the black table and place it on the left floor.",
+    "semantic_task_description": "Pick up the blue block from the black table and place it on the left floor.",
+    "episode_count": 30,
+    "total_frames": 25800,
+    "fps": 30,
+    "semantic_artifact": "docs/artifacts/t10_1_semantic_only_graph_v3_2026-09-14/semantic_graph_v3.json",
+    "phase_support_artifact": "docs/artifacts/t10_1_semantic_only_graph_v3_2026-09-14/standardized_semantic_phase_trajectories.npz",
+    "checkpoint": "external/checkpoints/act_a0509_blue_block_t10_1_zyz_positive_b_v1_bs32_40k_20260914/040000/pretrained_model",
+    "checkpoint_type": "act",
+    "chunk_size": 100,
+    "n_action_steps": 100,
+    "input_contract": {
+      "observation.state": [
+        13
+      ],
+      "observation.images.front": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.side": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.zed_rgb": [
+        3,
+        376,
+        672
+      ]
+    },
+    "action_shape": [
+      7
+    ],
+    "semantic_segments": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "event_grammar": [
+      "C1",
+      "O1"
+    ],
+    "representative_kind": "component median XYZ at each semantic phase",
+    "representative_episode_selected": false,
+    "semantic_robot_executable": false,
+    "semantic_sha256_verified": true,
+    "phase_support_sha256_verified": true
+  },
+  "T11": {
+    "task_id": "T11",
+    "dataset_root": "external/datasets/a0509_blue_block_t11",
+    "dataset_task_description": "Pick up the blue block from the right floor and place it on the black table. (픽 업 더 블루 블록 프럼 더 라이트 플로어 앤 플레이스 잇 온 더 블랙 테이블)",
+    "semantic_task_description": "Pick up the blue block from the right floor and place it on the black table. (픽 업 더 블루 블록 프럼 더 라이트 플로어 앤 플레이스 잇 온 더 블랙 테이블)",
+    "episode_count": 30,
+    "total_frames": 25200,
+    "fps": 30,
+    "semantic_artifact": "docs/artifacts/t11_semantic_only_graph_v3_2026-09-08/semantic_graph_v3.json",
+    "phase_support_artifact": "docs/artifacts/t11_semantic_only_graph_v3_2026-09-08/standardized_semantic_phase_trajectories.npz",
+    "checkpoint": "external/checkpoints/act_a0509_blue_block_t11_bs32_40k_20260908/040000/pretrained_model",
+    "checkpoint_type": "act",
+    "chunk_size": 100,
+    "n_action_steps": 100,
+    "input_contract": {
+      "observation.state": [
+        13
+      ],
+      "observation.images.front": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.side": [
+        3,
+        480,
+        640
+      ],
+      "observation.images.zed_rgb": [
+        3,
+        376,
+        672
+      ]
+    },
+    "action_shape": [
+      7
+    ],
+    "semantic_segments": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "event_grammar": [
+      "C1",
+      "O1"
+    ],
+    "representative_kind": "component median XYZ at each semantic phase",
+    "representative_episode_selected": false,
+    "semantic_robot_executable": false,
+    "semantic_sha256_verified": true,
+    "phase_support_sha256_verified": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "a0509.positive_b_policy_replacement_manifest.v1",
+  "release_id": "a0509_v29_t10_1_zyz_positive_b_replacement_20260914",
+  "recorded_date": "2026-09-14",
+  "source_catalog": "config/interior_policy/a0509_t1_t11_operator_catalog_v5_generic_t5_close_zyz_positive_b.json",
+  "source_registry": "docs/artifacts/t1_t11_52_task_level2_v28_t1_t8_semantic_local_2026-09-12/edge_registry_level2_spatial_v28.json",
+  "output_catalog": "config/interior_policy/a0509_t1_t11_operator_catalog_v6_t10_1_zyz_positive_b.json",
+  "output_root": "docs/artifacts/t1_t11_52_task_level2_v29_t10_1_replacement_2026-09-14",
+  "output_catalog_id": "a0509_t1_t11_semantic_v8_t10_1_zyz_positive_b_20260914",
+  "revalidation_base_name": "edge_registry_level2_spatial_v29_revalidation_base.json",
+  "revalidation_base_composition_id": "a0509_t1_t11_level2_v29_t10_1_revalidation_base_20260914",
+  "semantic_refresh_registry_name": "edge_registry_level2_spatial_v29_semantic_refresh.json",
+  "semantic_refresh_composition_id": "a0509_t1_t11_level2_v29_t10_1_semantic_refresh_20260914",
+  "final_registry_name": "edge_registry_level2_spatial_v29.json",
+  "final_composition_id": "a0509_t1_t11_level2_v29_t10_1_replacement_20260914",
+  "replacements": {
+    "T10": {
+      "old_dataset": "external/datasets/a0509_blue_block_t10_zyz_positive_b_v1_20260909",
+      "old_checkpoint": "external/checkpoints/act_a0509_blue_block_t10_zyz_positive_b_v1_bs32_40k_20260909/040000/pretrained_model",
+      "dataset_root": "external/datasets/a0509_blue_block_t10_1_zyz_positive_b_v1_20260914",
+      "canonicalization_sha256": "75b548f36873ed341851b01d5bd1c2ea2de2c1b4e549e78fbb058f308e27b4c5",
+      "dataset_parquet_sha256": {
+        "data/chunk-000/file-000.parquet": "a5f4d3cb2034cdc46983eb9172688d66e0d0418028202f8d1bfa87edc3fbcebd",
+        "data/chunk-000/file-001.parquet": "5c88ccfc466deefe06e4a70ac4fafa1257ff9917de9fbeb4f77ea8036eab57f8"
+      },
+      "checkpoint": "external/checkpoints/act_a0509_blue_block_t10_1_zyz_positive_b_v1_bs32_40k_20260914/040000/pretrained_model",
+      "model_sha256": "756f1cea2abf8f7ebf5a908cc0d4aa5740467b167f7935f9cce2bf928fd4b394",
+      "semantic_artifact": "docs/artifacts/t10_1_semantic_only_graph_v3_2026-09-14/semantic_graph_v3.json",
+      "phase_support_artifact": "docs/artifacts/t10_1_semantic_only_graph_v3_2026-09-14/standardized_semantic_phase_trajectories.npz",
+      "task_description_aliases": [
+        "Pick up the blue block from the black table and place it on the left floor ."
+      ],
+      "training_steps": 40000,
+      "batch_size": 32
+    }
+  }
+}

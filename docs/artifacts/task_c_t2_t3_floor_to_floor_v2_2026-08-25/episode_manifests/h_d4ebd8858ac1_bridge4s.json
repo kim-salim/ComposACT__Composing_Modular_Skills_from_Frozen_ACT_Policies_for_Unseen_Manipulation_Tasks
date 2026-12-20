@@ -1,0 +1,103 @@
+{
+  "bridge": {
+    "duration_s": 4.0,
+    "nominal_length_mm": 293.6150608296997,
+    "transport_floor_mm": 400.0
+  },
+  "composition_id": "t2_source_floor_to_t3_destination_floor",
+  "generation": {
+    "boundary_condition_diversity": true,
+    "bridge_algorithm": "cubic_bezier_fixed",
+    "method": "normalized_farthest_point"
+  },
+  "handoff_id": "h_d4ebd8858ac1_bridge4s",
+  "schema_version": "a0509.task_c_handoff_episode.v2",
+  "source": {
+    "approach_frames": 3,
+    "commit_radius_mm": 20.0,
+    "commit_stable_frames": 3,
+    "direction_cosine_minimum": 0.7,
+    "nominal_pose": {
+      "orientation_quat_xyzw": [
+        5.466496379393058e-05,
+        0.9787945822920865,
+        0.0005340182580149695,
+        0.20484354398394355
+      ],
+      "position_mm": [
+        392.4236755371094,
+        110.47205352783203,
+        509.5412292480469
+      ]
+    },
+    "nominal_velocity_mm_s": [
+      -0.10493599535832716,
+      -76.9935429354389,
+      10.84170345272392
+    ],
+    "phase": 0.5,
+    "prearm_radius_mm": 40.0,
+    "segment": "S2",
+    "semantic": {
+      "contact_mode": "free_transport_assumed",
+      "entry_preconditions": [
+        "blue_block=held",
+        "gripper=closed",
+        "held_object=blue_block"
+      ],
+      "gripper_state": "closed",
+      "held_object": "blue_block",
+      "semantic_state": "lift_transport_and_align_blue_block_to_black_table"
+    },
+    "support_episode": 27,
+    "support_frame": 428,
+    "support_orientation_radius_deg": 10.0,
+    "support_radius_mm": 60.0,
+    "task": "t2"
+  },
+  "successor": {
+    "nominal_pose": {
+      "orientation_quat_xyzw": [
+        0.00014944495146927987,
+        0.9659230575661659,
+        0.0004683519517375337,
+        0.2588289110101214
+      ],
+      "position_mm": [
+        353.9667053222656,
+        -168.24063110351562,
+        456.3097229003906
+      ]
+    },
+    "nominal_velocity_mm_s": [
+      -13.587701955397948,
+      -34.09606554986113,
+      -31.92412842922299
+    ],
+    "phase": 0.6000000000000001,
+    "segment": "S2",
+    "semantic": {
+      "contact_mode": "free_transport_assumed",
+      "entry_preconditions": [
+        "blue_block=held",
+        "gripper=closed",
+        "held_object=blue_block"
+      ],
+      "gripper_state": "closed",
+      "held_object": "blue_block",
+      "semantic_state": "lift_transport_and_align_blue_block_off_black_table"
+    },
+    "support_episode": 8,
+    "support_frame": 429,
+    "support_orientation_radius_deg": 10.0,
+    "support_radius_mm": 60.0,
+    "task": "t3"
+  },
+  "validation": {
+    "collision_checked": false,
+    "dry_run_only": true,
+    "hard_filter_passed": true,
+    "ik_checked": false,
+    "robot_executable": false
+  }
+}

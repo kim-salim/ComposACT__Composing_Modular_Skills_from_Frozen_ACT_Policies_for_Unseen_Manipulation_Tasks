@@ -1,0 +1,3335 @@
+{
+  "bridge": {
+    "ack_span_steps": 2,
+    "bridge_algorithm": "reference_guided_c2_v1",
+    "bridge_mode": "flexible_level2",
+    "candidate_diagnostics": {
+      "actual_reference_start_error_mm": 0.0,
+      "collision_checked": false,
+      "curvature_p95_moving_per_mm": 0.025580610825398604,
+      "duration_s": 4.0,
+      "entry_fraction": 0.18,
+      "exit_fraction": 0.82,
+      "future_join_lookahead_fraction": null,
+      "generator_type": "reference_deformation",
+      "hard_rejection_reasons": [],
+      "ik_checked": false,
+      "max_acceleration_mm_s2": 125.04202349317457,
+      "max_ack_span_axis_step_mm": 6.503448753594114,
+      "max_ack_span_orientation_step_deg": 0.360247915340418,
+      "max_command_acceleration_mm_s2": 123.55384647428056,
+      "max_command_jerk_mm_s3": 1838.4286388145104,
+      "max_curvature_per_mm": 0.026535192226667472,
+      "max_curvature_u": 0.1875,
+      "max_jerk_mm_s3": 45.04553419568844,
+      "max_normal_acceleration_mm_s2": 93.13677809093663,
+      "max_orientation_step_deg": 0.1801239576705833,
+      "max_position_axis_step_mm": 3.2991886872121086,
+      "max_velocity_mm_s": 103.87247289306785,
+      "minimum_position_z_mm": 428.1651611328125,
+      "ood_score": 0.0,
+      "reference_projection_fraction": null,
+      "reference_rms_error_mm": 0.0,
+      "score": 0.21844559882387737,
+      "self_intersection_checked": true,
+      "source_tangent_angle_deg": 0.0,
+      "speed_at_max_curvature_mm_s": 58.60512105936404,
+      "tangent_handle_chord_ratio": 0.0
+    },
+    "candidate_generator_type": "reference_deformation",
+    "collision_checked": false,
+    "duration_s": 4.0,
+    "generation_latency_ms": 34.25783524289727,
+    "gripper_target": 1.0,
+    "handoff_window_start_index": 96,
+    "ik_checked": false,
+    "integrated_squared_jerk": 8116.400603899743,
+    "length_mm": 323.7367546234721,
+    "max_acceleration_mm_s2": 125.04202349317457,
+    "max_ack_span_axis_step_mm": 6.503448753594114,
+    "max_ack_span_orientation_step_deg": 0.360247915340418,
+    "max_axis_step_mm": 3.2991886872121086,
+    "max_axis_velocity_mm_s": 100.40953521511955,
+    "max_jerk_mm_s3": 45.04553419568844,
+    "max_orientation_step_deg": 0.1801239576705833,
+    "max_velocity_mm_s": 103.87247289306785,
+    "maximum_endpoint_speed_adjustment_mm_s": null,
+    "minimum_position_z_mm": 428.1651611328125,
+    "minimum_tangent_handle_chord_ratio": 0.0,
+    "selected_candidate_score": 0.21844559882387737,
+    "source_endpoint_speed_adjustment_mm_s": 0.0,
+    "steps": 120,
+    "successor_endpoint_speed_adjustment_mm_s": 0.0,
+    "transport_floor_mm": null,
+    "workspace_min_limit_enabled": [
+      true,
+      true,
+      false
+    ]
+  },
+  "bridge_admission_mode": "flexible_level2",
+  "checkpoint_b": "external/checkpoints/act_a0509_blue_block_t9_zyz_positive_b_v1_bs32_50k_20260909/050000/pretrained_model",
+  "commands": [
+    {
+      "action": [
+        392.6508776028429,
+        6.270101582122724,
+        434.04863937080586,
+        0.08875909937455617,
+        160.51214126424324,
+        0.10872393248126855,
+        1.0
+      ],
+      "bridge_index": 0,
+      "bridge_progress": 0.008333333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.10532420128583908,
+      "timestamp_s": 2419354.780866919
+    },
+    {
+      "action": [
+        391.886494108536,
+        6.156818221816757,
+        437.25289943718786,
+        0.08883737270352299,
+        160.5116874882457,
+        0.10880829959208427,
+        1.0
+      ],
+      "bridge_index": 1,
+      "bridge_progress": 0.016666666666666666,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.0642780214548111,
+      "timestamp_s": 2419354.814273108
+    },
+    {
+      "action": [
+        391.2020239559141,
+        5.9870951724547385,
+        440.3632254113711,
+        0.08904638392928632,
+        160.51047567519214,
+        0.10903358435743371,
+        1.0
+      ],
+      "bridge_index": 2,
+      "bridge_progress": 0.025,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.02087978646159172,
+      "timestamp_s": 2419354.84766587
+    },
+    {
+      "action": [
+        390.5964257634989,
+        5.761774953797245,
+        443.3806118219862,
+        0.0894465558718025,
+        160.5081551094944,
+        0.1094649195269426,
+        1.0
+      ],
+      "bridge_index": 3,
+      "bridge_progress": 0.03333333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.18676789477467537,
+      "timestamp_s": 2419354.881229281
+    },
+    {
+      "action": [
+        390.0686581498125,
+        5.481700085604847,
+        446.3060531976642,
+        0.09009492546309161,
+        160.5043940544756,
+        0.11016379732549808,
+        1.0
+      ],
+      "bridge_index": 4,
+      "bridge_progress": 0.041666666666666664,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.19463803619146347,
+      "timestamp_s": 2419354.914786701
+    },
+    {
+      "action": [
+        389.61767973337663,
+        5.1477130876381185,
+        449.1405440670359,
+        0.09104512886997895,
+        160.4988794186463,
+        0.1111880592081036,
+        1.0
+      ],
+      "bridge_index": 5,
+      "bridge_progress": 0.05,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.19856402650475502,
+      "timestamp_s": 2419354.948348408
+    },
+    {
+      "action": [
+        389.24244913271343,
+        4.76065647965764,
+        451.8850789587324,
+        0.0923473752134214,
+        160.49131642186325,
+        0.11259187423775074,
+        1.0
+      ],
+      "bridge_index": 6,
+      "bridge_progress": 0.058333333333333334,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.19252672791481018,
+      "timestamp_s": 2419354.981907828
+    },
+    {
+      "action": [
+        388.9419249663447,
+        4.321372781423984,
+        454.54065240138453,
+        0.09404841264480979,
+        160.48142826141063,
+        0.11442570983879818,
+        1.0
+      ],
+      "bridge_index": 7,
+      "bridge_progress": 0.06666666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.18297182396054268,
+      "timestamp_s": 2419355.015458027
+    },
+    {
+      "action": [
+        388.7150658527924,
+        3.8307045126977237,
+        457.1082589236232,
+        0.09619149029259688,
+        160.46895577803863,
+        0.11673629843301114,
+        1.0
+      ],
+      "bridge_index": 8,
+      "bridge_progress": 0.075,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.054315198212862015,
+      "timestamp_s": 2419355.048854541
+    },
+    {
+      "action": [
+        388.5608304105785,
+        3.2894941932394355,
+        459.58889305407934,
+        0.09881631934536017,
+        160.45365712199379,
+        0.11956660321786217,
+        1.0
+      ],
+      "bridge_index": 9,
+      "bridge_progress": 0.08333333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.19229482859373093,
+      "timestamp_s": 2419355.082410453
+    },
+    {
+      "action": [
+        388.47817725822495,
+        2.698584342809697,
+        461.983549321384,
+        0.10195903628508063,
+        160.43530741907037,
+        0.12295578609615632,
+        1.0
+      ],
+      "bridge_index": 10,
+      "bridge_progress": 0.09166666666666666,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.21058181300759315,
+      "timestamp_s": 2419355.115971439
+    },
+    {
+      "action": [
+        388.46606501425373,
+        2.058817481169079,
+        464.293222254168,
+        0.10565217102259794,
+        160.4136984367134,
+        0.1269391805033706,
+        1.0
+      ],
+      "bridge_index": 11,
+      "bridge_progress": 0.1,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.1994352787733078,
+      "timestamp_s": 2419355.149532026
+    },
+    {
+      "action": [
+        388.52345229718657,
+        1.3710361280781582,
+        466.5189063810622,
+        0.10992462241387102,
+        160.38863825019644,
+        0.13154827160823857,
+        1.0
+      ],
+      "bridge_index": 12,
+      "bridge_progress": 0.10833333333333334,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.20263902842998505,
+      "timestamp_s": 2419355.183095984
+    },
+    {
+      "action": [
+        388.64929772554575,
+        0.6360828032975117,
+        468.66159623069757,
+        0.11480164335040399,
+        160.35995090889756,
+        0.13681068607530733,
+        1.0
+      ],
+      "bridge_index": 13,
+      "bridge_progress": 0.11666666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.3504711203277111,
+      "timestamp_s": 2419355.216656673
+    },
+    {
+      "action": [
+        388.842559917853,
+        -0.14519997341228663,
+        470.7222863317052,
+        0.12030483731857089,
+        160.32747610269388,
+        0.1427501932821258,
+        1.0
+      ],
+      "bridge_index": 14,
+      "bridge_progress": 0.125,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2122689038515091,
+      "timestamp_s": 2419355.250223286
+    },
+    {
+      "action": [
+        389.1021974926303,
+        -0.9719696822906637,
+        472.70197121271593,
+        0.12645216801610104,
+        160.29106882848882,
+        0.14938671957588667,
+        1.0
+      ],
+      "bridge_index": 15,
+      "bridge_progress": 0.13333333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2414812333881855,
+      "timestamp_s": 2419355.283793475
+    },
+    {
+      "action": [
+        389.42716906839956,
+        -1.8433838035770422,
+        474.60164540236065,
+        0.13325798329617555,
+        160.25059905688684,
+        0.15673637683818242,
+        1.0
+      ],
+      "bridge_index": 16,
+      "bridge_progress": 0.14166666666666666,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.05415687337517738,
+      "timestamp_s": 2419355.317190561
+    },
+    {
+      "action": [
+        389.81643326368265,
+        -2.7585998175108495,
+        476.42230342926985,
+        0.1407330543901253,
+        160.20595139902537,
+        0.16481150630716002,
+        1.0
+      ],
+      "bridge_index": 17,
+      "bridge_progress": 0.15,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2219448797404766,
+      "timestamp_s": 2419355.350757398
+    },
+    {
+      "action": [
+        390.2689486970017,
+        -3.7167752043315065,
+        478.1649398220753,
+        0.14888463103829963,
+        160.15702477356828,
+        0.17362073828448388,
+        1.0
+      ],
+      "bridge_index": 18,
+      "bridge_progress": 0.15833333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22987881675362587,
+      "timestamp_s": 2419355.38433229
+    },
+    {
+      "action": [
+        390.78367398687857,
+        -4.7170674442784435,
+        479.8305491094075,
+        0.15771651284109112,
+        160.10373207386715,
+        0.18316906803880784,
+        1.0
+      ],
+      "bridge_index": 19,
+      "bridge_progress": 0.16666666666666666,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22238772362470627,
+      "timestamp_s": 2419355.417903932
+    },
+    {
+      "action": [
+        391.35956775183513,
+        -5.758634017591082,
+        481.4201258198972,
+        0.167229136833555,
+        160.04599983528826,
+        0.19345794790726245,
+        1.0
+      ],
+      "bridge_index": 20,
+      "bridge_progress": 0.175,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2187131904065609,
+      "timestamp_s": 2419355.451468416
+    },
+    {
+      "action": [
+        391.9955886103933,
+        -6.840632404508845,
+        482.9346644821756,
+        0.17741968099159067,
+        159.98376790270288,
+        0.20448539530318044,
+        1.0
+      ],
+      "bridge_index": 21,
+      "bridge_progress": 0.18333333333333332,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22574979811906815,
+      "timestamp_s": 2419355.485037317
+    },
+    {
+      "action": [
+        392.6906951810752,
+        -7.962220085271166,
+        484.3751596248736,
+        0.18828218309957379,
+        159.91698909813456,
+        0.2162461160589828,
+        1.0
+      ],
+      "bridge_index": 22,
+      "bridge_progress": 0.19166666666666668,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.05037104710936546,
+      "timestamp_s": 2419355.518433376
+    },
+    {
+      "action": [
+        393.44384608240273,
+        -9.122554540117463,
+        485.74260577662216,
+        0.19980767415498235,
+        159.84562888855615,
+        0.2287316422790866,
+        1.0
+      ],
+      "bridge_index": 23,
+      "bridge_progress": 0.2,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.23649120703339577,
+      "timestamp_s": 2419355.552012611
+    },
+    {
+      "action": [
+        394.2539999328976,
+        -10.320793249287158,
+        487.0379974660518,
+        0.21198432525409316,
+        159.76966505382438,
+        0.24193048364827519,
+        1.0
+      ],
+      "bridge_index": 24,
+      "bridge_progress": 0.20833333333333334,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.21889805793762207,
+      "timestamp_s": 2419355.585576864
+    },
+    {
+      "action": [
+        395.12011535108206,
+        -11.556093693019681,
+        488.26232922179406,
+        0.2247976067050672,
+        159.68908735473963,
+        0.2558282909398031,
+        1.0
+      ],
+      "bridge_index": 25,
+      "bridge_progress": 0.21666666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22228574380278587,
+      "timestamp_s": 2419355.619145082
+    },
+    {
+      "action": [
+        396.04115095547786,
+        -12.827613351554456,
+        489.4165955724795,
+        0.23823045794338782,
+        159.60389720121648,
+        0.270408030300473,
+        1.0
+      ],
+      "bridge_index": 26,
+      "bridge_progress": 0.225,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22245291620492935,
+      "timestamp_s": 2419355.652714948
+    },
+    {
+      "action": [
+        397.01606536460685,
+        -14.13450970513091,
+        490.50179104673884,
+        0.25226346669160193,
+        159.51410732054848,
+        0.28565016675352695,
+        1.0
+      ],
+      "bridge_index": 27,
+      "bridge_progress": 0.23333333333333334,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.21645287051796913,
+      "timestamp_s": 2419355.686282545
+    },
+    {
+      "action": [
+        398.04381719699126,
+        -15.47594023398846,
+        491.51891017320355,
+        0.2668750557030819,
+        159.4197414257507,
+        0.3015328552604899,
+        1.0
+      ],
+      "bridge_index": 28,
+      "bridge_progress": 0.24166666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.052481889724731445,
+      "timestamp_s": 2419355.719678494
+    },
+    {
+      "action": [
+        399.1233650711528,
+        -16.85106241836654,
+        492.4689474805042,
+        0.2820416753640984,
+        159.3208338839622,
+        0.3180321376160862,
+        1.0
+      ],
+      "bridge_index": 29,
+      "bridge_progress": 0.25,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22586015984416008,
+      "timestamp_s": 2419355.753246823
+    },
+    {
+      "action": [
+        400.25366760561354,
+        -18.259033738504577,
+        493.3528974972719,
+        0.29773800039490084,
+        159.2174293848896,
+        0.3351221434183742,
+        1.0
+      ],
+      "bridge_index": 30,
+      "bridge_progress": 0.25833333333333336,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22174092009663582,
+      "timestamp_s": 2419355.78682265
+    },
+    {
+      "action": [
+        401.4336834188954,
+        -19.699011674641987,
+        494.1717547521375,
+        0.3139371288920927,
+        159.10958260927495,
+        0.3527752933565296,
+        1.0
+      ],
+      "bridge_index": 31,
+      "bridge_progress": 0.26666666666666666,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22448087111115456,
+      "timestamp_s": 2419355.82039346
+    },
+    {
+      "action": [
+        402.6623711295202,
+        -21.170153707018198,
+        494.9265137737317,
+        0.3306107819828128,
+        158.99735789736926,
+        0.3709625030884922,
+        1.0
+      ],
+      "bridge_index": 32,
+      "bridge_progress": 0.275,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22329622879624367,
+      "timestamp_s": 2419355.853968834
+    },
+    {
+      "action": [
+        403.9386893560099,
+        -22.671617315872627,
+        495.6181690906857,
+        0.3477295024215721,
+        158.88082891739467,
+        0.38965338603944133,
+        1.0
+      ],
+      "bridge_index": 33,
+      "bridge_progress": 0.2833333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.21855486556887627,
+      "timestamp_s": 2419355.887545365
+    },
+    {
+      "action": [
+        405.2615967168865,
+        -24.202559981444725,
+        496.2477152316303,
+        0.36526285054142704,
+        158.76007833397944,
+        0.4088164535347403,
+        1.0
+      ],
+      "bridge_index": 34,
+      "bridge_progress": 0.2916666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22259214892983437,
+      "timestamp_s": 2419355.92111659
+    },
+    {
+      "action": [
+        406.630051830672,
+        -25.762139183973886,
+        496.8161467251965,
+        0.3831795960769284,
+        158.63519747655025,
+        0.42841931078564244,
+        1.0
+      ],
+      "bridge_index": 35,
+      "bridge_progress": 0.3,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2248692326247692,
+      "timestamp_s": 2419355.954686862
+    },
+    {
+      "action": [
+        408.04301331588846,
+        -27.34951240369956,
+        497.3244581000155,
+        0.4014479044968198,
+        158.50628600766726,
+        0.4484288473670688,
+        1.0
+      ],
+      "bridge_index": 36,
+      "bridge_progress": 0.30833333333333335,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.052823685109615326,
+      "timestamp_s": 2419355.988082939
+    },
+    {
+      "action": [
+        409.49943979105745,
+        -28.963837120861143,
+        497.77364388471767,
+        0.42003551662091354,
+        158.3734515912907,
+        0.46881142096356143,
+        1.0
+      ],
+      "bridge_index": 37,
+      "bridge_progress": 0.31666666666666665,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22505410015583038,
+      "timestamp_s": 2419356.021653813
+    },
+    {
+      "action": [
+        410.99828987470124,
+        -30.604270815698097,
+        498.1646986079344,
+        0.4389099204413469,
+        158.2368095609669,
+        0.4895330333048378,
+        1.0
+      ],
+      "bridge_index": 38,
+      "bridge_progress": 0.325,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22331532090902328,
+      "timestamp_s": 2419356.055228361
+    },
+    {
+      "action": [
+        412.53852218534155,
+        -32.26997096844981,
+        498.49861679829615,
+        0.45803851422047615,
+        158.09648258792416,
+        0.5105594973652501,
+        1.0
+      ],
+      "bridge_index": 39,
+      "bridge_progress": 0.3333333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.21150009706616402,
+      "timestamp_s": 2419356.08879568
+    },
+    {
+      "action": [
+        414.1190953415003,
+        -33.96009505935574,
+        498.7763929844342,
+        0.47738876009364617,
+        157.95260034907156,
+        0.5318565950568654,
+        1.0
+      ],
+      "bridge_index": 40,
+      "bridge_progress": 0.3416666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2232133410871029,
+      "timestamp_s": 2419356.122367407
+    },
+    {
+      "action": [
+        415.73896796169976,
+        -35.67380056865528,
+        498.99902169497943,
+        0.49692832756022653,
+        157.80529919489356,
+        0.5533902248016034,
+        1.0
+      ],
+      "bridge_index": 41,
+      "bridge_progress": 0.35,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2378229983150959,
+      "timestamp_s": 2419356.155936986
+    },
+    {
+      "action": [
+        417.39709866446145,
+        -37.41024497658789,
+        499.1674974585626,
+        0.5166252263990714,
+        157.65472181723575,
+        0.5751265385203226,
+        1.0
+      ],
+      "bridge_index": 42,
+      "bridge_progress": 0.35833333333333334,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.21741585806012154,
+      "timestamp_s": 2419356.189501898
+    },
+    {
+      "action": [
+        419.0924460683075,
+        -39.16858576339295,
+        499.2828148038149,
+        0.5364479286911035,
+        157.50101691697887,
+        0.5970320677238021,
+        1.0
+      ],
+      "bridge_index": 43,
+      "bridge_progress": 0.36666666666666664,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.05076872184872627,
+      "timestamp_s": 2419356.222898375
+    },
+    {
+      "action": [
+        420.8239687917601,
+        -40.94798040930994,
+        499.34596825936717,
+        0.5563654797713298,
+        157.34433887159898,
+        0.6190738385303121,
+        1.0
+      ],
+      "bridge_index": 44,
+      "bridge_progress": 0.375,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2274252474308014,
+      "timestamp_s": 2419356.256470648
+    },
+    {
+      "action": [
+        422.59062545334086,
+        -42.74758639457825,
+        499.3579523538504,
+        0.5763475980629948,
+        157.18484740261374,
+        0.6412194755639007,
+        1.0
+      ],
+      "bridge_index": 45,
+      "bridge_progress": 0.38333333333333336,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2223411574959755,
+      "timestamp_s": 2419356.290044171
+    },
+    {
+      "action": [
+        424.39137467157167,
+        -44.5665611994373,
+        499.31976161589506,
+        0.5963647638652958,
+        157.02270724291532,
+        0.6634372948081477,
+        1.0
+      ],
+      "bridge_index": 46,
+      "bridge_progress": 0.39166666666666666,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2242783084511757,
+      "timestamp_s": 2419356.323616063
+    },
+    {
+      "action": [
+        426.2251750649747,
+        -46.40406230412654,
+        499.23239057413264,
+        0.6163882972737724,
+        156.85808780399125,
+        0.685696385596259,
+        1.0
+      ],
+      "bridge_index": 47,
+      "bridge_progress": 0.4,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22439798340201378,
+      "timestamp_s": 2419356.357187316
+    },
+    {
+      "action": [
+        428.09098525207173,
+        -48.25924718888537,
+        499.0968337571937,
+        0.636390425508921,
+        156.69116284303735,
+        0.7079666820154102,
+        1.0
+      ],
+      "bridge_index": 48,
+      "bridge_progress": 0.4083333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.21934323012828827,
+      "timestamp_s": 2419356.390753394
+    },
+    {
+      "action": [
+        429.9877638513847,
+        -50.131273333953224,
+        498.9140856937093,
+        0.6563443400093547,
+        156.5221101299655,
+        0.7302190240849882,
+        1.0
+      ],
+      "bridge_index": 49,
+      "bridge_progress": 0.4166666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.04990817978978157,
+      "timestamp_s": 2419356.424150156
+    },
+    {
+      "action": [
+        431.91446948143584,
+        -52.01929821956952,
+        498.6851409123105,
+        0.6762242437186501,
+        156.35111111431064,
+        0.7524252091392043,
+        1.0
+      ],
+      "bridge_index": 50,
+      "bridge_progress": 0.425,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22468483075499535,
+      "timestamp_s": 2419356.457718872
+    },
+    {
+      "action": [
+        433.87006076074675,
+        -53.92247932597372,
+        498.4109939416281,
+        0.6960053890502707,
+        156.17835059204285,
+        0.7745580339021672,
+        1.0
+      ],
+      "bridge_index": 51,
+      "bridge_progress": 0.43333333333333335,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.21890690550208092,
+      "timestamp_s": 2419356.491294773
+    },
+    {
+      "action": [
+        435.8534963078395,
+        -55.83997413340521,
+        498.092639310293,
+        0.715664107063418,
+        156.00401637228885,
+        0.7965913277901109,
+        1.0
+      ],
+      "bridge_index": 52,
+      "bridge_progress": 0.44166666666666665,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2202959731221199,
+      "timestamp_s": 2419356.52486436
+    },
+    {
+      "action": [
+        437.86373474123616,
+        -57.770940122103426,
+        497.73107154693633,
+        0.7351778284156296,
+        155.8282989439696,
+        0.8184999780096973,
+        1.0
+      ],
+      "bridge_index": 53,
+      "bridge_progress": 0.45,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22284220904111862,
+      "timestamp_s": 2419356.558438928
+    },
+    {
+      "action": [
+        439.89973467945833,
+        -59.71453477230777,
+        497.3272851801886,
+        0.7545250966837784,
+        155.6513911423605,
+        0.840259947046178,
+        1.0
+      ],
+      "bridge_index": 54,
+      "bridge_progress": 0.4583333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.21963007748126984,
+      "timestamp_s": 2419356.592029709
+    },
+    {
+      "action": [
+        441.9604547410282,
+        -61.66991556425772,
+        496.882274738681,
+        0.773685574658856,
+        155.4734878155786,
+        0.861848283149925,
+        1.0
+      ],
+      "bridge_index": 55,
+      "bridge_progress": 0.4666666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22309180349111557,
+      "timestamp_s": 2419356.625598055
+    },
+    {
+      "action": [
+        444.0448535444677,
+        -63.63623997819266,
+        496.39703475104454,
+        0.7926400442272836,
+        155.29478549100565,
+        0.8832431244357792,
+        1.0
+      ],
+      "bridge_index": 56,
+      "bridge_progress": 0.475,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.05224999040365219,
+      "timestamp_s": 2419356.65899491
+    },
+    {
+      "action": [
+        446.15188970829854,
+        -65.61266549435202,
+        495.8725597459098,
+        0.811370400448908,
+        155.1154820416509,
+        0.9044236972089266,
+        1.0
+      ],
+      "bridge_index": 57,
+      "bridge_progress": 0.48333333333333334,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22576795890927315,
+      "timestamp_s": 2419356.692566932
+    },
+    {
+      "action": [
+        448.280521851043,
+        -67.59834959297523,
+        495.30984425190815,
+        0.8298596404349894,
+        154.93577635246163,
+        0.9253703091217176,
+        1.0
+      ],
+      "bridge_index": 58,
+      "bridge_progress": 0.49166666666666664,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22097211331129074,
+      "timestamp_s": 2419356.726141408
+    },
+    {
+      "action": [
+        450.42970859122295,
+        -69.59244975430173,
+        494.7098827976704,
+        0.848091847614711,
+        154.7558679865869,
+        0.9460643377530573,
+        1.0
+      ],
+      "bridge_index": 59,
+      "bridge_progress": 0.5,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2204161137342453,
+      "timestamp_s": 2419356.759712311
+    },
+    {
+      "action": [
+        452.5984085473602,
+        -71.5941234585709,
+        494.0736699118273,
+        0.8660521719605754,
+        154.57595685159959,
+        0.9664882151829772,
+        1.0
+      ],
+      "bridge_index": 60,
+      "bridge_progress": 0.5083333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2228892408311367,
+      "timestamp_s": 2419356.793284001
+    },
+    {
+      "action": [
+        454.78558033797674,
+        -73.60252818602224,
+        493.4022001230098,
+        0.8837268067211994,
+        154.3962428656837,
+        0.9866254091120368,
+        1.0
+      ],
+      "bridge_index": 61,
+      "bridge_progress": 0.5166666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.21767616271972656,
+      "timestamp_s": 2419356.826856098
+    },
+    {
+      "action": [
+        456.9901825815944,
+        -75.61682141689509,
+        492.696467959849,
+        0.901102962183387,
+        154.21692562379187,
+        1.006460401049992,
+        1.0
+      ],
+      "bridge_index": 62,
+      "bridge_progress": 0.525,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.050934962928295135,
+      "timestamp_s": 2419356.860252658
+    },
+    {
+      "action": [
+        459.2111738967353,
+        -77.63616063142894,
+        491.9574679509757,
+        0.9181688369589267,
+        154.0382040637774,
+        1.02597866207077,
+        1.0
+      ],
+      "bridge_index": 63,
+      "bridge_progress": 0.5333333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22562872618436813,
+      "timestamp_s": 2419356.893819505
+    },
+    {
+      "action": [
+        461.4475129019214,
+        -79.65970330986318,
+        491.18619462502073,
+        0.934913587261434,
+        153.86027613250647,
+        1.045166626599979,
+        1.0
+      ],
+      "bridge_index": 64,
+      "bridge_progress": 0.5416666666666666,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22429600358009338,
+      "timestamp_s": 2419356.927389695
+    },
+    {
+      "action": [
+        463.69815821567454,
+        -81.68660693243729,
+        490.38364251061523,
+        0.9513272946084328,
+        153.68333845195488,
+        1.0640116646720799,
+        1.0
+      ],
+      "bridge_index": 65,
+      "bridge_progress": 0.55,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2222219482064247,
+      "timestamp_s": 2419356.96096144
+    },
+    {
+      "action": [
+        465.96206845651653,
+        -83.71602897939059,
+        489.55080613639007,
+        0.9674009323537689,
+        153.5075859852936,
+        1.0825020530627114,
+        1.0
+      ],
+      "bridge_index": 66,
+      "bridge_progress": 0.5583333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2196580171585083,
+      "timestamp_s": 2419356.994536739
+    },
+    {
+      "action": [
+        468.2382022429695,
+        -85.74712693096257,
+        488.688680030976,
+        0.9831263314241596,
+        153.33321170296585,
+        1.1006269456710243,
+        1.0
+      ],
+      "bridge_index": 67,
+      "bridge_progress": 0.5666666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22635189816355705,
+      "timestamp_s": 2419357.028107511
+    },
+    {
+      "action": [
+        470.5255181935554,
+        -87.77905826739266,
+        487.7982587230042,
+        0.998496145603923,
+        153.16040624876095,
+        1.1183763434964078,
+        1.0
+      ],
+      "bridge_index": 68,
+      "bridge_progress": 0.575,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22179586812853813,
+      "timestamp_s": 2419357.061679273
+    },
+    {
+      "action": [
+        472.8229749267962,
+        -89.8109804689203,
+        486.88053674110546,
+        1.0135038166827997,
+        152.98935760588745,
+        1.1357410645247796,
+        1.0
+      ],
+      "bridge_index": 69,
+      "bridge_progress": 0.5833333333333334,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.050147995352745056,
+      "timestamp_s": 2419357.095076379
+    },
+    {
+      "action": [
+        475.1295310612136,
+        -91.84205101578485,
+        485.9365086139107,
+        1.028143539753529,
+        152.82025076304728,
+        1.1527127138107858,
+        1.0
+      ],
+      "bridge_index": 70,
+      "bridge_progress": 0.5916666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2262587659060955,
+      "timestamp_s": 2419357.128644326
+    },
+    {
+      "action": [
+        477.44414521532974,
+        -93.8714273882258,
+        484.9671688700509,
+        1.042410228918584,
+        152.653267380516,
+        1.1692836540149756,
+        1.0
+      ],
+      "bridge_index": 71,
+      "bridge_progress": 0.6,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.217389315366745,
+      "timestamp_s": 2419357.162214255
+    },
+    {
+      "action": [
+        479.76577600766643,
+        -95.89826706648253,
+        483.97351203815685,
+        1.056299483640629,
+        152.4885854562293,
+        1.1854469766301747,
+        1.0
+      ],
+      "bridge_index": 72,
+      "bridge_progress": 0.6083333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.21583307534456253,
+      "timestamp_s": 2419357.195782472
+    },
+    {
+      "action": [
+        482.09338205674584,
+        -97.92172753079453,
+        482.95653264685967,
+        1.0698075559476763,
+        152.3263789918792,
+        1.201196474105842,
+        1.0
+      ],
+      "bridge_index": 73,
+      "bridge_progress": 0.6166666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22043520584702492,
+      "timestamp_s": 2419357.229353189
+    },
+    {
+      "action": [
+        484.42592198108963,
+        -99.94096626140114,
+        481.9172252247902,
+        1.082931318680636,
+        152.1668176590213,
+        1.2165266130583916,
+        1.0
+      ],
+      "bridge_index": 74,
+      "bridge_progress": 0.625,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22576935589313507,
+      "timestamp_s": 2419357.262924055
+    },
+    {
+      "action": [
+        486.76235439921993,
+        -101.95514073854183,
+        480.8565843005794,
+        1.0956682349526545,
+        152.01006646519508,
+        1.2314325087333202,
+        1.0
+      ],
+      "bridge_index": 75,
+      "bridge_progress": 0.6333333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.053694937378168106,
+      "timestamp_s": 2419357.29632018
+    },
+    {
+      "action": [
+        489.10163792965864,
+        -103.96340844245603,
+        479.775604402858,
+        1.1080163289687732,
+        151.85628542005847,
+        1.2459099008672752,
+        1.0
+      ],
+      "bridge_index": 76,
+      "bridge_progress": 0.6416666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22706389427185059,
+      "timestamp_s": 2419357.329906731
+    },
+    {
+      "action": [
+        491.4427311909277,
+        -105.96492685338315,
+        478.67528006025725,
+        1.1199741583398293,
+        151.7056292015384,
+        1.2599551310801758,
+        1.0
+      ],
+      "bridge_index": 77,
+      "bridge_progress": 0.65,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22616609930992126,
+      "timestamp_s": 2419357.363477244
+    },
+    {
+      "action": [
+        493.7845928015489,
+        -107.9588534515626,
+        477.55660580140784,
+        1.1315407880074702,
+        151.55824682199818,
+        1.2735651219129238,
+        1.0
+      ],
+      "bridge_index": 78,
+      "bridge_progress": 0.6583333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2217222936451435,
+      "timestamp_s": 2419357.39704899
+    },
+    {
+      "action": [
+        496.1261813800444,
+        -109.94434571723384,
+        476.4205761549408,
+        1.1427157658851286,
+        151.41428129442266,
+        1.2867373576114574,
+        1.0
+      ],
+      "bridge_index": 79,
+      "bridge_progress": 0.6666666666666666,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22359192371368408,
+      "timestamp_s": 2419357.430620318
+    },
+    {
+      "action": [
+        498.46645554493614,
+        -111.92056113063632,
+        475.26818564948707,
+        1.1534991003072435,
+        151.27386929862274,
+        1.2994698667468754,
+        1.0
+      ],
+      "bridge_index": 80,
+      "bridge_progress": 0.675,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2248799428343773,
+      "timestamp_s": 2419357.464190915
+    },
+    {
+      "action": [
+        500.8043739147459,
+        -113.88665717200938,
+        474.10042881367747,
+        1.163891239368354,
+        151.13714084745894,
+        1.3117612067495088,
+        1.0
+      ],
+      "bridge_index": 81,
+      "bridge_progress": 0.6833333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22044405341148376,
+      "timestamp_s": 2419357.497757557
+    },
+    {
+      "action": [
+        503.13889510799567,
+        -115.84179132159248,
+        472.918300176143,
+        1.1738930522256226,
+        151.00421895308588,
+        1.3236104504264574,
+        1.0
+      ],
+      "bridge_index": 82,
+      "bridge_progress": 0.6916666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.05280645564198494,
+      "timestamp_s": 2419357.531154459
+    },
+    {
+      "action": [
+        505.46897774320746,
+        -117.78512105962506,
+        471.7227942655146,
+        1.1835058124295017,
+        150.87521929321758,
+        1.3350171745238129,
+        1.0
+      ],
+      "bridge_index": 83,
+      "bridge_progress": 0.7,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2255178987979889,
+      "timestamp_s": 2419357.564721962
+    },
+    {
+      "action": [
+        507.7935804389032,
+        -119.71580386634659,
+        470.51490561042306,
+        1.1927311833415217,
+        150.7502498774141,
+        1.3459814503879954,
+        1.0
+      ],
+      "bridge_index": 84,
+      "bridge_progress": 0.7083333333333334,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2256571315228939,
+      "timestamp_s": 2419357.598311901
+    },
+    {
+      "action": [
+        510.11166181360466,
+        -121.6329972219964,
+        469.2956287394996,
+        1.2015712056922894,
+        150.6294107133904,
+        1.3565038367748912,
+        1.0
+      ],
+      "bridge_index": 85,
+      "bridge_progress": 0.7166666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2343510277569294,
+      "timestamp_s": 2419357.631878561
+    },
+    {
+      "action": [
+        512.422180485834,
+        -123.53585860681397,
+        468.065958181375,
+        1.2100282873285266,
+        150.51279347334804,
+        1.3665853748512973,
+        1.0
+      ],
+      "bridge_index": 86,
+      "bridge_progress": 0.725,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22384105250239372,
+      "timestamp_s": 2419357.665448796
+    },
+    {
+      "action": [
+        514.724095074113,
+        -125.42354550103869,
+        466.8268884646799,
+        1.218105195193715,
+        150.400481160329,
+        1.3762275854283814,
+        1.0
+      ],
+      "bridge_index": 87,
+      "bridge_progress": 0.7333333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2212580293416977,
+      "timestamp_s": 2419357.699019225
+    },
+    {
+      "action": [
+        517.0163641969639,
+        -127.29521538491005,
+        465.57941411804563,
+        1.225805049584153,
+        150.29254777459343,
+        1.385432468464785,
+        1.0
+      ],
+      "bridge_index": 88,
+      "bridge_progress": 0.7416666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.04956498742103577,
+      "timestamp_s": 2419357.732415691
+    },
+    {
+      "action": [
+        519.2979464729083,
+        -129.1500257386674,
+        464.32452967010295,
+        1.2331313207199628,
+        150.18905798002058,
+        1.3942025048733058,
+        1.0
+      ],
+      "bridge_index": 89,
+      "bridge_progress": 0.75,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22687995806336403,
+      "timestamp_s": 2419357.765986371
+    },
+    {
+      "action": [
+        521.567800520468,
+        -130.98713404255022,
+        463.06322964948276,
+        1.240087827667196,
+        150.09006677053415,
+        1.4025406606636466,
+        1.0
+      ],
+      "bridge_index": 90,
+      "bridge_progress": 0.7583333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22408273071050644,
+      "timestamp_s": 2419357.799556503
+    },
+    {
+      "action": [
+        523.8248849581655,
+        -132.80569777679793,
+        461.796508584816,
+        1.2466787396466543,
+        149.99561913655126,
+        1.4104503934514412,
+        1.0
+      ],
+      "bridge_index": 91,
+      "bridge_progress": 0.7666666666666667,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22467505186796188,
+      "timestamp_s": 2419357.833126675
+    },
+    {
+      "action": [
+        526.0681584045224,
+        -134.60487442164992,
+        460.5253610047338,
+        1.252908579761737,
+        149.90574973145655,
+        1.4179356613618666,
+        1.0
+      ],
+      "bridge_index": 92,
+      "bridge_progress": 0.775,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22229598835110664,
+      "timestamp_s": 2419357.866694744
+    },
+    {
+      "action": [
+        528.2965794780606,
+        -136.38382145734562,
+        459.2507814378667,
+        1.2587822311762977,
+        149.8204825381005,
+        1.4250009343540455,
+        1.0
+      ],
+      "bridge_index": 93,
+      "bridge_progress": 0.7833333333333333,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.2182680182158947,
+      "timestamp_s": 2419357.900264304
+    },
+    {
+      "action": [
+        530.5091067973021,
+        -138.14169636412447,
+        457.973764412846,
+        1.2643049457708173,
+        149.73983053532316,
+        1.4316512079907113,
+        1.0
+      ],
+      "bridge_index": 94,
+      "bridge_progress": 0.7916666666666666,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.22182287648320198,
+      "timestamp_s": 2419357.933832642
+    },
+    {
+      "action": [
+        532.7046989807691,
+        -139.87765662222594,
+        456.6953044583024,
+        1.2694823553021308,
+        149.66379536450313,
+        1.4378920196743934,
+        1.0
+      ],
+      "bridge_index": 95,
+      "bridge_progress": 0.8,
+      "crossfade_weight": null,
+      "generation": null,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "RUN_BRIDGE",
+      "tick_duration_ms": 0.05625002086162567,
+      "timestamp_s": 2419357.967227962
+    },
+    {
+      "action": [
+        534.882314646983,
+        -141.59085971188935,
+        455.4163961028668,
+        1.2743204850883103,
+        149.59236699613174,
+        1.4437294673680867,
+        1.0
+      ],
+      "bridge_index": 96,
+      "bridge_progress": 0.8083333333333333,
+      "crossfade_weight": null,
+      "generation": 2,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "B_SHADOW_PENDING",
+      "tick_duration_ms": 2.724680118262768,
+      "timestamp_s": 2419358.000800337
+    },
+    {
+      "action": [
+        537.0409124144661,
+        -143.28046311335422,
+        454.1380338751703,
+        1.278825770235926,
+        149.52552339641278,
+        1.4491702308142465,
+        1.0
+      ],
+      "bridge_index": 97,
+      "bridge_progress": 0.8166666666666667,
+      "crossfade_weight": null,
+      "generation": 2,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "B_SHADOW_PENDING",
+      "tick_duration_ms": 0.4835636354982853,
+      "timestamp_s": 2419358.034370267
+    },
+    {
+      "action": [
+        539.1794509017403,
+        -144.9456243068599,
+        452.8612123038438,
+        1.2830050744206858,
+        149.46323019388802,
+        1.454221595260691,
+        1.0
+      ],
+      "bridge_index": 98,
+      "bridge_progress": 0.825,
+      "crossfade_weight": null,
+      "generation": 2,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "B_SHADOW_PENDING",
+      "tick_duration_ms": 0.44461991637945175,
+      "timestamp_s": 2419358.067936568
+    },
+    {
+      "action": [
+        541.2968887273275,
+        -146.5855007726459,
+        451.58692591751804,
+        1.2868657112256017,
+        149.40544034608862,
+        1.4588914776945785,
+        1.0
+      ],
+      "bridge_index": 99,
+      "bridge_progress": 0.8333333333333334,
+      "crossfade_weight": null,
+      "generation": 2,
+      "source": "BEZIER_BRIDGE_V2",
+      "state": "B_SHADOW_PENDING",
+      "tick_duration_ms": 0.4363497719168663,
+      "timestamp_s": 2419358.101512368
+    },
+    {
+      "action": [
+        543.4999743708531,
+        -148.28590030000984,
+        450.24700591844817,
+        1.290418343382953,
+        149.3509472403802,
+        1.4631596948117078,
+        1.0
+      ],
+      "bridge_index": 100,
+      "bridge_progress": 0.8416666666666667,
+      "crossfade_weight": 0.002674567901234568,
+      "generation": 2,
+      "source": "SOFT_HANDOFF_V2",
+      "state": "SOFT_HANDOFF",
+      "tick_duration_ms": 35.647917073220015,
+      "timestamp_s": 2419358.135079315
+    },
+    {
+      "action": [
+        546.2228600923638,
+        -150.39257270922735,
+        448.5469104483081,
+        1.2936636755766244,
+        149.29591183648313,
+        1.466859385402131,
+        1.0
+      ],
+      "bridge_index": 101,
+      "bridge_progress": 0.85,
+      "crossfade_weight": 0.019215802469135804,
+      "generation": 2,
+      "source": "SOFT_HANDOFF_V2",
+      "state": "SOFT_HANDOFF",
+      "tick_duration_ms": 0.04361104220151901,
+      "timestamp_s": 2419358.170748028
+    },
+    {
+      "action": [
+        549.7419961390336,
+        -153.115321814765,
+        446.2656410469918,
+        1.2965766647070325,
+        149.23903575189013,
+        1.469884980719911,
+        1.0
+      ],
+      "bridge_index": 102,
+      "bridge_progress": 0.8583333333333333,
+      "crossfade_weight": 0.057920000000000006,
+      "generation": 2,
+      "source": "SOFT_HANDOFF_V2",
+      "state": "SOFT_HANDOFF",
+      "tick_duration_ms": 0.20645279437303543,
+      "timestamp_s": 2419358.204314948
+    },
+    {
+      "action": [
+        554.18710803119,
+        -156.5017243891371,
+        443.27318216069307,
+        1.2986490250413567,
+        149.18342021818017,
+        1.471564994400694,
+        1.0
+      ],
+      "bridge_index": 103,
+      "bridge_progress": 0.8666666666666667,
+      "crossfade_weight": 0.12186864197530864,
+      "generation": 2,
+      "source": "SOFT_HANDOFF_V2",
+      "state": "SOFT_HANDOFF",
+      "tick_duration_ms": 0.21032290533185005,
+      "timestamp_s": 2419358.237885387
+    },
+    {
+      "action": [
+        559.3366482527812,
+        -160.45254994582194,
+        439.6779628377577,
+        1.3005294510034844,
+        149.13057077077838,
+        1.4727658818156897,
+        1.0
+      ],
+      "bridge_index": 104,
+      "bridge_progress": 0.875,
+      "crossfade_weight": 0.2098765432098765,
+      "generation": 2,
+      "source": "SOFT_HANDOFF_V2",
+      "state": "SOFT_HANDOFF",
+      "tick_duration_ms": 0.20709168165922165,
+      "timestamp_s": 2419358.271454844
+    },
+    {
+      "action": [
+        565.1303663735259,
+        -164.78322723538298,
+        435.4045695559065,
+        1.3016618547139558,
+        149.08047100245537,
+        1.47265331114329,
+        1.0
+      ],
+      "bridge_index": 105,
+      "bridge_progress": 0.8833333333333333,
+      "crossfade_weight": 0.31744000000000006,
+      "generation": 2,
+      "source": "SOFT_HANDOFF_V2",
+      "state": "SOFT_HANDOFF",
+      "tick_duration_ms": 0.21263910457491875,
+      "timestamp_s": 2419358.30502955
+    },
+    {
+      "action": [
+        571.2175725710954,
+        -169.51519614102313,
+        430.80336787688117,
+        1.3016147520378354,
+        149.04224060136426,
+        1.4711081100831507,
+        1.0
+      ],
+      "bridge_index": 106,
+      "bridge_progress": 0.8916666666666667,
+      "crossfade_weight": 0.43768493827160504,
+      "generation": 2,
+      "source": "SOFT_HANDOFF_V2",
+      "state": "SOFT_HANDOFF",
+      "tick_duration_ms": 0.04887999966740608,
+      "timestamp_s": 2419358.338426527
+    },
+    {
+      "action": [
+        577.172826962173,
+        -173.86307998205464,
+        426.11807640192,
+        1.3007730140375315,
+        149.01189057147556,
+        1.4686062889161633,
+        1.0
+      ],
+      "bridge_index": 107,
+      "bridge_progress": 0.9,
+      "crossfade_weight": 0.562315061728395,
+      "generation": 2,
+      "source": "SOFT_HANDOFF_V2",
+      "state": "SOFT_HANDOFF",
+      "tick_duration_ms": 0.21155504509806633,
+      "timestamp_s": 2419358.372021772
+    },
+    {
+      "action": [
+        583.2256880769711,
+        -177.99280459454337,
+        421.21949541249944,
+        1.3017146048002814,
+        148.9899685241913,
+        1.467836217299464,
+        1.0
+      ],
+      "bridge_index": 108,
+      "bridge_progress": 0.9083333333333333,
+      "crossfade_weight": 0.6825599999999996,
+      "generation": 2,
+      "source": "SOFT_HANDOFF_V2",
+      "state": "SOFT_HANDOFF",
+      "tick_duration_ms": 0.21048123016953468,
+      "timestamp_s": 2419358.40559149
+    },
+    {
+      "action": [
+        587.9944174019645,
+        -181.45624559254446,
+        417.18433552441866,
+        1.3006601172750436,
+        148.97602082729136,
+        1.4650229143839226,
+        1.0
+      ],
+      "bridge_index": 109,
+      "bridge_progress": 0.9166666666666666,
+      "crossfade_weight": 0.7901234567901232,
+      "generation": 2,
+      "source": "SOFT_HANDOFF_V2",
+      "state": "SOFT_HANDOFF",
+      "tick_duration_ms": 0.21679606288671494,
+      "timestamp_s": 2419358.43916217
+    },
+    {
+      "action": [
+        592.3207431362282,
+        -184.72158879640452,
+        413.27990883000973,
+        1.2988887646564535,
+        148.96530029743255,
+        1.4625826996832814,
+        1.0
+      ],
+      "bridge_index": 110,
+      "bridge_progress": 0.925,
+      "crossfade_weight": 0.878131358024691,
+      "generation": 2,
+      "source": "SOFT_HANDOFF_V2",
+      "state": "SOFT_HANDOFF",
+      "tick_duration_ms": 0.2092132344841957,
+      "timestamp_s": 2419358.47273337
+    },
+    {
+      "action": [
+        595.5947092353039,
+        -187.01638886901864,
+        410.4984906243627,
+        1.3001072276925072,
+        148.95544037155804,
+        1.4624223588273821,
+        1.0
+      ],
+      "bridge_index": 111,
+      "bridge_progress": 0.9333333333333333,
+      "crossfade_weight": 0.9420800000000005,
+      "generation": 2,
+      "source": "SOFT_HANDOFF_V2",
+      "state": "SOFT_HANDOFF",
+      "tick_duration_ms": 0.22472115233540535,
+      "timestamp_s": 2419358.506318208
+    },
+    {
+      "action": [
+        598.4002334373674,
+        -188.83310411914218,
+        407.396505042054,
+        1.2991248378627063,
+        148.9512931410712,
+        1.461229662568428,
+        1.0
+      ],
+      "bridge_index": 112,
+      "bridge_progress": 0.9416666666666667,
+      "crossfade_weight": 0.9807841975308644,
+      "generation": 2,
+      "source": "SOFT_HANDOFF_V2",
+      "state": "SOFT_HANDOFF",
+      "tick_duration_ms": 0.04716683179140091,
+      "timestamp_s": 2419358.539714037
+    },
+    {
+      "action": [
+        600.4340926465451,
+        -189.68963368694875,
+        405.4459012496915,
+        1.29871746675704,
+        148.96788605528783,
+        1.4610442755229087,
+        1.0
+      ],
+      "bridge_index": 113,
+      "bridge_progress": 0.95,
+      "crossfade_weight": 0.9973254320987657,
+      "generation": 2,
+      "source": "SOFT_HANDOFF_V2",
+      "state": "SOFT_HANDOFF",
+      "tick_duration_ms": 0.23402739316225052,
+      "timestamp_s": 2419358.573290181
+    },
+    {
+      "action": [
+        601.6889038085938,
+        -190.6061248779297,
+        403.7310791015625,
+        1.2981092929840088,
+        148.96606445312506,
+        1.4602473974227905,
+        1.0
+      ],
+      "bridge_index": 114,
+      "bridge_progress": 0.9583333333333334,
+      "crossfade_weight": 1.0,
+      "generation": 2,
+      "source": "SOFT_HANDOFF_V2",
+      "state": "SOFT_HANDOFF",
+      "tick_duration_ms": 0.34757284447550774,
+      "timestamp_s": 2419358.606855666
+    }
+  ],
+  "compatibility_thresholds": {
+    "acknowledged_command_span_steps": 1,
+    "gripper_close_threshold": 0.7,
+    "gripper_open_threshold": 0.3,
+    "max_acknowledged_rotation_span_deg": 1.25,
+    "max_acknowledged_xyz_axis_span_mm": 9.5,
+    "max_bridge_prefix_velocity_mismatch_mm_s": 75.0,
+    "max_crossfade_command_acceleration_mm_s2": 4000.0,
+    "max_crossfade_rotation_step_deg": 1.25,
+    "max_crossfade_xyz_axis_step_mm": 9.5,
+    "max_first_rotation_delta_deg": 18.75,
+    "max_first_xyz_axis_delta_mm": 75.0,
+    "max_prefix_acceleration_mm_s2": null,
+    "max_prefix_velocity_mm_s": 300.0
+  },
+  "control_timing": {
+    "deadline_miss_count": 1,
+    "max_ms": 35.647917073220015,
+    "p50_ms": 0.2212580293416977,
+    "p95_ms": 0.34844232723116875,
+    "p99_ms": 2.410923810675739,
+    "samples": 115
+  },
+  "events": [
+    {
+      "details": {
+        "current": "LOAD_POLICIES",
+        "previous": "WAITING",
+        "reason": "frozen_ACT_A_and_ACT_B_loaded"
+      },
+      "event": "state_transition",
+      "state": "LOAD_POLICIES",
+      "timestamp_s": 2419354.780698411
+    },
+    {
+      "details": {
+        "current": "WAITING",
+        "previous": "LOAD_POLICIES",
+        "reason": "waiting_for_external_live_gate"
+      },
+      "event": "state_transition",
+      "state": "WAITING",
+      "timestamp_s": 2419354.780698411
+    },
+    {
+      "details": {
+        "current": "RUN_A",
+        "previous": "WAITING",
+        "reason": "ACT_A_active"
+      },
+      "event": "state_transition",
+      "state": "RUN_A",
+      "timestamp_s": 2419354.780736725
+    },
+    {
+      "details": {
+        "current": "A_EXIT_COMMIT",
+        "previous": "RUN_A",
+        "reason": "selected_source_exit_committed"
+      },
+      "event": "state_transition",
+      "state": "A_EXIT_COMMIT",
+      "timestamp_s": 2419354.780745438
+    },
+    {
+      "details": {
+        "current": "PREPARE_BRIDGE",
+        "previous": "A_EXIT_COMMIT",
+        "reason": "actual_state_snapshot_captured"
+      },
+      "event": "state_transition",
+      "state": "PREPARE_BRIDGE",
+      "timestamp_s": 2419354.780752086
+    },
+    {
+      "details": {
+        "current": "RUN_BRIDGE",
+        "previous": "PREPARE_BRIDGE",
+        "reason": "precomputed_bridge_ready"
+      },
+      "event": "state_transition",
+      "state": "RUN_BRIDGE",
+      "timestamp_s": 2419354.780760401
+    },
+    {
+      "details": {
+        "ack_span_steps": 2,
+        "bridge_algorithm": "reference_guided_c2_v1",
+        "bridge_mode": "flexible_level2",
+        "candidate_diagnostics": {
+          "actual_reference_start_error_mm": 0.0,
+          "collision_checked": false,
+          "curvature_p95_moving_per_mm": 0.025580610825398604,
+          "duration_s": 4.0,
+          "entry_fraction": 0.18,
+          "exit_fraction": 0.82,
+          "future_join_lookahead_fraction": null,
+          "generator_type": "reference_deformation",
+          "hard_rejection_reasons": [],
+          "ik_checked": false,
+          "max_acceleration_mm_s2": 125.04202349317457,
+          "max_ack_span_axis_step_mm": 6.503448753594114,
+          "max_ack_span_orientation_step_deg": 0.360247915340418,
+          "max_command_acceleration_mm_s2": 123.55384647428056,
+          "max_command_jerk_mm_s3": 1838.4286388145104,
+          "max_curvature_per_mm": 0.026535192226667472,
+          "max_curvature_u": 0.1875,
+          "max_jerk_mm_s3": 45.04553419568844,
+          "max_normal_acceleration_mm_s2": 93.13677809093663,
+          "max_orientation_step_deg": 0.1801239576705833,
+          "max_position_axis_step_mm": 3.2991886872121086,
+          "max_velocity_mm_s": 103.87247289306785,
+          "minimum_position_z_mm": 428.1651611328125,
+          "ood_score": 0.0,
+          "reference_projection_fraction": null,
+          "reference_rms_error_mm": 0.0,
+          "score": 0.21844559882387737,
+          "self_intersection_checked": true,
+          "source_tangent_angle_deg": 0.0,
+          "speed_at_max_curvature_mm_s": 58.60512105936404,
+          "tangent_handle_chord_ratio": 0.0
+        },
+        "candidate_generator_type": "reference_deformation",
+        "collision_checked": false,
+        "duration_s": 4.0,
+        "generation_latency_ms": 34.25783524289727,
+        "gripper_target": 1.0,
+        "handoff_window_start_index": 96,
+        "ik_checked": false,
+        "integrated_squared_jerk": 8116.400603899743,
+        "length_mm": 323.7367546234721,
+        "max_acceleration_mm_s2": 125.04202349317457,
+        "max_ack_span_axis_step_mm": 6.503448753594114,
+        "max_ack_span_orientation_step_deg": 0.360247915340418,
+        "max_axis_step_mm": 3.2991886872121086,
+        "max_axis_velocity_mm_s": 100.40953521511955,
+        "max_jerk_mm_s3": 45.04553419568844,
+        "max_orientation_step_deg": 0.1801239576705833,
+        "max_velocity_mm_s": 103.87247289306785,
+        "maximum_endpoint_speed_adjustment_mm_s": null,
+        "minimum_position_z_mm": 428.1651611328125,
+        "minimum_tangent_handle_chord_ratio": 0.0,
+        "selected_candidate_score": 0.21844559882387737,
+        "source_endpoint_speed_adjustment_mm_s": 0.0,
+        "steps": 120,
+        "successor_endpoint_speed_adjustment_mm_s": 0.0,
+        "transport_floor_mm": null,
+        "workspace_min_limit_enabled": [
+          true,
+          true,
+          false
+        ]
+      },
+      "event": "bridge_queue_started",
+      "state": "RUN_BRIDGE",
+      "timestamp_s": 2419354.780760401
+    },
+    {
+      "details": {
+        "current": "HANDOFF_WINDOW",
+        "previous": "RUN_BRIDGE",
+        "reason": "bridge_window_index_reached"
+      },
+      "event": "state_transition",
+      "state": "HANDOFF_WINDOW",
+      "timestamp_s": 2419358.000800337
+    },
+    {
+      "details": {
+        "bridge_index": 96,
+        "remaining_steps": 24,
+        "window_start_index": 96
+      },
+      "event": "handoff_window_entered",
+      "state": "HANDOFF_WINDOW",
+      "timestamp_s": 2419358.000800337
+    },
+    {
+      "details": {
+        "current": "B_SHADOW_PENDING",
+        "previous": "HANDOFF_WINDOW",
+        "reason": "outer_compatibility_ready"
+      },
+      "event": "state_transition",
+      "state": "B_SHADOW_PENDING",
+      "timestamp_s": 2419358.000800337
+    },
+    {
+      "details": {
+        "bridge_index": 96,
+        "generation": 2,
+        "observation_timestamp_s": 2419358.000800337,
+        "semantic_authority": "external_planner",
+        "semantic_checks_enforced_by_runtime": false,
+        "semantic_diagnostics": [],
+        "successor_support_orientation_delta_deg": 0.6678215565663408,
+        "successor_support_orientation_radius_deg": 30.0,
+        "successor_support_position_delta_mm": 62.552458635511414,
+        "successor_support_radius_mm": 90.0,
+        "support_diagnostics": []
+      },
+      "event": "act_b_shadow_requested",
+      "state": "B_SHADOW_PENDING",
+      "timestamp_s": 2419358.000800337
+    },
+    {
+      "details": {
+        "backend_stage_timing": {
+          "gpu_inference_latency_ms": 118.37397096678615,
+          "postprocess_latency_ms": 0.6270082667469978,
+          "preprocess_latency_ms": 1.972672063857317,
+          "total_latency_ms": 130.09519036859274,
+          "validation_latency_ms": 9.121539071202278
+        },
+        "backend_total_latency_ms": 130.60049479827285,
+        "completion_timestamp_s": 2419358.133459374,
+        "failure_reason": null,
+        "generation": 2,
+        "gpu_wait_latency_ms": 0.0018328428268432617,
+        "observation_timestamp_s": 2419358.000800337,
+        "request_purpose": "handoff_admission",
+        "request_timestamp_s": 2419358.001258928,
+        "snapshot_latency_ms": 0.9429161436855793,
+        "stale": false,
+        "status": "ready",
+        "total_preparation_latency_ms": 132.2004459798336
+      },
+      "event": "act_b_shadow_result",
+      "state": "B_SHADOW_PENDING",
+      "timestamp_s": 2419358.135079315
+    },
+    {
+      "details": {
+        "current": "B_PREFIX_ADMISSION",
+        "previous": "B_SHADOW_PENDING",
+        "reason": "fresh_successor_chunk_ready"
+      },
+      "event": "state_transition",
+      "state": "B_PREFIX_ADMISSION",
+      "timestamp_s": 2419358.135079315
+    },
+    {
+      "details": {
+        "admission": {
+          "dynamics": {
+            "bridge_prefix_velocity_mismatch_mm_s": 36.962178378236885,
+            "first_rotation_delta_deg": 0.4288523709025897,
+            "first_xyz_axis_delta_mm": [
+              40.30178521681273,
+              32.39787220143123,
+              25.859626276074096
+            ],
+            "first_xyz_delta_mm": 57.81501782392355,
+            "initial_b_velocity_mm_s": [
+              37.39013671875,
+              -22.6116943359375,
+              -47.530517578125
+            ],
+            "max_acceleration_mm_s2": 1184.2246267916819,
+            "max_axis_velocity_mm_s": 61.08489990234375,
+            "max_velocity_mm_s": 80.70104380169317,
+            "prefix_steps": 15
+          },
+          "execution_dynamics": {
+            "acknowledged_command_span_steps": 1,
+            "command_history_steps": 2,
+            "continuation_steps": 1,
+            "crossfade_steps": 15,
+            "first_crossfade_velocity_mm_s": [
+              66.09256930576748,
+              -51.011985820918255,
+              -40.19759997209633
+            ],
+            "first_rotation_step_deg": 0.054536590945184815,
+            "first_xyz_axis_step_mm": [
+              2.203085643525583,
+              1.7003995273639418,
+              1.3399199990698776
+            ],
+            "max_acceleration_mm_s2": 1637.5456934518243,
+            "max_acceleration_transition_index": 11,
+            "max_acceleration_vector_mm_s2": [
+              -947.1236716692488,
+              873.4888181213392,
+              1010.7076398857203
+            ],
+            "max_acknowledged_rotation_span_deg": 0.05689795405395851,
+            "max_acknowledged_xyz_axis_span_mm": 6.087206197569458,
+            "max_axis_velocity_mm_s": 182.61618592708373,
+            "max_rotation_step_deg": 0.05689795405395851,
+            "max_velocity_mm_s": 269.3603521605674,
+            "max_xyz_axis_step_mm": 6.087206197569458,
+            "previous_command_velocity_mm_s": [
+              63.52313476761651,
+              -49.19629397357966,
+              -38.228591589772236
+            ]
+          },
+          "failure_reasons": [],
+          "gripper_compatibility_enforced": false,
+          "gripper_compatible": true,
+          "raw_prefix_acceleration_hard_reject": false,
+          "semantic_authority": "external_planner",
+          "splice_index": 0,
+          "valid": true
+        },
+        "bridge_index": 100,
+        "compatibility": "PASS",
+        "generation": 2,
+        "selection_score": 58.61349197860851,
+        "splice_index": 0
+      },
+      "event": "act_b_splice_candidate",
+      "state": "B_PREFIX_ADMISSION",
+      "timestamp_s": 2419358.135079315
+    },
+    {
+      "details": {
+        "admission": {
+          "dynamics": {
+            "bridge_prefix_velocity_mismatch_mm_s": 43.74600130454507,
+            "first_rotation_delta_deg": 0.4241369224156526,
+            "first_xyz_axis_delta_mm": [
+              41.54812310743773,
+              33.15159534596248,
+              27.443976862011596
+            ],
+            "first_xyz_delta_mm": 59.82011930559709,
+            "initial_b_velocity_mm_s": [
+              32.1002197265625,
+              -16.774749755859375,
+              -41.63726806640625
+            ],
+            "max_acceleration_mm_s2": 1184.2246267916819,
+            "max_axis_velocity_mm_s": 61.08489990234375,
+            "max_velocity_mm_s": 80.70104380169317,
+            "prefix_steps": 15
+          },
+          "execution_dynamics": {
+            "acknowledged_command_span_steps": 1,
+            "command_history_steps": 2,
+            "continuation_steps": 1,
+            "crossfade_steps": 15,
+            "first_crossfade_velocity_mm_s": [
+              66.19257176526048,
+              -51.07246233278147,
+              -40.32472356873939
+            ],
+            "first_rotation_step_deg": 0.05452395950209837,
+            "first_xyz_axis_step_mm": [
+              2.206419058842016,
+              1.7024154110927157,
+              1.344157452291313
+            ],
+            "max_acceleration_mm_s2": 1688.8392297322257,
+            "max_acceleration_transition_index": 12,
+            "max_acceleration_vector_mm_s2": [
+              -837.0436903838481,
+              972.6463403500333,
+              1097.950318035754
+            ],
+            "max_acknowledged_rotation_span_deg": 0.05616144106795008,
+            "max_acknowledged_xyz_axis_span_mm": 6.470641108621976,
+            "max_axis_velocity_mm_s": 194.11923325865928,
+            "max_rotation_step_deg": 0.05616144106795008,
+            "max_velocity_mm_s": 282.12462696095827,
+            "max_xyz_axis_step_mm": 6.470641108621976,
+            "previous_command_velocity_mm_s": [
+              63.52313476761651,
+              -49.19629397357966,
+              -38.228591589772236
+            ]
+          },
+          "failure_reasons": [],
+          "gripper_compatibility_enforced": false,
+          "gripper_compatible": true,
+          "raw_prefix_acceleration_hard_reject": false,
+          "semantic_authority": "external_planner",
+          "splice_index": 1,
+          "valid": true
+        },
+        "bridge_index": 100,
+        "compatibility": "PASS",
+        "generation": 2,
+        "selection_score": 60.6817162410582,
+        "splice_index": 1
+      },
+      "event": "act_b_splice_candidate",
+      "state": "B_PREFIX_ADMISSION",
+      "timestamp_s": 2419358.135079315
+    },
+    {
+      "details": {
+        "admission": {
+          "dynamics": {
+            "bridge_prefix_velocity_mismatch_mm_s": 42.083323234206105,
+            "first_rotation_delta_deg": 0.417375836337591,
+            "first_xyz_axis_delta_mm": [
+              44.31734918165648,
+              34.43281482838435,
+              30.54636333662097
+            ],
+            "first_xyz_delta_mm": 63.896216543607146,
+            "initial_b_velocity_mm_s": [
+              30.3790283203125,
+              -20.89324951171875,
+              -36.39678955078125
+            ],
+            "max_acceleration_mm_s2": 1184.2246267916819,
+            "max_axis_velocity_mm_s": 61.08489990234375,
+            "max_velocity_mm_s": 80.70104380169317,
+            "prefix_steps": 15
+          },
+          "execution_dynamics": {
+            "acknowledged_command_span_steps": 1,
+            "command_history_steps": 2,
+            "continuation_steps": 1,
+            "crossfade_steps": 15,
+            "first_crossfade_velocity_mm_s": [
+              66.41476626034091,
+              -51.1752635878446,
+              -40.57364986720529
+            ],
+            "first_rotation_step_deg": 0.05450599449530891,
+            "first_xyz_axis_step_mm": [
+              2.2138255420113637,
+              1.70584211959482,
+              1.3524549955735097
+            ],
+            "max_acceleration_mm_s2": 1650.4612406121985,
+            "max_acceleration_transition_index": 12,
+            "max_acceleration_vector_mm_s2": [
+              -881.0258425105189,
+              747.5268968821553,
+              1178.566633682425
+            ],
+            "max_acknowledged_rotation_span_deg": 0.05655466654319682,
+            "max_acknowledged_xyz_axis_span_mm": 6.493639253394349,
+            "max_axis_velocity_mm_s": 194.80917760183047,
+            "max_rotation_step_deg": 0.05655466654319682,
+            "max_velocity_mm_s": 290.45208395119175,
+            "max_xyz_axis_step_mm": 6.493639253394349,
+            "previous_command_velocity_mm_s": [
+              63.52313476761651,
+              -49.19629397357966,
+              -38.228591589772236
+            ]
+          },
+          "failure_reasons": [],
+          "gripper_compatibility_enforced": false,
+          "gripper_compatible": true,
+          "raw_prefix_acceleration_hard_reject": false,
+          "semantic_authority": "external_planner",
+          "splice_index": 3,
+          "valid": true
+        },
+        "bridge_index": 100,
+        "compatibility": "PASS",
+        "generation": 2,
+        "selection_score": 64.7344256122868,
+        "splice_index": 3
+      },
+      "event": "act_b_splice_candidate",
+      "state": "B_PREFIX_ADMISSION",
+      "timestamp_s": 2419358.135079315
+    },
+    {
+      "details": {
+        "admission": {
+          "dynamics": {
+            "bridge_prefix_velocity_mismatch_mm_s": 37.174213340346235,
+            "first_rotation_delta_deg": 0.413279363856685,
+            "first_xyz_axis_delta_mm": [
+              45.32998345900023,
+              35.12925647877498,
+              31.759589654980346
+            ],
+            "first_xyz_delta_mm": 65.55565266395816,
+            "initial_b_velocity_mm_s": [
+              42.469482421875,
+              -20.108184814453125,
+              -52.25189208984375
+            ],
+            "max_acceleration_mm_s2": 1184.2246267916819,
+            "max_axis_velocity_mm_s": 61.08489990234375,
+            "max_velocity_mm_s": 80.70104380169317,
+            "prefix_steps": 15
+          },
+          "execution_dynamics": {
+            "acknowledged_command_span_steps": 1,
+            "command_history_steps": 2,
+            "continuation_steps": 1,
+            "crossfade_steps": 15,
+            "first_crossfade_velocity_mm_s": [
+              66.49601703435678,
+              -51.231144002341864,
+              -40.67099555224729
+            ],
+            "first_rotation_step_deg": 0.0544952705559599,
+            "first_xyz_axis_step_mm": [
+              2.216533901145226,
+              1.7077048000780621,
+              1.3556998517415764
+            ],
+            "max_acceleration_mm_s2": 1894.2286952502284,
+            "max_acceleration_transition_index": 13,
+            "max_acceleration_vector_mm_s2": [
+              -1168.6071780591305,
+              877.9548931651533,
+              1204.8463880783402
+            ],
+            "max_acknowledged_rotation_span_deg": 0.05593278574527588,
+            "max_acknowledged_xyz_axis_span_mm": 6.650467422974657,
+            "max_axis_velocity_mm_s": 199.5140226892397,
+            "max_rotation_step_deg": 0.05593278574527588,
+            "max_velocity_mm_s": 295.0322085405426,
+            "max_xyz_axis_step_mm": 6.650467422974657,
+            "previous_command_velocity_mm_s": [
+              63.52313476761651,
+              -49.19629397357966,
+              -38.228591589772236
+            ]
+          },
+          "failure_reasons": [],
+          "gripper_compatibility_enforced": false,
+          "gripper_compatible": true,
+          "raw_prefix_acceleration_hard_reject": false,
+          "semantic_authority": "external_planner",
+          "splice_index": 4,
+          "valid": true
+        },
+        "bridge_index": 100,
+        "compatibility": "PASS",
+        "generation": 2,
+        "selection_score": 66.3406741612183,
+        "splice_index": 4
+      },
+      "event": "act_b_splice_candidate",
+      "state": "B_PREFIX_ADMISSION",
+      "timestamp_s": 2419358.135079315
+    },
+    {
+      "details": {
+        "admission": {
+          "dynamics": {
+            "bridge_prefix_velocity_mismatch_mm_s": 45.290390478844735,
+            "first_rotation_delta_deg": 0.410216287299933,
+            "first_xyz_axis_delta_mm": [
+              48.09475396681273,
+              37.02752613209529,
+              34.953010065136596
+            ],
+            "first_xyz_delta_mm": 70.04181581887201,
+            "initial_b_velocity_mm_s": [
+              33.4149169921875,
+              -13.32000732421875,
+              -38.9447021484375
+            ],
+            "max_acceleration_mm_s2": 1184.2246267916819,
+            "max_axis_velocity_mm_s": 61.08489990234375,
+            "max_velocity_mm_s": 80.70104380169317,
+            "prefix_steps": 15
+          },
+          "execution_dynamics": {
+            "acknowledged_command_span_steps": 1,
+            "command_history_steps": 2,
+            "continuation_steps": 1,
+            "crossfade_steps": 15,
+            "first_crossfade_velocity_mm_s": [
+              66.71785402798946,
+              -51.383455534821394,
+              -40.927226143971325
+            ],
+            "first_rotation_step_deg": 0.054487076436180136,
+            "first_xyz_axis_step_mm": [
+              2.2239284675996487,
+              1.7127818511607131,
+              1.3642408714657108
+            ],
+            "max_acceleration_mm_s2": 2078.5321634059283,
+            "max_acceleration_transition_index": 11,
+            "max_acceleration_vector_mm_s2": [
+              -1323.6527971030796,
+              1017.8886071838122,
+              1237.7972412311806
+            ],
+            "max_acknowledged_rotation_span_deg": 0.05567581600731061,
+            "max_acknowledged_xyz_axis_span_mm": 7.108744502477975,
+            "max_axis_velocity_mm_s": 213.26233507433926,
+            "max_rotation_step_deg": 0.05567581600731061,
+            "max_velocity_mm_s": 314.0183585231352,
+            "max_xyz_axis_step_mm": 7.108744502477975,
+            "previous_command_velocity_mm_s": [
+              63.52313476761651,
+              -49.19629397357966,
+              -38.228591589772236
+            ]
+          },
+          "failure_reasons": [
+            "crossfade_velocity"
+          ],
+          "gripper_compatibility_enforced": false,
+          "gripper_compatible": true,
+          "raw_prefix_acceleration_hard_reject": false,
+          "semantic_authority": "external_planner",
+          "splice_index": 6,
+          "valid": false
+        },
+        "bridge_index": 100,
+        "compatibility": "FAIL",
+        "generation": 2,
+        "selection_score": null,
+        "splice_index": 6
+      },
+      "event": "act_b_splice_candidate",
+      "state": "B_PREFIX_ADMISSION",
+      "timestamp_s": 2419358.135079315
+    },
+    {
+      "details": {
+        "admission": {
+          "dynamics": {
+            "bridge_prefix_velocity_mismatch_mm_s": 53.38331943344889,
+            "first_rotation_delta_deg": 0.40113966997251455,
+            "first_xyz_axis_delta_mm": [
+              50.99209283400023,
+              38.130095712173414,
+              38.015387994824096
+            ],
+            "first_xyz_delta_mm": 74.15704588916564,
+            "initial_b_velocity_mm_s": [
+              22.7655029296875,
+              -13.564453125,
+              -28.948974609375
+            ],
+            "max_acceleration_mm_s2": 1056.1208255207637,
+            "max_axis_velocity_mm_s": 61.08489990234375,
+            "max_velocity_mm_s": 80.70104380169317,
+            "prefix_steps": 15
+          },
+          "execution_dynamics": {
+            "acknowledged_command_span_steps": 1,
+            "command_history_steps": 2,
+            "continuation_steps": 1,
+            "crossfade_steps": 15,
+            "first_crossfade_velocity_mm_s": [
+              66.95032791398489,
+              -51.47192245105373,
+              -41.17294227533762
+            ],
+            "first_rotation_step_deg": 0.05446293110924645,
+            "first_xyz_axis_step_mm": [
+              2.2316775971328298,
+              1.7157307483684576,
+              1.3724314091779206
+            ],
+            "max_acceleration_mm_s2": 2060.486409555867,
+            "max_acceleration_transition_index": 11,
+            "max_acceleration_vector_mm_s2": [
+              -1460.846488509378,
+              725.8416162983565,
+              1258.8430120645057
+            ],
+            "max_acknowledged_rotation_span_deg": 0.05560383370757513,
+            "max_acknowledged_xyz_axis_span_mm": 7.268254984972145,
+            "max_axis_velocity_mm_s": 218.04764954916436,
+            "max_rotation_step_deg": 0.05560383370757513,
+            "max_velocity_mm_s": 324.54514517474195,
+            "max_xyz_axis_step_mm": 7.268254984972145,
+            "previous_command_velocity_mm_s": [
+              63.52313476761651,
+              -49.19629397357966,
+              -38.228591589772236
+            ]
+          },
+          "failure_reasons": [
+            "crossfade_velocity"
+          ],
+          "gripper_compatibility_enforced": false,
+          "gripper_compatible": true,
+          "raw_prefix_acceleration_hard_reject": false,
+          "semantic_authority": "external_planner",
+          "splice_index": 8,
+          "valid": false
+        },
+        "bridge_index": 100,
+        "compatibility": "FAIL",
+        "generation": 2,
+        "selection_score": null,
+        "splice_index": 8
+      },
+      "event": "act_b_splice_candidate",
+      "state": "B_PREFIX_ADMISSION",
+      "timestamp_s": 2419358.135079315
+    },
+    {
+      "details": {
+        "admission": {
+          "dynamics": {
+            "bridge_prefix_velocity_mismatch_mm_s": 36.962178378236885,
+            "first_rotation_delta_deg": 0.4288523709025897,
+            "first_xyz_axis_delta_mm": [
+              40.30178521681273,
+              32.39787220143123,
+              25.859626276074096
+            ],
+            "first_xyz_delta_mm": 57.81501782392355,
+            "initial_b_velocity_mm_s": [
+              37.39013671875,
+              -22.6116943359375,
+              -47.530517578125
+            ],
+            "max_acceleration_mm_s2": 1184.2246267916819,
+            "max_axis_velocity_mm_s": 61.08489990234375,
+            "max_velocity_mm_s": 80.70104380169317,
+            "prefix_steps": 15
+          },
+          "execution_dynamics": {
+            "acknowledged_command_span_steps": 1,
+            "command_history_steps": 2,
+            "continuation_steps": 1,
+            "crossfade_steps": 15,
+            "first_crossfade_velocity_mm_s": [
+              66.09256930576748,
+              -51.011985820918255,
+              -40.19759997209633
+            ],
+            "first_rotation_step_deg": 0.054536590945184815,
+            "first_xyz_axis_step_mm": [
+              2.203085643525583,
+              1.7003995273639418,
+              1.3399199990698776
+            ],
+            "max_acceleration_mm_s2": 1637.5456934518243,
+            "max_acceleration_transition_index": 11,
+            "max_acceleration_vector_mm_s2": [
+              -947.1236716692488,
+              873.4888181213392,
+              1010.7076398857203
+            ],
+            "max_acknowledged_rotation_span_deg": 0.05689795405395851,
+            "max_acknowledged_xyz_axis_span_mm": 6.087206197569458,
+            "max_axis_velocity_mm_s": 182.61618592708373,
+            "max_rotation_step_deg": 0.05689795405395851,
+            "max_velocity_mm_s": 269.3603521605674,
+            "max_xyz_axis_step_mm": 6.087206197569458,
+            "previous_command_velocity_mm_s": [
+              63.52313476761651,
+              -49.19629397357966,
+              -38.228591589772236
+            ]
+          },
+          "failure_reasons": [],
+          "gripper_compatibility_enforced": false,
+          "gripper_compatible": true,
+          "raw_prefix_acceleration_hard_reject": false,
+          "semantic_authority": "external_planner",
+          "splice_index": 0,
+          "valid": true
+        },
+        "bridge_index": 100,
+        "compatibility": "PASS",
+        "generation": 2,
+        "selected_splice_index": 0,
+        "selected_splice_score": 58.61349197860851,
+        "splice_candidates": [
+          0,
+          1,
+          3,
+          4,
+          6,
+          8
+        ]
+      },
+      "event": "act_b_prefix_admission",
+      "state": "B_PREFIX_ADMISSION",
+      "timestamp_s": 2419358.135079315
+    },
+    {
+      "details": {
+        "current": "SOFT_HANDOFF",
+        "previous": "B_PREFIX_ADMISSION",
+        "reason": "B_prefix_compatible"
+      },
+      "event": "state_transition",
+      "state": "SOFT_HANDOFF",
+      "timestamp_s": 2419358.135079315
+    },
+    {
+      "details": {
+        "bridge_index": 100,
+        "bridge_progress": 0.8333333333333334,
+        "crossfade_steps": 15,
+        "generation": 2,
+        "splice_index": 0
+      },
+      "event": "soft_handoff_started",
+      "state": "SOFT_HANDOFF",
+      "timestamp_s": 2419358.135079315
+    },
+    {
+      "details": {
+        "current": "RUN_B",
+        "previous": "SOFT_HANDOFF",
+        "reason": "crossfade_complete"
+      },
+      "event": "state_transition",
+      "state": "RUN_B",
+      "timestamp_s": 2419358.606855666
+    },
+    {
+      "details": {
+        "bridge_progress": 0.9583333333333334,
+        "crossfade_steps": 15,
+        "generation": 2,
+        "splice_index": 0
+      },
+      "event": "act_b_full_takeover",
+      "state": "RUN_B",
+      "timestamp_s": 2419358.606855666
+    }
+  ],
+  "fallback_required": false,
+  "flexible_bridge_search": {
+    "candidate_diagnostics": [
+      {
+        "actual_reference_start_error_mm": 0.0,
+        "collision_checked": false,
+        "curvature_p95_moving_per_mm": 0.025580610825398604,
+        "duration_s": 4.0,
+        "entry_fraction": 0.18,
+        "exit_fraction": 0.82,
+        "future_join_lookahead_fraction": null,
+        "generator_type": "reference_deformation",
+        "hard_rejection_reasons": [],
+        "ik_checked": false,
+        "max_acceleration_mm_s2": 125.04202349317457,
+        "max_ack_span_axis_step_mm": 6.503448753594114,
+        "max_ack_span_orientation_step_deg": 0.360247915340418,
+        "max_command_acceleration_mm_s2": 123.55384647428056,
+        "max_command_jerk_mm_s3": 1838.4286388145104,
+        "max_curvature_per_mm": 0.026535192226667472,
+        "max_curvature_u": 0.1875,
+        "max_jerk_mm_s3": 45.04553419568844,
+        "max_normal_acceleration_mm_s2": 93.13677809093663,
+        "max_orientation_step_deg": 0.1801239576705833,
+        "max_position_axis_step_mm": 3.2991886872121086,
+        "max_velocity_mm_s": 103.87247289306785,
+        "minimum_position_z_mm": 428.1651611328125,
+        "ood_score": 0.0,
+        "reference_projection_fraction": null,
+        "reference_rms_error_mm": 0.0,
+        "score": 0.21844559882387737,
+        "self_intersection_checked": true,
+        "source_tangent_angle_deg": 0.0,
+        "speed_at_max_curvature_mm_s": 58.60512105936404,
+        "tangent_handle_chord_ratio": 0.0
+      },
+      {
+        "actual_reference_start_error_mm": 0.0,
+        "collision_checked": false,
+        "curvature_p95_moving_per_mm": 0.02544317246099614,
+        "duration_s": 5.0,
+        "entry_fraction": 0.18,
+        "exit_fraction": 0.82,
+        "future_join_lookahead_fraction": null,
+        "generator_type": "reference_deformation",
+        "hard_rejection_reasons": [],
+        "ik_checked": false,
+        "max_acceleration_mm_s2": 89.54912096288217,
+        "max_ack_span_axis_step_mm": 6.541682148714131,
+        "max_ack_span_orientation_step_deg": 0.28821754641887243,
+        "max_command_acceleration_mm_s2": 88.74861694123013,
+        "max_command_jerk_mm_s3": 1323.2248516661273,
+        "max_curvature_per_mm": 0.026429606078195885,
+        "max_curvature_u": 0.23333333333333334,
+        "max_jerk_mm_s3": 24.141295287929125,
+        "max_normal_acceleration_mm_s2": 62.421961513625845,
+        "max_orientation_step_deg": 0.1441087732031848,
+        "max_position_axis_step_mm": 3.308807090567541,
+        "max_velocity_mm_s": 103.87247289306782,
+        "minimum_position_z_mm": 428.1651611328125,
+        "ood_score": 0.0,
+        "reference_projection_fraction": null,
+        "reference_rms_error_mm": 0.0,
+        "score": 0.24549396834420462,
+        "self_intersection_checked": true,
+        "source_tangent_angle_deg": 0.0,
+        "speed_at_max_curvature_mm_s": 48.13050019482988,
+        "tangent_handle_chord_ratio": 0.0
+      },
+      {
+        "actual_reference_start_error_mm": 0.0,
+        "collision_checked": false,
+        "curvature_p95_moving_per_mm": 0.027498597007638088,
+        "duration_s": 6.0,
+        "entry_fraction": 0.18,
+        "exit_fraction": 0.82,
+        "future_join_lookahead_fraction": null,
+        "generator_type": "reference_deformation",
+        "hard_rejection_reasons": [],
+        "ik_checked": false,
+        "max_acceleration_mm_s2": 69.51146233642338,
+        "max_ack_span_axis_step_mm": 6.567135859186976,
+        "max_ack_span_orientation_step_deg": 0.24018998684483342,
+        "max_command_acceleration_mm_s2": 69.0163224587943,
+        "max_command_jerk_mm_s3": 1030.293565007238,
+        "max_curvature_per_mm": 0.02875843559886812,
+        "max_curvature_u": 0.26944444444444443,
+        "max_jerk_mm_s3": 14.885849925313282,
+        "max_normal_acceleration_mm_s2": 46.109606141958736,
+        "max_orientation_step_deg": 0.12009499341903687,
+        "max_position_axis_step_mm": 3.3152029927169337,
+        "max_velocity_mm_s": 103.87247289306781,
+        "minimum_position_z_mm": 428.1651611328125,
+        "ood_score": 0.0,
+        "reference_projection_fraction": null,
+        "reference_rms_error_mm": 0.0,
+        "score": 0.2757446240777176,
+        "self_intersection_checked": true,
+        "source_tangent_angle_deg": 0.0,
+        "speed_at_max_curvature_mm_s": 39.69461668270523,
+        "tangent_handle_chord_ratio": 0.0
+      }
+    ],
+    "candidates_evaluated": 3,
+    "candidates_hard_passed": 3,
+    "rejected_reason_counts": {},
+    "search_latency_ms": 34.25783524289727,
+    "selected": {
+      "actual_reference_start_error_mm": 0.0,
+      "collision_checked": false,
+      "curvature_p95_moving_per_mm": 0.025580610825398604,
+      "duration_s": 4.0,
+      "entry_fraction": 0.18,
+      "exit_fraction": 0.82,
+      "future_join_lookahead_fraction": null,
+      "generator_type": "reference_deformation",
+      "hard_rejection_reasons": [],
+      "ik_checked": false,
+      "max_acceleration_mm_s2": 125.04202349317457,
+      "max_ack_span_axis_step_mm": 6.503448753594114,
+      "max_ack_span_orientation_step_deg": 0.360247915340418,
+      "max_command_acceleration_mm_s2": 123.55384647428056,
+      "max_command_jerk_mm_s3": 1838.4286388145104,
+      "max_curvature_per_mm": 0.026535192226667472,
+      "max_curvature_u": 0.1875,
+      "max_jerk_mm_s3": 45.04553419568844,
+      "max_normal_acceleration_mm_s2": 93.13677809093663,
+      "max_orientation_step_deg": 0.1801239576705833,
+      "max_position_axis_step_mm": 3.2991886872121086,
+      "max_velocity_mm_s": 103.87247289306785,
+      "minimum_position_z_mm": 428.1651611328125,
+      "ood_score": 0.0,
+      "reference_projection_fraction": null,
+      "reference_rms_error_mm": 0.0,
+      "score": 0.21844559882387737,
+      "self_intersection_checked": true,
+      "source_tangent_angle_deg": 0.0,
+      "speed_at_max_curvature_mm_s": 58.60512105936404,
+      "tangent_handle_chord_ratio": 0.0
+    },
+    "timed_out": false,
+    "valid": true
+  },
+  "handoff_id": "h_semantic_b5eca11044d8",
+  "limitations": {
+    "IK_checked": false,
+    "environment_collision_checked": false,
+    "perfect_tracking_bridge": true,
+    "physical_success_claimed": false,
+    "recorded_successor_RGB_state_snapshot": true
+  },
+  "live_enabled": false,
+  "mode": "command_free_recorded_successor_observation",
+  "mux_selected": false,
+  "prefix_admission": {
+    "dynamics": {
+      "bridge_prefix_velocity_mismatch_mm_s": 36.962178378236885,
+      "first_rotation_delta_deg": 0.4288523709025897,
+      "first_xyz_axis_delta_mm": [
+        40.30178521681273,
+        32.39787220143123,
+        25.859626276074096
+      ],
+      "first_xyz_delta_mm": 57.81501782392355,
+      "initial_b_velocity_mm_s": [
+        37.39013671875,
+        -22.6116943359375,
+        -47.530517578125
+      ],
+      "max_acceleration_mm_s2": 1184.2246267916819,
+      "max_axis_velocity_mm_s": 61.08489990234375,
+      "max_velocity_mm_s": 80.70104380169317,
+      "prefix_steps": 15
+    },
+    "execution_dynamics": {
+      "acknowledged_command_span_steps": 1,
+      "command_history_steps": 2,
+      "continuation_steps": 1,
+      "crossfade_steps": 15,
+      "first_crossfade_velocity_mm_s": [
+        66.09256930576748,
+        -51.011985820918255,
+        -40.19759997209633
+      ],
+      "first_rotation_step_deg": 0.054536590945184815,
+      "first_xyz_axis_step_mm": [
+        2.203085643525583,
+        1.7003995273639418,
+        1.3399199990698776
+      ],
+      "max_acceleration_mm_s2": 1637.5456934518243,
+      "max_acceleration_transition_index": 11,
+      "max_acceleration_vector_mm_s2": [
+        -947.1236716692488,
+        873.4888181213392,
+        1010.7076398857203
+      ],
+      "max_acknowledged_rotation_span_deg": 0.05689795405395851,
+      "max_acknowledged_xyz_axis_span_mm": 6.087206197569458,
+      "max_axis_velocity_mm_s": 182.61618592708373,
+      "max_rotation_step_deg": 0.05689795405395851,
+      "max_velocity_mm_s": 269.3603521605674,
+      "max_xyz_axis_step_mm": 6.087206197569458,
+      "previous_command_velocity_mm_s": [
+        63.52313476761651,
+        -49.19629397357966,
+        -38.228591589772236
+      ]
+    },
+    "failure_reasons": [],
+    "gripper_compatibility_enforced": false,
+    "gripper_compatible": true,
+    "raw_prefix_acceleration_hard_reject": false,
+    "semantic_authority": "external_planner",
+    "splice_index": 0,
+    "valid": true
+  },
+  "robot_commands_published": 0,
+  "runtime_scheduling": {
+    "act_cpu_set": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "main_cpu_set": [
+      7,
+      8
+    ]
+  },
+  "schema_version": "a0509.task_c_handoff_v2_policy_shadow.v1",
+  "session_stats": {
+    "accepted_chunks": 1,
+    "queue_actions_consumed": 0,
+    "stale_chunks_dropped": 0,
+    "submitted_inferences": 1,
+    "warmup_inferences": 2
+  },
+  "successor_observation": {
+    "dataset_root": "external/datasets/a0509_blue_block_t9_zyz_positive_b_v1_20260909",
+    "episode": 15,
+    "frame": 416,
+    "timestamp_s": 13.866666793823242
+  },
+  "takeover_success": true,
+  "terminal_state": "RUN_B",
+  "validation_config": {
+    "path": "offline_tools/cross_task_handoff/validation_config_a0509_ramp9p5_v18.json",
+    "sha256": "be3d2038997118dbe956a1c0ce54ee2b75b615ebbb8e264562299ac7a3549c23"
+  },
+  "warmup_latency_ms": [
+    385.574827902019,
+    67.61107034981251
+  ]
+}

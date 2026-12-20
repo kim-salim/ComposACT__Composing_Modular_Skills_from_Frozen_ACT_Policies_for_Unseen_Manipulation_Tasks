@@ -1,0 +1,66 @@
+{
+  "schema_version": "a0509.composact.realtime_33ms_summary.v1",
+  "cohort": {
+    "transition_n": 31,
+    "unique_run_n": 30,
+    "operator_pair_n": 9,
+    "scope": "fixed_38_task_identity_and_exact_runtime_contract"
+  },
+  "definition": {
+    "nominal_control_hz": 30.0,
+    "nominal_period_ms": 33.333333333333336,
+    "boundary_interval": "first_bridge_control_command_ns - last_source_control_command_ns",
+    "control_period_overrun": "boundary_interval_ms - nominal_period_ms",
+    "strict_deadline_miss": "boundary_interval_ms > nominal_period_ms",
+    "full_slot_loss": "boundary_interval_ms >= 2 * nominal_period_ms"
+  },
+  "boundary_interval_ms": {
+    "n": 31,
+    "mean": 37.70462808109099,
+    "sample_sd": 2.9107283896569265,
+    "median": 37.779212929308414,
+    "iqr": 4.381384467706084,
+    "p95": 41.8682130984962,
+    "min": 33.13191793859005,
+    "max": 45.138190034776926
+  },
+  "control_period_overrun_ms": {
+    "n": 31,
+    "mean": 4.371294747757653,
+    "sample_sd": 2.9107283896569265,
+    "median": 4.445879595975079,
+    "iqr": 4.381384467706084,
+    "p95": 8.534879765162863,
+    "min": -0.20141539474328596,
+    "max": 11.80485670144359
+  },
+  "normalized_overrun_percent": {
+    "mean": 13.113884243272958,
+    "sample_sd": 8.732185168970778,
+    "median": 13.337638787925234,
+    "iqr": 13.144153403118253,
+    "p95": 25.604639295488585,
+    "min": -0.6042461842298578,
+    "max": 35.414570104330764
+  },
+  "deadline": {
+    "on_or_before_nominal_n": 2,
+    "strict_deadline_miss_n": 29,
+    "strict_deadline_miss_rate": 0.9354838709677419,
+    "full_slot_loss_n": 0,
+    "full_slot_loss_rate": 0.0
+  },
+  "period_ratio_bins": {
+    "at_or_below_1p00T": 2,
+    "over_1p00T_to_1p05T": 5,
+    "over_1p05T_to_1p10T": 5,
+    "over_1p10T_to_1p25T": 16,
+    "over_1p25T_below_2p00T": 3,
+    "at_or_above_2p00T": 0
+  },
+  "interpretation": {
+    "realtime_classification": "soft_real_time_continuity_observed; hard_deadline_compliance_not_demonstrated",
+    "actual_tcp_response_latency": "not_measured"
+  },
+  "source_samples": "experiments/results/strict_combined_samples.csv"
+}

@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>ComposACT · A0509 Semantic Dijkstra Lab</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <div id="loading-screen" class="loading-screen">
+      <div class="loader-orbit"><span></span><span></span><span></span></div>
+      <p>실제 T1~T11 semantic snapshot을 확인하는 중…</p>
+    </div>
+
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">A<span>↝</span>B</div>
+        <div>
+          <p class="eyebrow">A0509 · COMMAND-FREE RESEARCH TOOL</p>
+          <h1>Semantic Dijkstra Lab</h1>
+        </div>
+      </div>
+      <div class="header-status">
+        <span class="status-pill status-safe">로봇 연결 없음</span>
+        <span id="snapshot-status" class="status-pill">snapshot</span>
+        <button id="open-help" class="icon-button" type="button" aria-label="판정 기준 도움말">?</button>
+      </div>
+    </header>
+
+    <nav class="top-nav" aria-label="주 화면">
+      <button class="nav-tab active" data-view="planner" type="button">Dijkstra 실험</button>
+      <button class="nav-tab" data-view="semantic" type="button">T1~T11 Semantic</button>
+      <button class="nav-tab" data-view="evidence" type="button">근거·검증 범위</button>
+    </nav>
+
+    <main>
+      <section id="view-planner" class="view active">
+        <aside class="control-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">EXPERIMENT</p>
+              <h2>탐색 조건</h2>
+            </div>
+            <button id="reset-experiment" class="ghost-button compact" type="button">초기화</button>
+          </div>
+
+          <label class="field-label" for="scenario-select">시나리오</label>
+          <select id="scenario-select" class="select-control"></select>
+          <p id="scenario-description" class="field-hint"></p>
+
+          <details class="config-section" open>
+            <summary>초기 WorldState</summary>
+            <div id="initial-state-editor" class="state-editor"></div>
+          </details>
+
+          <details class="config-section" open>
+            <summary>Goal predicates</summary>
+            <p class="field-hint">체크한 필드만 목표 조건으로 사용합니다.</p>
+            <div id="goal-state-editor" class="state-editor goal-editor"></div>
+          </details>
+
+          <details class="config-section">
+            <summary>비용·제약</summary>
+            <div class="number-field">
+              <label for="switch-penalty">정책 전환 penalty</label>
+              <input id="switch-penalty" type="number" min="0" step="0.05" value="0.25" />
+            </div>
+            <div class="number-field">
+              <label for="continuation-penalty">동일 정책 연속 penalty</label>
+              <input id="continuation-penalty" type="number" min="0" step="0.05" value="0" />
+            </div>
+            <label class="switch-row">
+              <span>Forward-only ACT cursor</span>
+              <input id="forward-only" type="checkbox" checked />
+            </label>
+            <label class="switch-row">
+              <span>Level 2 registry 전환만</span>
+              <input id="level2-only" type="checkbox" />
+            </label>
+            <p class="field-hint">켜면 동일 정책 연속 실행은 허용하고, 정책 전환은 FLEXIBLE command-free V2 검증을 통과한 171개 edge만 사용합니다.</p>
+          </details>
+
+          <details class="config-section operator-config" open>
+            <summary>활성 Operator <span id="operator-count-badge" class="count-badge"></span></summary>
+            <div class="operator-toolbar">
+              <button id="enable-all-operators" class="ghost-button compact" type="button">전체</button>
+              <button id="disable-all-operators" class="ghost-button compact" type="button">해제</button>
+            </div>
+            <div id="operator-toggle-list" class="operator-toggle-list"></div>
+          </details>
+
+          <button id="run-search" class="primary-button" type="button">
+            <span class="button-icon">▶</span> Dijkstra 실행
+          </button>
+        </aside>
+
+        <div class="workspace">
+          <section class="verdict-card">
+            <div>
+              <p class="eyebrow">CURRENT RESULT</p>
+              <div class="verdict-line">
+                <span id="result-indicator" class="result-indicator idle"></span>
+                <h2 id="result-title">실험 조건을 설정하세요</h2>
+              </div>
+              <p id="result-subtitle">초기 스냅샷은 실제 T1~T11 semantic artifact에서 생성되었습니다.</p>
+            </div>
+            <div id="result-metrics" class="metric-strip"></div>
+          </section>
+
+          <section class="card plan-card">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">SELECTED PROGRAM</p>
+                <h3>선택 경로</h3>
+              </div>
+              <div id="policy-sequence" class="policy-sequence"></div>
+            </div>
+            <div id="plan-graph" class="plan-graph empty-state">
+              Dijkstra를 실행하면 world state와 operator 경로가 표시됩니다.
+            </div>
+          </section>
+
+          <section class="planner-grid">
+            <div class="card search-card">
+              <div class="card-heading">
+                <div>
+                  <p class="eyebrow">UNIFORM-COST SEARCH</p>
+                  <h3>탐색 재생</h3>
+                </div>
+                <span id="event-counter" class="mono-badge">0 / 0</span>
+              </div>
+              <div class="playback-controls">
+                <button id="event-start" class="icon-button" type="button" title="처음">|◀</button>
+                <button id="event-prev" class="icon-button" type="button" title="이전">◀</button>
+                <button id="event-play" class="icon-button play" type="button" title="재생">▶</button>
+                <button id="event-next" class="icon-button" type="button" title="다음">▶</button>
+                <button id="event-end" class="icon-button" type="button" title="끝">▶|</button>
+                <input id="event-slider" type="range" min="0" max="0" value="0" />
+              </div>
+              <div id="search-event-detail" class="event-detail empty-state">탐색 event가 없습니다.</div>
+              <div class="legend-row">
+                <span><i class="legend-dot initial"></i>초기</span>
+                <span><i class="legend-dot frontier"></i>frontier</span>
+                <span><i class="legend-dot expanded"></i>확장</span>
+                <span><i class="legend-dot current"></i>현재</span>
+                <span><i class="legend-dot selected"></i>선택 경로</span>
+              </div>
+              <div id="state-space-wrap" class="state-space-wrap">
+                <svg id="state-space-graph" role="img" aria-label="Dijkstra state-space graph"></svg>
+              </div>
+            </div>
+
+            <div class="card inspector-card">
+              <div class="card-heading">
+                <div>
+                  <p class="eyebrow">STATE INSPECTOR</p>
+                  <h3>상태·적용 가능성</h3>
+                </div>
+              </div>
+              <div id="state-inspector" class="empty-state">graph node를 클릭하거나 탐색을 재생하세요.</div>
+            </div>
+          </section>
+
+          <section class="card replay-card">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">SYMBOLIC REPLAY</p>
+                <h3>계획 단계별 상태 변화</h3>
+              </div>
+              <span id="goal-badge" class="status-pill">미실행</span>
+            </div>
+            <div id="replay-timeline" class="replay-timeline empty-state">선택된 계획이 없습니다.</div>
+          </section>
+
+          <section class="card readiness-card">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">PLANNER → TASK-C V2</p>
+                <h3>전환 edge 준비도</h3>
+              </div>
+              <span class="status-pill status-warn">실기 명령 없음</span>
+            </div>
+            <div id="edge-readiness" class="edge-readiness"></div>
+          </section>
+        </div>
+      </section>
+
+      <section id="view-semantic" class="view semantic-view">
+        <aside class="task-rail">
+          <p class="eyebrow">FROZEN ACT LIBRARY</p>
+          <h2>T1~T11</h2>
+          <div id="task-selector" class="task-selector"></div>
+          <div class="rail-note">
+            <strong>자료 해석</strong>
+            <p>구간은 실제 episode들의 gripper event와 TCP motion을 표준화한 semantic artifact입니다. component median은 실제 한 episode가 아닙니다.</p>
+          </div>
+        </aside>
+        <div class="semantic-workspace">
+          <section class="semantic-hero card">
+            <div>
+              <p id="semantic-task-id" class="eyebrow">TASK</p>
+              <h2 id="semantic-task-title"></h2>
+              <p id="semantic-task-description"></p>
+            </div>
+            <div id="semantic-task-metrics" class="metric-strip"></div>
+          </section>
+
+          <section class="card">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">SEMANTIC TIMELINE</p>
+                <h3>구간과 gripper event</h3>
+              </div>
+              <span class="field-hint">구간 또는 event를 클릭하세요</span>
+            </div>
+            <div id="semantic-timeline" class="semantic-timeline"></div>
+            <div id="semantic-event-row" class="semantic-event-row"></div>
+          </section>
+
+          <section class="semantic-detail-grid">
+            <div class="card">
+              <div class="card-heading">
+                <div>
+                  <p class="eyebrow">EVIDENCE DETAIL</p>
+                  <h3 id="semantic-detail-title">구간을 선택하세요</h3>
+                </div>
+              </div>
+              <div id="semantic-detail" class="empty-state">semantic segment를 클릭하면 state, 통계, 근거가 표시됩니다.</div>
+            </div>
+            <div class="card">
+              <div class="card-heading">
+                <div>
+                  <p class="eyebrow">PLANNER ABSTRACTION</p>
+                  <h3>연결된 Operator</h3>
+                </div>
+              </div>
+              <div id="semantic-operators" class="semantic-operators"></div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="view-evidence" class="view evidence-view">
+        <div class="evidence-layout">
+          <section class="card evidence-lead">
+            <p class="eyebrow">WHAT IS PROVEN?</p>
+            <h2>가능성은 세 단계로 분리합니다</h2>
+            <div class="level-grid">
+              <article class="level-card passed">
+                <span>LEVEL 1</span>
+                <h3>Symbolically plannable</h3>
+                <p>precondition, effect, forward cursor, 비용 계약으로 목표까지 경로가 존재합니다.</p>
+                <strong id="baseline-classification">확인 중</strong>
+              </article>
+              <article class="level-card pending">
+                <span>LEVEL 2</span>
+                <h3>Runtime contract ready</h3>
+                <p>각 edge의 V2 manifest, Bridge hard filter, fresh-prefix shadow 검증이 필요합니다.</p>
+                <strong>T4→T2→T4 command-free 충족</strong>
+              </article>
+              <article class="level-card blocked">
+                <span>LEVEL 3</span>
+                <h3>Physically validated</h3>
+                <p>bounded robot experiment에서 실제 성공한 경우에만 사용할 판정입니다.</p>
+                <strong>이번 GUI 범위 아님</strong>
+              </article>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">PHYSICAL SETUP OVERRIDES</p>
+                <h3>원본을 덮어쓰지 않은 명시적 해석</h3>
+              </div>
+            </div>
+            <div id="override-list" class="override-list"></div>
+          </section>
+
+          <section class="card">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">BASELINE VALIDATION</p>
+                <h3>2026-08-30 FLEXIBLE 검증 기준값</h3>
+              </div>
+            </div>
+            <div id="baseline-summary" class="baseline-summary"></div>
+          </section>
+
+          <section class="card">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">PROVENANCE</p>
+                <h3>입력 자료와 checksum</h3>
+              </div>
+            </div>
+            <div id="provenance-list" class="provenance-list"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="help-dialog" class="modal">
+      <form method="dialog">
+        <button class="modal-close icon-button" aria-label="닫기">×</button>
+        <p class="eyebrow">READ THIS FIRST</p>
+        <h2>이 GUI가 검증하는 것</h2>
+        <p>브라우저의 Dijkstra는 실제 T1~T11 artifact에서 추출한 semantic operator 계약을 사용합니다. 클릭하여 조건과 비용을 바꾸면 symbolic plan을 다시 계산합니다.</p>
+        <ul>
+          <li><strong>초록색 계획</strong>: 논리 계약상 가능한 순서입니다.</li>
+          <li><strong>V2 edge 준비도</strong>: edge별 exact manifest와 command-free shadow 유무를 별도로 표시합니다.</li>
+          <li><strong>실기 가능</strong>을 의미하지 않습니다. 이 앱에는 ROS, Live, MUX, ServoL, gripper 명령 코드가 없습니다.</li>
+        </ul>
+        <p>Forward-only를 끄는 기능은 알고리즘 비교용입니다. 현재 frozen whole-task ACT의 실제 계약에는 forward-only가 맞습니다.</p>
+      </form>
+    </dialog>
+
+    <dialog id="operator-dialog" class="modal operator-modal">
+      <form method="dialog">
+        <button class="modal-close icon-button" aria-label="닫기">×</button>
+        <div id="operator-dialog-content"></div>
+      </form>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="assets/app.js?v=composact-v29"></script>
+  </body>
+</html>

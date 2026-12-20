@@ -1,0 +1,231 @@
+{
+  "schema_version": "a0509.semantic_only_graph.v3",
+  "task_id": "t3",
+  "dataset_repo_id": "local/a0509_blue_block_t3",
+  "dataset_root": "external/datasets/a0509_blue_block_t3",
+  "associated_model_path": "external/checkpoints/act_a0509_blue_block_t3_bs32_40k_20260822/040000/pretrained_model",
+  "model_used_for_semantic_extraction": false,
+  "task_description": "Move the blue block off the black table",
+  "task_semantic_label": "move_blue_block_off_black_table",
+  "episode_count": 30,
+  "event_grammar": [
+    "C1",
+    "O1"
+  ],
+  "events": {
+    "C1": {
+      "semantic_label": "grasp_blue_block_on_black_table",
+      "label_ko": "검은 테이블의 파란 블록 파지",
+      "gripper_change": "open_to_closed",
+      "manipulated_object": "blue_block",
+      "semantic_effect": "blue_block_held",
+      "confidence": "high",
+      "representative_position_mm": [
+        408.7112121582031,
+        1.9674444794654846,
+        355.8815002441406
+      ]
+    },
+    "O1": {
+      "semantic_label": "release_blue_block_off_black_table",
+      "label_ko": "검은 테이블 밖에 파란 블록 방출",
+      "gripper_change": "closed_to_open",
+      "manipulated_object": "blue_block",
+      "semantic_effect": "blue_block_off_black_table",
+      "confidence": "high",
+      "representative_position_mm": [
+        384.6085510253906,
+        -210.88597869873047,
+        298.9331359863281
+      ]
+    }
+  },
+  "hierarchy": {
+    "task": "move_blue_block_off_black_table",
+    "subgoals": [
+      "acquire_blue_block_from_black_table",
+      "place_blue_block_off_black_table",
+      "finish_task"
+    ]
+  },
+  "state_nodes": [
+    {
+      "node_id": "START",
+      "summary": "G: open\nBlock: black table\nHeld: none",
+      "semantic_state": {
+        "gripper": "open",
+        "blue_block": "on_black_table",
+        "held_object": "none"
+      }
+    },
+    {
+      "node_id": "C1",
+      "summary": "G: closed\nBlock: held\nHeld: blue block",
+      "semantic_state": {
+        "gripper": "closed",
+        "blue_block": "held",
+        "held_object": "blue_block"
+      }
+    },
+    {
+      "node_id": "O1",
+      "summary": "G: open\nBlock: off black table\nHeld: none",
+      "semantic_state": {
+        "gripper": "open",
+        "blue_block": "off_black_table",
+        "held_object": "none"
+      }
+    },
+    {
+      "node_id": "TAIL",
+      "summary": "G: open\nState unchanged",
+      "semantic_state": {
+        "gripper": "open",
+        "blue_block": "off_black_table",
+        "held_object": "none"
+      }
+    }
+  ],
+  "semantic_notes": [],
+  "segments": [
+    {
+      "spec": {
+        "segment_id": "S1",
+        "parent_subgoal": "acquire_blue_block_from_black_table",
+        "semantic_label": "approach_blue_block_on_black_table",
+        "label_ko": "검은 테이블의 파란 블록으로 접근",
+        "start_anchor": "START",
+        "end_anchor": "C1",
+        "gripper_semantics": "open; closes at C1",
+        "manipulated_object": "blue_block",
+        "entry_state": {
+          "gripper": "open",
+          "blue_block": "on_black_table",
+          "held_object": "none"
+        },
+        "exit_state": {
+          "gripper": "closed",
+          "blue_block": "held",
+          "held_object": "blue_block"
+        },
+        "evidence": [
+          "TASK_DESCRIPTION",
+          "C1",
+          "TCP approach motion",
+          "prior multi-camera review"
+        ],
+        "confidence": "high"
+      },
+      "path_length_mm": {
+        "median": 272.52339244960865,
+        "mean": 284.6422843564169,
+        "std": 47.58578711131009,
+        "min": 224.46049269565566,
+        "max": 437.585678103828
+      },
+      "phase_residual_mm": {
+        "p90_mean": 29.84178472360312,
+        "p95_max": 94.28284419238325
+      }
+    },
+    {
+      "spec": {
+        "segment_id": "S2",
+        "parent_subgoal": "place_blue_block_off_black_table",
+        "semantic_label": "lift_transport_and_align_blue_block_off_black_table",
+        "label_ko": "파란 블록을 들어 검은 테이블 밖으로 운반·정렬",
+        "start_anchor": "C1",
+        "end_anchor": "O1",
+        "gripper_semantics": "closed; opens at O1",
+        "manipulated_object": "blue_block",
+        "entry_state": {
+          "gripper": "closed",
+          "blue_block": "held",
+          "held_object": "blue_block"
+        },
+        "exit_state": {
+          "gripper": "open",
+          "blue_block": "off_black_table",
+          "held_object": "none"
+        },
+        "evidence": [
+          "TASK_DESCRIPTION",
+          "C1-O1",
+          "TCP lift/transport",
+          "prior multi-camera review"
+        ],
+        "confidence": "high"
+      },
+      "path_length_mm": {
+        "median": 511.92013742725084,
+        "mean": 514.1360676709478,
+        "std": 44.8111486671996,
+        "min": 416.6332057094929,
+        "max": 614.154924724813
+      },
+      "phase_residual_mm": {
+        "p90_mean": 41.50358054412798,
+        "p95_max": 93.38606474094854
+      }
+    },
+    {
+      "spec": {
+        "segment_id": "S3",
+        "parent_subgoal": "finish_task",
+        "semantic_label": "retract_after_releasing_blue_block_off_black_table",
+        "label_ko": "블록을 놓은 뒤 방출 영역에서 후퇴",
+        "start_anchor": "O1",
+        "end_anchor": "END",
+        "gripper_semantics": "open",
+        "manipulated_object": null,
+        "entry_state": {
+          "gripper": "open",
+          "blue_block": "off_black_table",
+          "held_object": "none"
+        },
+        "exit_state": {
+          "gripper": "open",
+          "blue_block": "off_black_table",
+          "held_object": "none"
+        },
+        "evidence": [
+          "O1",
+          "TCP post-release motion"
+        ],
+        "confidence": "medium"
+      },
+      "path_length_mm": {
+        "median": 405.94630892909294,
+        "mean": 407.20228871224396,
+        "std": 41.09358010511771,
+        "min": 343.17740969434686,
+        "max": 500.5957746978097
+      },
+      "phase_residual_mm": {
+        "p90_mean": 49.68409277297687,
+        "p95_max": 65.06472367086177
+      }
+    }
+  ],
+  "representative": {
+    "synthetic": "component median XYZ at each semantic phase",
+    "individual_episode_selected": false
+  },
+  "standardization": {
+    "axis": "per-segment Cartesian arc-length phase 0..1",
+    "coordinate_frame": "Doosan base",
+    "units": "mm",
+    "phase_points": 101,
+    "frame_number_average_used": false,
+    "image_pixel_average_used": false
+  },
+  "scope": {
+    "semantic_information_only": true,
+    "transition_fitness_included": false,
+    "spherical_boundaries_included": false,
+    "bridge_planning_included": false,
+    "robot_executable": false,
+    "original_dataset_modified": false,
+    "model_modified": false
+  }
+}

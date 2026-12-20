@@ -1,0 +1,137 @@
+{
+  "bridge": {
+    "duration_s": 4.0,
+    "nominal_length_mm": 390.62967310737304,
+    "transport_floor_mm": null
+  },
+  "composition_id": "t1_open_white_container__to__t8_acquire_top_block_from_stack",
+  "generation": {
+    "bridge_admission_mode": "flexible_level2",
+    "bridge_algorithm": "cubic_bezier_fixed",
+    "method": "flexible_reference",
+    "reference_only": true,
+    "runtime_successor_reference": {
+      "authority": "bridge_reference_and_metadata_only",
+      "interior_path_margin_mm": 15.0,
+      "phase_window": [
+        0.0,
+        1.0
+      ],
+      "runtime_phase_gate": false,
+      "selected_reference_phase": 0.9400000000000001,
+      "selection_method": "minimum_semantic_prefix_bridge_suffix_with_empirical_interior_margin_v1",
+      "semantic_local_objective": {
+        "bridge_length_mm": 390.62967310737304,
+        "source_prefix_mm": 514.627314665321,
+        "successor_suffix_mm": 23.054791138588826,
+        "total_length_mm": 928.3117789112829
+      },
+      "support_bank": "t8_s1_entry_reference_bank.json"
+    },
+    "tangent_regularization": {
+      "maximum_endpoint_speed_adjustment_mm_s": null,
+      "minimum_handle_chord_ratio": 0.0
+    }
+  },
+  "handoff_id": "h_semantic_c952d410cb0a",
+  "schema_version": "a0509.task_c_handoff_episode.v2",
+  "source": {
+    "approach_frames": 3,
+    "commit_radius_mm": 20.0,
+    "commit_stable_frames": 3,
+    "direction_cosine_minimum": 0.7,
+    "nominal_pose": {
+      "orientation_quat_xyzw": [
+        0.00011382130372881645,
+        0.9729595715411903,
+        0.00043013286571497194,
+        0.2309750509834605
+      ],
+      "position_mm": [
+        329.9912414550781,
+        -3.39165997505188,
+        516.1929321289062
+      ]
+    },
+    "nominal_velocity_mm_s": [
+      2.453586870522194,
+      4.089800563421593,
+      -0.8094747486337714
+    ],
+    "phase": 1.0,
+    "prearm_radius_mm": 40.0,
+    "segment": "S2",
+    "semantic": {
+      "contact_mode": "free_motion_assumed",
+      "entry_preconditions": [
+        "blue_block=on_black_table",
+        "gripper=open",
+        "held_object=none",
+        "white_container=closed"
+      ],
+      "gripper_state": "open",
+      "held_object": "none",
+      "semantic_state": "manipulate_white_container_open"
+    },
+    "support_episode": 20,
+    "support_frame": 454,
+    "support_orientation_radius_deg": 30.0,
+    "support_radius_mm": 25.32882761217385,
+    "task": "T1"
+  },
+  "successor": {
+    "approach_frames": 3,
+    "commit_radius_mm": 20.0,
+    "commit_stable_frames": 3,
+    "direction_cosine_minimum": 0.7,
+    "nominal_pose": {
+      "orientation_quat_xyzw": [
+        0.0011607798679121612,
+        0.962888119861186,
+        0.005107201439470781,
+        0.2698500281892617
+      ],
+      "position_mm": [
+        572.314453125,
+        246.3083953857422,
+        344.070068359375
+      ]
+    },
+    "nominal_velocity_mm_s": [
+      6.011500961944481,
+      -8.211460610100312,
+      -16.6270208514408
+    ],
+    "phase": 0.9400000000000001,
+    "prearm_radius_mm": 40.0,
+    "segment": "S1",
+    "semantic": {
+      "contact_mode": "free_motion_assumed",
+      "entry_preconditions": [
+        "gripper=open",
+        "held_object=none",
+        "moving_blue_block=on_top_of_support_blue_block",
+        "stack=assembled",
+        "support_blue_block=on_black_table"
+      ],
+      "gripper_state": "open",
+      "held_object": "none",
+      "semantic_state": "approach_top_blue_block_on_support_block"
+    },
+    "support_episode": 10,
+    "support_frame": 214,
+    "support_orientation_radius_deg": 30.0,
+    "support_radius_mm": 90.0,
+    "task": "T8"
+  },
+  "validation": {
+    "collision_checked": false,
+    "dry_run_only": true,
+    "hard_filter_passed": false,
+    "ik_checked": false,
+    "robot_executable": false,
+    "semantic_authority": "external_planner",
+    "semantic_checks_enforced_by_runtime": false,
+    "semantic_diagnostics": []
+  }
+}

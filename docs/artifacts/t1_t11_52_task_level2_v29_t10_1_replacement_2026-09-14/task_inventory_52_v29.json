@@ -1,0 +1,3405 @@
+{
+  "base_v26_inventory": "docs/artifacts/t1_t11_52_task_level2_v26_2026-09-11/task_inventory_52_v26.json",
+  "base_v26_inventory_sha256": "8838b41822aec0f8941a6a8d43ff45e271b5fbdbee584d907f36f06c1e8244e7",
+  "base_v27_inventory": "docs/artifacts/t1_t11_52_task_level2_v27_t5_start_trial_2026-09-11/task_inventory_52_v27.json",
+  "base_v27_inventory_sha256": "e78185871b22080b387aeb9005de883f0db58c51f2b251d7a600baf514a5e103",
+  "base_v28_inventory": "docs/artifacts/t1_t11_52_task_level2_v28_t1_t8_semantic_local_2026-09-12/task_inventory_52_v28.json",
+  "base_v28_inventory_sha256": "dee01363881210d3bce056f2866197b6846236a36b2e781fea2b95a99a923c5e",
+  "classification_contract": {
+    "LEVEL_2_OPERATOR_TRIAL_READY": "all variants compile after explicit operator-authorized T5.A initial-start admission; physical success is not claimed",
+    "LEVEL_2_PHYSICAL_REVALIDATION_REQUIRED": "all variants compile, but retained physical failure/regression evidence exists",
+    "LEVEL_2_RUNTIME_READY": "all variants compile; no retained physical/start warning",
+    "T10_1_REPLACEMENT_REQUIRES_PHYSICAL_REVALIDATION": "new T10_1 geometry and frozen-successor shadows passed offline; old T10 physical success is retained only as historical context",
+    "compile_pass_is_not_physical_success": true
+  },
+  "counts": {
+    "compile_pass_inputs": 120,
+    "concrete_inputs": 120,
+    "level1_start_certification_types": 0,
+    "level2_compile_ready_types": 52,
+    "level2_operator_trial_ready_types": 10,
+    "level2_runtime_ready_types": 34,
+    "operator_trial_start_inputs": 18,
+    "physical_revalidation_types": 8,
+    "plan_found_inputs": 120,
+    "start_blocked_inputs": 0,
+    "t10_1_replacement_affected_types": 7,
+    "t10_1_replacement_operator_trial_overlap_types": 2,
+    "task_types": 52
+  },
+  "physical_validation_performed": false,
+  "release_id": "a0509_t1_t11_level2_v29_t10_1_replacement_20260914",
+  "robot_commands_published": 0,
+  "scenarios": [
+    {
+      "audit_id": "E001",
+      "compile_all_variants": true,
+      "description_ko": "개폐 상태 무관. 기준/실제 경로: T2.A → T3.D. 4개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #08",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "right_floor",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_01_e001",
+      "initial_state": {
+        "blue_block_location": "left_floor",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 01. 왼쪽 바닥 → 오른쪽 바닥",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 1,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "01_E001_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "01_E001_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "01_E001_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "01_E001_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E004",
+      "compile_all_variants": true,
+      "description_ko": "개폐 상태 무관. 기준/실제 경로: T2.A → T9.D. 4개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #09",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "drawer_top",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_02_e004",
+      "initial_state": {
+        "blue_block_location": "left_floor",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 02. 왼쪽 바닥 → 서랍 위",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 2,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "02_E004_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "02_E004_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "02_E004_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "02_E004_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E007",
+      "compile_all_variants": true,
+      "description_ko": "개폐 상태 무관. 기준/실제 경로: T2.A → T6.S. 4개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #10",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "stacked",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "assembled",
+        "support_blue_block_location": "black_table"
+      },
+      "id": "v27_52_03_e007",
+      "initial_state": {
+        "blue_block_location": "left_floor",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unassembled",
+        "support_blue_block_location": "black_table",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 03. 왼쪽 바닥 → 블록 쌓기",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 3,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "03_E007_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "03_E007_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "03_E007_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "03_E007_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E012",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림, 목표 서랍=닫힘. 기준/실제 경로: T2.A → T4.D → T4.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "drawer",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_04_e012",
+      "initial_state": {
+        "blue_block_location": "left_floor",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 04. 왼쪽 바닥 → 서랍 내부",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 4,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "04_E012_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "04_E012_Dopen_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E013",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘, 목표 서랍=닫힘. 기준/실제 경로: T4.O → T2.A → T4.D → T4.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다. 실물 재검증 전 실행 승격으로 간주하지 않습니다.",
+      "empirical_history": "과거 성공 #11; 이후 높이 회귀 보고(해결 근거 없음)",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_PHYSICAL_REVALIDATION_REQUIRED",
+      "goal": {
+        "blue_block_location": "drawer",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_05_e013",
+      "initial_state": {
+        "blue_block_location": "left_floor",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 05. 왼쪽 바닥 → 서랍 내부",
+      "physical_warnings": [
+        "HEIGHT_REGRESSION_REPORTED_NO_RESOLUTION_EVIDENCE"
+      ],
+      "runtime_level": "LEVEL_2",
+      "task_number": 5,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T4.open_drawer",
+            "T2.acquire_from_floor",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "05_E013_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T4.open_drawer",
+            "T2.acquire_from_floor",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "05_E013_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E014",
+      "compile_all_variants": true,
+      "description_ko": "초기 컨테이너=열림. 기준/실제 경로: T2.A → T1.D. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "white_container",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_06_e014",
+      "initial_state": {
+        "blue_block_location": "left_floor",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "open"
+      },
+      "name_ko": "LEVEL 2 · 06. 왼쪽 바닥 → 흰 컨테이너",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 6,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "06_E014_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T2.acquire_from_floor",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "06_E014_Dclosed_Wopen"
+        }
+      ]
+    },
+    {
+      "audit_id": "E015",
+      "compile_all_variants": true,
+      "description_ko": "초기 컨테이너=닫힘. 기준/실제 경로: T1.O → T2.A → T1.D. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #12",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "white_container",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_07_e015",
+      "initial_state": {
+        "blue_block_location": "left_floor",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 07. 왼쪽 바닥 → 흰 컨테이너",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 7,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T1.open_white_container",
+            "T2.acquire_from_floor",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "07_E015_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T1.open_white_container",
+            "T2.acquire_from_floor",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "07_E015_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E020",
+      "compile_all_variants": true,
+      "description_ko": "개폐 상태 무관. 기준/실제 경로: T11.A → T10.D. 4개 개폐 입력을 authoritative planner/compiler로 검사했습니다. T10_1 교체 edge는 새 command-free 검증을 통과했으나 실물 재검증 전입니다.",
+      "empirical_history": "사용자 보고 성공 #14; 기존 T10 실증 이력은 T10_1 실증으로 이전하지 않음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_PHYSICAL_REVALIDATION_REQUIRED",
+      "goal": {
+        "blue_block_location": "left_floor",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_08_e020",
+      "initial_state": {
+        "blue_block_location": "right_floor",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 08. 오른쪽 바닥 → 왼쪽 바닥",
+      "physical_warnings": [
+        "T10_1_REPLACEMENT_REQUIRES_PHYSICAL_REVALIDATION"
+      ],
+      "runtime_level": "LEVEL_2",
+      "task_number": 8,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "08_E020_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "08_E020_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "08_E020_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "08_E020_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E023",
+      "compile_all_variants": true,
+      "description_ko": "개폐 상태 무관. 기준/실제 경로: T11.A → T9.D. 4개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #15",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "drawer_top",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_09_e023",
+      "initial_state": {
+        "blue_block_location": "right_floor",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 09. 오른쪽 바닥 → 서랍 위",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 9,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "09_E023_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "09_E023_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "09_E023_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "09_E023_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E026",
+      "compile_all_variants": true,
+      "description_ko": "개폐 상태 무관. 기준/실제 경로: T11.A → T6.S. 4개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #16",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "stacked",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "assembled",
+        "support_blue_block_location": "black_table"
+      },
+      "id": "v27_52_10_e026",
+      "initial_state": {
+        "blue_block_location": "right_floor",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unassembled",
+        "support_blue_block_location": "black_table",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 10. 오른쪽 바닥 → 블록 쌓기",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 10,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "10_E026_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "10_E026_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "10_E026_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "10_E026_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E031",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림, 목표 서랍=닫힘. 기준/실제 경로: T11.A → T4.D → T4.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #17",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "drawer",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_11_e031",
+      "initial_state": {
+        "blue_block_location": "right_floor",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 11. 오른쪽 바닥 → 서랍 내부",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 11,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "11_E031_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "11_E031_Dopen_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E032",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘, 목표 서랍=닫힘. 기준/실제 경로: T4.O → T11.A → T4.D → T4.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "drawer",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_12_e032",
+      "initial_state": {
+        "blue_block_location": "right_floor",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 12. 오른쪽 바닥 → 서랍 내부",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 12,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T4.open_drawer",
+            "T11.acquire_from_right_floor",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "12_E032_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T4.open_drawer",
+            "T11.acquire_from_right_floor",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "12_E032_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E033",
+      "compile_all_variants": true,
+      "description_ko": "초기 컨테이너=열림. 기준/실제 경로: T11.A → T1.D. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #18",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "white_container",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_13_e033",
+      "initial_state": {
+        "blue_block_location": "right_floor",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "open"
+      },
+      "name_ko": "LEVEL 2 · 13. 오른쪽 바닥 → 흰 컨테이너",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 13,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "13_E033_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T11.acquire_from_right_floor",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "13_E033_Dclosed_Wopen"
+        }
+      ]
+    },
+    {
+      "audit_id": "E034",
+      "compile_all_variants": true,
+      "description_ko": "초기 컨테이너=닫힘. 기준/실제 경로: T1.O → T11.A → T1.D. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "white_container",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_14_e034",
+      "initial_state": {
+        "blue_block_location": "right_floor",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 14. 오른쪽 바닥 → 흰 컨테이너",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 14,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T1.open_white_container",
+            "T11.acquire_from_right_floor",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "14_E034_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T1.open_white_container",
+            "T11.acquire_from_right_floor",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "14_E034_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E039",
+      "compile_all_variants": true,
+      "description_ko": "개폐 상태 무관. 기준/실제 경로: T7.A → T3.D. 4개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #20",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "right_floor",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_15_e039",
+      "initial_state": {
+        "blue_block_location": "drawer_top",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 15. 서랍 위 → 오른쪽 바닥",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 15,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "15_E039_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "15_E039_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "15_E039_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "15_E039_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E042",
+      "compile_all_variants": true,
+      "description_ko": "개폐 상태 무관. 기준/실제 경로: T7.A → T10.D. 4개 개폐 입력을 authoritative planner/compiler로 검사했습니다. T10_1 교체 edge는 새 command-free 검증을 통과했으나 실물 재검증 전입니다.",
+      "empirical_history": "사용자 보고 성공 #21; 기존 T10 실증 이력은 T10_1 실증으로 이전하지 않음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_PHYSICAL_REVALIDATION_REQUIRED",
+      "goal": {
+        "blue_block_location": "left_floor",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_16_e042",
+      "initial_state": {
+        "blue_block_location": "drawer_top",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 16. 서랍 위 → 왼쪽 바닥",
+      "physical_warnings": [
+        "T10_1_REPLACEMENT_REQUIRES_PHYSICAL_REVALIDATION"
+      ],
+      "runtime_level": "LEVEL_2",
+      "task_number": 16,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "16_E042_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "16_E042_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "16_E042_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "16_E042_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E045",
+      "compile_all_variants": true,
+      "description_ko": "개폐 상태 무관. 기준/실제 경로: T7.A → T6.S. 4개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #22",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "stacked",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "assembled",
+        "support_blue_block_location": "black_table"
+      },
+      "id": "v27_52_17_e045",
+      "initial_state": {
+        "blue_block_location": "drawer_top",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unassembled",
+        "support_blue_block_location": "black_table",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 17. 서랍 위 → 블록 쌓기",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 17,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "17_E045_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "17_E045_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "17_E045_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "17_E045_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E050",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림, 목표 서랍=닫힘. 기준/실제 경로: T7.A → T4.D → T4.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "drawer",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_18_e050",
+      "initial_state": {
+        "blue_block_location": "drawer_top",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 18. 서랍 위 → 서랍 내부",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 18,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "18_E050_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "18_E050_Dopen_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E051",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘, 목표 서랍=닫힘. 기준/실제 경로: T4.O → T7.A → T4.D → T4.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #23",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "drawer",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_19_e051",
+      "initial_state": {
+        "blue_block_location": "drawer_top",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 19. 서랍 위 → 서랍 내부",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 19,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T4.open_drawer",
+            "T7.acquire_from_drawer_top",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "19_E051_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T4.open_drawer",
+            "T7.acquire_from_drawer_top",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "19_E051_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E052",
+      "compile_all_variants": true,
+      "description_ko": "초기 컨테이너=열림. 기준/실제 경로: T7.A → T1.D. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "white_container",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_20_e052",
+      "initial_state": {
+        "blue_block_location": "drawer_top",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "open"
+      },
+      "name_ko": "LEVEL 2 · 20. 서랍 위 → 흰 컨테이너",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 20,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "20_E052_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T7.acquire_from_drawer_top",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "20_E052_Dclosed_Wopen"
+        }
+      ]
+    },
+    {
+      "audit_id": "E053",
+      "compile_all_variants": true,
+      "description_ko": "초기 컨테이너=닫힘. 기준/실제 경로: T1.O → T7.A → T1.D. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #24",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "white_container",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_21_e053",
+      "initial_state": {
+        "blue_block_location": "drawer_top",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 21. 서랍 위 → 흰 컨테이너",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 21,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T1.open_white_container",
+            "T7.acquire_from_drawer_top",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "21_E053_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T1.open_white_container",
+            "T7.acquire_from_drawer_top",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "21_E053_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E082",
+      "compile_all_variants": true,
+      "description_ko": "개폐 상태 무관. 기준/실제 경로: T8.A → T3.D. 4개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #32",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "right_floor",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unassembled",
+        "support_blue_block_location": "black_table"
+      },
+      "id": "v27_52_22_e082",
+      "initial_state": {
+        "blue_block_location": "stacked",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "assembled",
+        "support_blue_block_location": "black_table",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 22. 쌓인 위쪽 블록 → 오른쪽 바닥",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 22,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "22_E082_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "22_E082_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "22_E082_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "22_E082_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E085",
+      "compile_all_variants": true,
+      "description_ko": "개폐 상태 무관. 기준/실제 경로: T8.A → T10.D. 4개 개폐 입력을 authoritative planner/compiler로 검사했습니다. T10_1 교체 edge는 새 command-free 검증을 통과했으나 실물 재검증 전입니다.",
+      "empirical_history": "사용자 보고 성공 #33; 기존 T10 실증 이력은 T10_1 실증으로 이전하지 않음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_PHYSICAL_REVALIDATION_REQUIRED",
+      "goal": {
+        "blue_block_location": "left_floor",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unassembled",
+        "support_blue_block_location": "black_table"
+      },
+      "id": "v27_52_23_e085",
+      "initial_state": {
+        "blue_block_location": "stacked",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "assembled",
+        "support_blue_block_location": "black_table",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 23. 쌓인 위쪽 블록 → 왼쪽 바닥",
+      "physical_warnings": [
+        "T10_1_REPLACEMENT_REQUIRES_PHYSICAL_REVALIDATION"
+      ],
+      "runtime_level": "LEVEL_2",
+      "task_number": 23,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "23_E085_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "23_E085_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "23_E085_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "23_E085_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E088",
+      "compile_all_variants": true,
+      "description_ko": "개폐 상태 무관. 기준/실제 경로: T8.A → T9.D. 4개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #34",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "drawer_top",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unassembled",
+        "support_blue_block_location": "black_table"
+      },
+      "id": "v27_52_24_e088",
+      "initial_state": {
+        "blue_block_location": "stacked",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "assembled",
+        "support_blue_block_location": "black_table",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 24. 쌓인 위쪽 블록 → 서랍 위",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 24,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "24_E088_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "24_E088_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "24_E088_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "24_E088_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E093",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림, 목표 서랍=닫힘. 기준/실제 경로: T8.A → T4.D → T4.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "drawer",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unassembled",
+        "support_blue_block_location": "black_table"
+      },
+      "id": "v27_52_25_e093",
+      "initial_state": {
+        "blue_block_location": "stacked",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "assembled",
+        "support_blue_block_location": "black_table",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 25. 쌓인 위쪽 블록 → 서랍 내부",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 25,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "25_E093_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "25_E093_Dopen_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E094",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘, 목표 서랍=닫힘. 기준/실제 경로: T4.O → T8.A → T4.D → T4.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다. 실물 재검증 전 실행 승격으로 간주하지 않습니다.",
+      "empirical_history": "#35 미확정/실물 전환 실패 기록(F1; 해결 근거 없음)",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_PHYSICAL_REVALIDATION_REQUIRED",
+      "goal": {
+        "blue_block_location": "drawer",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unassembled",
+        "support_blue_block_location": "black_table"
+      },
+      "id": "v27_52_26_e094",
+      "initial_state": {
+        "blue_block_location": "stacked",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "assembled",
+        "support_blue_block_location": "black_table",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 26. 쌓인 위쪽 블록 → 서랍 내부",
+      "physical_warnings": [
+        "F1_T4_OPEN_TO_T8_ACQUIRE_PHYSICAL_TRANSITION_FAILURE"
+      ],
+      "runtime_level": "LEVEL_2",
+      "task_number": 26,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T4.open_drawer",
+            "T8.acquire_top_block_from_stack",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "26_E094_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T4.open_drawer",
+            "T8.acquire_top_block_from_stack",
+            "T4.deliver_to_drawer",
+            "T4.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "26_E094_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E095",
+      "compile_all_variants": true,
+      "description_ko": "초기 컨테이너=열림. 기준/실제 경로: T8.A → T1.D. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "white_container",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unassembled",
+        "support_blue_block_location": "black_table"
+      },
+      "id": "v27_52_27_e095",
+      "initial_state": {
+        "blue_block_location": "stacked",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "assembled",
+        "support_blue_block_location": "black_table",
+        "white_container": "open"
+      },
+      "name_ko": "LEVEL 2 · 27. 쌓인 위쪽 블록 → 흰 컨테이너",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 27,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "27_E095_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T8.acquire_top_block_from_stack",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "27_E095_Dclosed_Wopen"
+        }
+      ]
+    },
+    {
+      "audit_id": "E096",
+      "bridge_revalidation": {
+        "offline_takeover_passed": true,
+        "physical_retry_required": true,
+        "release": "v28"
+      },
+      "compile_all_variants": true,
+      "description_ko": "초기 컨테이너=닫힘. 기준/실제 경로: T1.O → T8.A → T1.D. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다. 실물 재검증 전 실행 승격으로 간주하지 않습니다. v28에서는 T1.O→T8.A Bridge를 최신 T8의 30-episode medoid와 semantic-local 목적함수로 재선정했으며, offline shadow는 통과했지만 실물 재시도 성공 전까지 기존 실패 경고를 유지합니다.",
+      "empirical_history": "#36 중단/실물 전환 실패 기록(F2; 해결 근거 없음)",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_PHYSICAL_REVALIDATION_REQUIRED",
+      "goal": {
+        "blue_block_location": "white_container",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unassembled",
+        "support_blue_block_location": "black_table"
+      },
+      "id": "v27_52_28_e096",
+      "initial_state": {
+        "blue_block_location": "stacked",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "assembled",
+        "support_blue_block_location": "black_table",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 28. 쌓인 위쪽 블록 → 흰 컨테이너",
+      "physical_warnings": [
+        "F2_T1_OPEN_TO_T8_ACQUIRE_PHYSICAL_TRANSITION_FAILURE",
+        "V28_OFFLINE_REVALIDATED_PHYSICAL_RETRY_REQUIRED"
+      ],
+      "runtime_level": "LEVEL_2",
+      "task_number": 28,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T1.open_white_container",
+            "T8.acquire_top_block_from_stack",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "28_E096_Dopen_Wclosed"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T1.open_white_container",
+            "T8.acquire_top_block_from_stack",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "28_E096_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E058",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림. 기준/실제 경로: T5.A → T3.D. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다. T5.A 초기 진입은 사용자 승인 실물 시험 대상으로 허용됐으며 물리 성공 인증을 의미하지 않습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_OPERATOR_TRIAL_READY",
+      "goal": {
+        "blue_block_location": "right_floor",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_29_e058",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 29. 서랍 내부 → 오른쪽 바닥",
+      "operator_trial_start_admission": {
+        "common_prep_entry_bridge_validated": false,
+        "operator_id": "T5.acquire_from_drawer",
+        "physical_validation_performed": false,
+        "status": "operator_authorized_experimental"
+      },
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 29,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "29_E058_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "29_E058_Dopen_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E060",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림, 목표 서랍=닫힘. 기준/실제 경로: T5.A → T3.D → T5.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다. T5.A 초기 진입은 사용자 승인 실물 시험 대상으로 허용됐으며 물리 성공 인증을 의미하지 않습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_OPERATOR_TRIAL_READY",
+      "goal": {
+        "blue_block_location": "right_floor",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_30_e060",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 30. 서랍 내부 → 오른쪽 바닥",
+      "operator_trial_start_admission": {
+        "common_prep_entry_bridge_validated": false,
+        "operator_id": "T5.acquire_from_drawer",
+        "physical_validation_performed": false,
+        "status": "operator_authorized_experimental"
+      },
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 30,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T3.deliver_to_floor",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "30_E060_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T3.deliver_to_floor",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "30_E060_Dopen_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E062",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림. 기준/실제 경로: T5.A → T10.D. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다. T5.A 초기 진입은 사용자 승인 실물 시험 대상으로 허용됐으며 물리 성공 인증을 의미하지 않습니다. T10_1 교체 edge는 새 command-free 검증을 통과했으나 실물 재검증 전입니다.",
+      "empirical_history": "사용자 보고 성공 #25; 현재 start 인증과 별개; 기존 T10 실증 이력은 T10_1 실증으로 이전하지 않음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_OPERATOR_TRIAL_READY",
+      "goal": {
+        "blue_block_location": "left_floor",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_31_e062",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 31. 서랍 내부 → 왼쪽 바닥",
+      "operator_trial_start_admission": {
+        "common_prep_entry_bridge_validated": false,
+        "operator_id": "T5.acquire_from_drawer",
+        "physical_validation_performed": false,
+        "status": "operator_authorized_experimental"
+      },
+      "physical_warnings": [
+        "T10_1_REPLACEMENT_REQUIRES_PHYSICAL_REVALIDATION"
+      ],
+      "runtime_level": "LEVEL_2",
+      "task_number": 31,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "31_E062_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "31_E062_Dopen_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E064",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림, 목표 서랍=닫힘. 기준/실제 경로: T5.A → T10.D → T5.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다. T5.A 초기 진입은 사용자 승인 실물 시험 대상으로 허용됐으며 물리 성공 인증을 의미하지 않습니다. T10_1 교체 edge는 새 command-free 검증을 통과했으나 실물 재검증 전입니다.",
+      "empirical_history": "직접 시도 기록 없음; 기존 T10 실증 이력은 T10_1 실증으로 이전하지 않음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_OPERATOR_TRIAL_READY",
+      "goal": {
+        "blue_block_location": "left_floor",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_32_e064",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 32. 서랍 내부 → 왼쪽 바닥",
+      "operator_trial_start_admission": {
+        "common_prep_entry_bridge_validated": false,
+        "operator_id": "T5.acquire_from_drawer",
+        "physical_validation_performed": false,
+        "status": "operator_authorized_experimental"
+      },
+      "physical_warnings": [
+        "T10_1_REPLACEMENT_REQUIRES_PHYSICAL_REVALIDATION"
+      ],
+      "runtime_level": "LEVEL_2",
+      "task_number": 32,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T10.deliver_to_left_floor",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "32_E064_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T10.deliver_to_left_floor",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "32_E064_Dopen_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E066",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림. 기준/실제 경로: T5.A → T9.D. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다. T5.A 초기 진입은 사용자 승인 실물 시험 대상으로 허용됐으며 물리 성공 인증을 의미하지 않습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_OPERATOR_TRIAL_READY",
+      "goal": {
+        "blue_block_location": "drawer_top",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_33_e066",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 33. 서랍 내부 → 서랍 위",
+      "operator_trial_start_admission": {
+        "common_prep_entry_bridge_validated": false,
+        "operator_id": "T5.acquire_from_drawer",
+        "physical_validation_performed": false,
+        "status": "operator_authorized_experimental"
+      },
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 33,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "33_E066_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "33_E066_Dopen_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E068",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림, 목표 서랍=닫힘. 기준/실제 경로: T5.A → T9.D → T5.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다. T5.A 초기 진입은 사용자 승인 실물 시험 대상으로 허용됐으며 물리 성공 인증을 의미하지 않습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_OPERATOR_TRIAL_READY",
+      "goal": {
+        "blue_block_location": "drawer_top",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_34_e068",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 34. 서랍 내부 → 서랍 위",
+      "operator_trial_start_admission": {
+        "common_prep_entry_bridge_validated": false,
+        "operator_id": "T5.acquire_from_drawer",
+        "physical_validation_performed": false,
+        "status": "operator_authorized_experimental"
+      },
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 34,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T9.deliver_to_drawer_top",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "34_E068_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T9.deliver_to_drawer_top",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "34_E068_Dopen_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E070",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림. 기준/실제 경로: T5.A → T6.S. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다. T5.A 초기 진입은 사용자 승인 실물 시험 대상으로 허용됐으며 물리 성공 인증을 의미하지 않습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_OPERATOR_TRIAL_READY",
+      "goal": {
+        "blue_block_location": "stacked",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "assembled",
+        "support_blue_block_location": "black_table"
+      },
+      "id": "v27_52_35_e070",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unassembled",
+        "support_blue_block_location": "black_table",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 35. 서랍 내부 → 블록 쌓기",
+      "operator_trial_start_admission": {
+        "common_prep_entry_bridge_validated": false,
+        "operator_id": "T5.acquire_from_drawer",
+        "physical_validation_performed": false,
+        "status": "operator_authorized_experimental"
+      },
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 35,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "35_E070_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "35_E070_Dopen_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E072",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림, 목표 서랍=닫힘. 기준/실제 경로: T5.A → T6.S → T5.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다. T5.A 초기 진입은 사용자 승인 실물 시험 대상으로 허용됐으며 물리 성공 인증을 의미하지 않습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_OPERATOR_TRIAL_READY",
+      "goal": {
+        "blue_block_location": "stacked",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "assembled",
+        "support_blue_block_location": "black_table"
+      },
+      "id": "v27_52_36_e072",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unassembled",
+        "support_blue_block_location": "black_table",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 36. 서랍 내부 → 블록 쌓기",
+      "operator_trial_start_admission": {
+        "common_prep_entry_bridge_validated": false,
+        "operator_id": "T5.acquire_from_drawer",
+        "physical_validation_performed": false,
+        "status": "operator_authorized_experimental"
+      },
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 36,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T6.stack_on_support_block",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "36_E072_Dopen_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T6.stack_on_support_block",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "36_E072_Dopen_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E074",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림, 초기 컨테이너=열림. 기준/실제 경로: T5.A → T1.D. 1개 개폐 입력을 authoritative planner/compiler로 검사했습니다. T5.A 초기 진입은 사용자 승인 실물 시험 대상으로 허용됐으며 물리 성공 인증을 의미하지 않습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_OPERATOR_TRIAL_READY",
+      "goal": {
+        "blue_block_location": "white_container",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_37_e074",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "open"
+      },
+      "name_ko": "LEVEL 2 · 37. 서랍 내부 → 흰 컨테이너",
+      "operator_trial_start_admission": {
+        "common_prep_entry_bridge_validated": false,
+        "operator_id": "T5.acquire_from_drawer",
+        "physical_validation_performed": false,
+        "status": "operator_authorized_experimental"
+      },
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 37,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 2.25,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "37_E074_Dopen_Wopen"
+        }
+      ]
+    },
+    {
+      "audit_id": "E078",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림, 초기 컨테이너=열림, 목표 서랍=닫힘. 기준/실제 경로: T5.A → T1.D → T5.C. 1개 개폐 입력을 authoritative planner/compiler로 검사했습니다. T5.A 초기 진입은 사용자 승인 실물 시험 대상으로 허용됐으며 물리 성공 인증을 의미하지 않습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_OPERATOR_TRIAL_READY",
+      "goal": {
+        "blue_block_location": "white_container",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_38_e078",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "open"
+      },
+      "name_ko": "LEVEL 2 · 38. 서랍 내부 → 흰 컨테이너",
+      "operator_trial_start_admission": {
+        "common_prep_entry_bridge_validated": false,
+        "operator_id": "T5.acquire_from_drawer",
+        "physical_validation_performed": false,
+        "status": "operator_authorized_experimental"
+      },
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 38,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "open",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.acquire_from_drawer",
+            "T1.deliver_to_white_container",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "38_E078_Dopen_Wopen"
+        }
+      ]
+    },
+    {
+      "audit_id": "E075",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림, 초기 컨테이너=닫힘. 기준/실제 경로: T1.O → T5.A → T1.D. 1개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "white_container",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_39_e075",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 39. 서랍 내부 → 흰 컨테이너",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 39,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.5,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T1.open_white_container",
+            "T5.acquire_from_drawer",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "39_E075_Dopen_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E079",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=열림, 초기 컨테이너=닫힘, 목표 서랍=닫힘. 기준/실제 경로: T1.O → T5.A → T1.D → T5.C. 1개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "white_container",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_40_e079",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "open",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 40. 서랍 내부 → 흰 컨테이너",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 40,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 4.75,
+          "initial_drawer": "open",
+          "initial_white_container": "closed",
+          "operators": [
+            "T1.open_white_container",
+            "T5.acquire_from_drawer",
+            "T1.deliver_to_white_container",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "40_E079_Dopen_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E059",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘. 기준/실제 경로: T5.O → T5.A → T3.D. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #26",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "right_floor",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_41_e059",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 41. 서랍 내부 → 오른쪽 바닥",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 41,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "41_E059_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T3.deliver_to_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "41_E059_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E061",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘, 목표 서랍=닫힘. 기준/실제 경로: T5.O → T5.A → T3.D → T5.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "right_floor",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_42_e061",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 42. 서랍 내부 → 오른쪽 바닥",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 42,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T3.deliver_to_floor",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "42_E061_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T3.deliver_to_floor",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "42_E061_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E063",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘. 기준/실제 경로: T5.O → T5.A → T10.D. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다. T10_1 교체 edge는 새 command-free 검증을 통과했으나 실물 재검증 전입니다.",
+      "empirical_history": "직접 시도 기록 없음; 기존 T10 실증 이력은 T10_1 실증으로 이전하지 않음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_PHYSICAL_REVALIDATION_REQUIRED",
+      "goal": {
+        "blue_block_location": "left_floor",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_43_e063",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 43. 서랍 내부 → 왼쪽 바닥",
+      "physical_warnings": [
+        "T10_1_REPLACEMENT_REQUIRES_PHYSICAL_REVALIDATION"
+      ],
+      "runtime_level": "LEVEL_2",
+      "task_number": 43,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "43_E063_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T10.deliver_to_left_floor"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "43_E063_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E065",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘, 목표 서랍=닫힘. 기준/실제 경로: T5.O → T5.A → T10.D → T5.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다. T10_1 교체 edge는 새 command-free 검증을 통과했으나 실물 재검증 전입니다.",
+      "empirical_history": "사용자 보고 성공 #27; 기존 T10 실증 이력은 T10_1 실증으로 이전하지 않음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_PHYSICAL_REVALIDATION_REQUIRED",
+      "goal": {
+        "blue_block_location": "left_floor",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_44_e065",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 44. 서랍 내부 → 왼쪽 바닥",
+      "physical_warnings": [
+        "T10_1_REPLACEMENT_REQUIRES_PHYSICAL_REVALIDATION"
+      ],
+      "runtime_level": "LEVEL_2",
+      "task_number": 44,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T10.deliver_to_left_floor",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "44_E065_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T10.deliver_to_left_floor",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "44_E065_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E067",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘. 기준/실제 경로: T5.O → T5.A → T9.D. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #28",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "drawer_top",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_45_e067",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 45. 서랍 내부 → 서랍 위",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 45,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "45_E067_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T9.deliver_to_drawer_top"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "45_E067_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E069",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘, 목표 서랍=닫힘. 기준/실제 경로: T5.O → T5.A → T9.D → T5.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "drawer_top",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_46_e069",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 46. 서랍 내부 → 서랍 위",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 46,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T9.deliver_to_drawer_top",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "46_E069_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T9.deliver_to_drawer_top",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "46_E069_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E071",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘. 기준/실제 경로: T5.O → T5.A → T6.S. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #29",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "stacked",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "assembled",
+        "support_blue_block_location": "black_table"
+      },
+      "id": "v27_52_47_e071",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unassembled",
+        "support_blue_block_location": "black_table",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 47. 서랍 내부 → 블록 쌓기",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 47,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "47_E071_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T6.stack_on_support_block"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "47_E071_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E073",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘, 목표 서랍=닫힘. 기준/실제 경로: T5.O → T5.A → T6.S → T5.C. 2개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "stacked",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "assembled",
+        "support_blue_block_location": "black_table"
+      },
+      "id": "v27_52_48_e073",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unassembled",
+        "support_blue_block_location": "black_table",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 48. 서랍 내부 → 블록 쌓기",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 48,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T6.stack_on_support_block",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "48_E073_Dclosed_Wopen"
+        },
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T6.stack_on_support_block",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "48_E073_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E076",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘, 초기 컨테이너=열림. 기준/실제 경로: T5.O → T5.A → T1.D. 1개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "white_container",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_49_e076",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "open"
+      },
+      "name_ko": "LEVEL 2 · 49. 서랍 내부 → 흰 컨테이너",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 49,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 3.25,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "49_E076_Dclosed_Wopen"
+        }
+      ]
+    },
+    {
+      "audit_id": "E080",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘, 초기 컨테이너=열림, 목표 서랍=닫힘. 기준/실제 경로: T5.O → T5.A → T1.D → T5.C. 1개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "white_container",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_50_e080",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "open"
+      },
+      "name_ko": "LEVEL 2 · 50. 서랍 내부 → 흰 컨테이너",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 50,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "open",
+          "operators": [
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T1.deliver_to_white_container",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "50_E080_Dclosed_Wopen"
+        }
+      ]
+    },
+    {
+      "audit_id": "E077",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘, 초기 컨테이너=닫힘. 기준/실제 경로: T1.O → T5.O → T5.A → T1.D. 1개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "사용자 보고 성공 #30",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "white_container",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_51_e077",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 51. 서랍 내부 → 흰 컨테이너",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 51,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 4.5,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T1.open_white_container",
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T1.deliver_to_white_container"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "51_E077_Dclosed_Wclosed"
+        }
+      ]
+    },
+    {
+      "audit_id": "E081",
+      "compile_all_variants": true,
+      "description_ko": "초기 서랍=닫힘, 초기 컨테이너=닫힘, 목표 서랍=닫힘. 기준/실제 경로: T1.O → T5.O → T5.A → T1.D → T5.C. 1개 개폐 입력을 authoritative planner/compiler로 검사했습니다.",
+      "empirical_history": "직접 시도 기록 없음",
+      "enabled_operators": null,
+      "execution_status": "LEVEL_2_RUNTIME_READY",
+      "goal": {
+        "blue_block_location": "white_container",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "id": "v27_52_52_e081",
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "name_ko": "LEVEL 2 · 52. 서랍 내부 → 흰 컨테이너",
+      "physical_warnings": [],
+      "runtime_level": "LEVEL_2",
+      "task_number": 52,
+      "validated_variants": [
+        {
+          "compile_passed": true,
+          "cost": 5.75,
+          "initial_drawer": "closed",
+          "initial_white_container": "closed",
+          "operators": [
+            "T1.open_white_container",
+            "T5.open_drawer",
+            "T5.acquire_from_drawer",
+            "T1.deliver_to_white_container",
+            "T5.close_drawer"
+          ],
+          "plan_found": true,
+          "runtime_blockers": [],
+          "variant_id": "52_E081_Dclosed_Wclosed"
+        }
+      ]
+    }
+  ],
+  "schema_version": "a0509.composact_52_task_release_inventory.v2",
+  "source_audit": "external/a0509_composact_52_task_v29_validation_20260914/results/audit_results.json",
+  "source_audit_sha256": "d412b259a3068b46c15653c7b695412bb8452f485373abb173fc249c210c93fc",
+  "start_admission_audit": "docs/artifacts/t1_t11_52_task_level2_v27_t5_start_trial_2026-09-11/t5_initial_start_admission_audit.json",
+  "start_admission_audit_sha256": "15ff4555eed6ce42a7bd409be16641bbd9c5d801d6a0e13870b30b7481ffceef",
+  "t10_1_replacement": {
+    "affected_audit_ids": [
+      "E020",
+      "E042",
+      "E085",
+      "E062",
+      "E064",
+      "E063",
+      "E065"
+    ],
+    "catalog": "config/interior_policy/a0509_t1_t11_operator_catalog_v6_t10_1_zyz_positive_b.json",
+    "offline_revalidated_edge_count": 21,
+    "old_t10_empirical_success_transfers_to_t10_1": false,
+    "operator_ids_changed": false,
+    "physical_validation_performed": false,
+    "registry": "docs/artifacts/t1_t11_52_task_level2_v29_t10_1_replacement_2026-09-14/edge_registry_level2_spatial_v29.json"
+  },
+  "t1_to_t8_bridge_revalidation": {
+    "physical_validation_performed": false,
+    "source_operator": "T1.open_white_container",
+    "status": "offline_pass_physical_retry_required",
+    "successor_operator": "T8.acquire_top_block_from_stack"
+  },
+  "v29_authoritative_audit": {
+    "compile_pass_inputs": 120,
+    "concrete_inputs": 120,
+    "path": "external/a0509_composact_52_task_v29_validation_20260914/results/audit_results.json",
+    "plan_found_inputs": 120,
+    "robot_commands_published": 0,
+    "sha256": "d412b259a3068b46c15653c7b695412bb8452f485373abb173fc249c210c93fc",
+    "task_types": 52,
+    "v28_compile_differences": 0,
+    "v28_cost_differences": 0,
+    "v28_plan_path_differences": 0
+  }
+}

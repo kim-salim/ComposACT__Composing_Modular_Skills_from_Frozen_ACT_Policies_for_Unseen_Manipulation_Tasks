@@ -1,0 +1,124 @@
+{
+  "bridge": {
+    "duration_s": 4.0,
+    "nominal_length_mm": 324.21567117996733,
+    "transport_floor_mm": null
+  },
+  "composition_id": "t6_stack_on_support_block__to__t8_acquire_top_block_from_stack",
+  "generation": {
+    "bridge_admission_mode": "flexible_level2",
+    "bridge_algorithm": "cubic_bezier_tangent_regularized_v1",
+    "method": "flexible_reference",
+    "reference_only": true,
+    "tangent_regularization": {
+      "maximum_endpoint_speed_adjustment_mm_s": 12.0,
+      "minimum_handle_chord_ratio": 0.04
+    }
+  },
+  "handoff_id": "h_01539215635c",
+  "schema_version": "a0509.task_c_handoff_episode.v2",
+  "source": {
+    "approach_frames": 3,
+    "commit_radius_mm": 20.0,
+    "commit_stable_frames": 3,
+    "direction_cosine_minimum": 0.7,
+    "nominal_pose": {
+      "orientation_quat_xyzw": [
+        -0.0005574269954876084,
+        -0.9498990548618309,
+        0.0002725653905868659,
+        -0.31255623582941533
+      ],
+      "position_mm": [
+        575.3242797851562,
+        241.69700622558594,
+        324.8717956542969
+      ]
+    },
+    "nominal_velocity_mm_s": [
+      3.963623555442718,
+      -1.7059239868598446,
+      7.762874821428978
+    ],
+    "phase": 1.0,
+    "prearm_radius_mm": 40.0,
+    "segment": "S2",
+    "semantic": {
+      "contact_mode": "free_motion_assumed",
+      "entry_preconditions": [
+        "gripper=open",
+        "held_object=none",
+        "moving_blue_block=held",
+        "stack=unassembled",
+        "support_blue_block=on_black_table"
+      ],
+      "gripper_state": "open",
+      "held_object": "none",
+      "semantic_state": "lift_transport_align_and_stack_blue_block_on_support_block"
+    },
+    "support_episode": 3,
+    "support_frame": 564,
+    "support_orientation_radius_deg": 30.0,
+    "support_radius_mm": 90.0,
+    "task": "T6"
+  },
+  "successor": {
+    "approach_frames": 3,
+    "commit_radius_mm": 20.0,
+    "commit_stable_frames": 3,
+    "direction_cosine_minimum": 0.7,
+    "nominal_pose": {
+      "orientation_quat_xyzw": [
+        0.00014360162938428182,
+        0.9646013013883529,
+        0.0005131449710019669,
+        0.2637120502000375
+      ],
+      "position_mm": [
+        422.3848876953125,
+        0.41015559434890747,
+        461.2026062011719
+      ]
+    },
+    "nominal_velocity_mm_s": [
+      -5.242909010664701,
+      -100.72730180767728,
+      45.0109534981228
+    ],
+    "phase": 0.0,
+    "prearm_radius_mm": 40.0,
+    "segment": "S1",
+    "semantic": {
+      "contact_mode": "free_motion_assumed",
+      "entry_preconditions": [
+        "gripper=open",
+        "held_object=none",
+        "moving_blue_block=on_top_of_support_blue_block",
+        "stack=assembled",
+        "support_blue_block=on_black_table"
+      ],
+      "gripper_state": "open",
+      "held_object": "none",
+      "semantic_state": "approach_top_blue_block_on_support_block"
+    },
+    "support_episode": 20,
+    "support_frame": 0,
+    "support_orientation_radius_deg": 30.0,
+    "support_radius_mm": 90.0,
+    "task": "T8"
+  },
+  "validation": {
+    "collision_checked": false,
+    "dry_run_only": true,
+    "hard_filter_passed": false,
+    "ik_checked": false,
+    "robot_executable": false,
+    "semantic_authority": "external_planner",
+    "semantic_checks_enforced_by_runtime": false,
+    "semantic_diagnostics": [
+      "source_not_free_transport",
+      "successor_not_free_transport",
+      "successor_precondition_unmet"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "default_profile_id": "a0509_shadow_zero_deadline_miss_v1",
+  "profiles": {
+    "a0509_shadow_zero_deadline_miss_v1": {
+      "control_hz": 30.0,
+      "max_deadline_miss_count": 0,
+      "max_deadline_miss_fraction": 0.0,
+      "max_p95_period_ratio": null,
+      "max_tick_duration_ms": null,
+      "minimum_samples": 0,
+      "role": "legacy_fail_on_any_deadline_miss"
+    },
+    "a0509_shadow_bounded_jitter_30hz_v1": {
+      "control_hz": 30.0,
+      "max_deadline_miss_count": 3,
+      "max_deadline_miss_fraction": 0.03,
+      "max_p95_period_ratio": 1.0,
+      "max_tick_duration_ms": 37.5,
+      "minimum_samples": 100,
+      "physical_validation_performed": false,
+      "role": "command_free_shadow_host_scheduler_jitter_only"
+    }
+  },
+  "schema_version": "a0509.shadow_timing_admission_profiles.v1"
+}

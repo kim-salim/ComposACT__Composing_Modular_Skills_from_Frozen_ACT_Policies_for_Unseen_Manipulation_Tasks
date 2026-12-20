@@ -1,0 +1,144 @@
+{
+  "bridge": {
+    "duration_s": 4.0,
+    "nominal_length_mm": 257.7931917297864,
+    "transport_floor_mm": null
+  },
+  "composition_id": "t6_acquire_moving_block__to__t10_deliver_to_left_floor",
+  "generation": {
+    "bridge_admission_mode": "flexible_level2",
+    "bridge_algorithm": "cubic_bezier_tangent_regularized_v1",
+    "method": "flexible_reference",
+    "reference_only": true,
+    "runtime_source_reference": {
+      "phase_window": [
+        0.15,
+        0.21
+      ],
+      "selection_method": "minimum_window_rms_to_component_median_real_episode_v1",
+      "support_bank": "t6_s2_execution_tail_source_bank.json"
+    },
+    "runtime_successor_reference": {
+      "authority": "bridge_reference_and_metadata_only",
+      "interior_path_margin_mm": 15.0,
+      "phase_window": [
+        0.12,
+        0.74
+      ],
+      "runtime_phase_gate": false,
+      "selected_reference_phase": 0.7000000000000001,
+      "selection_method": "minimum_semantic_prefix_bridge_suffix_with_empirical_interior_margin_v1",
+      "semantic_local_objective": {
+        "bridge_length_mm": 257.7931917297864,
+        "source_prefix_mm": 82.88113856041525,
+        "successor_suffix_mm": 159.3942248515732,
+        "total_length_mm": 500.0685551417748
+      },
+      "support_bank": "t10_s2_entry_reference_bank.json"
+    },
+    "tangent_regularization": {
+      "maximum_endpoint_speed_adjustment_mm_s": 12.0,
+      "minimum_handle_chord_ratio": 0.04
+    }
+  },
+  "handoff_id": "h_semantic_fdaee1d18270",
+  "schema_version": "a0509.task_c_handoff_episode.v2",
+  "source": {
+    "approach_frames": 3,
+    "commit_radius_mm": 20.0,
+    "commit_stable_frames": 3,
+    "direction_cosine_minimum": 0.7,
+    "nominal_pose": {
+      "orientation_quat_xyzw": [
+        4.634011201075231e-05,
+        0.9754603179814558,
+        0.00043083485870859767,
+        0.22017488566463614
+      ],
+      "position_mm": [
+        384.55322265625,
+        25.48829460144043,
+        421.1217956542969
+      ]
+    },
+    "nominal_velocity_mm_s": [
+      5.752071606689003,
+      6.203101482064179,
+      61.964083189433296
+    ],
+    "phase": 0.15,
+    "prearm_radius_mm": 40.0,
+    "segment": "S2",
+    "semantic": {
+      "contact_mode": "free_transport_assumed",
+      "entry_preconditions": [
+        "gripper=closed",
+        "held_object=moving_blue_block",
+        "moving_blue_block=held",
+        "stack=unassembled",
+        "support_blue_block=on_black_table"
+      ],
+      "gripper_state": "closed",
+      "held_object": "moving_blue_block",
+      "semantic_state": "lift_transport_align_and_stack_blue_block_on_support_block"
+    },
+    "support_episode": 11,
+    "support_frame": 298,
+    "support_orientation_radius_deg": 30.0,
+    "support_radius_mm": 17.822057231134867,
+    "task": "T6"
+  },
+  "successor": {
+    "approach_frames": 3,
+    "commit_radius_mm": 20.0,
+    "commit_stable_frames": 3,
+    "direction_cosine_minimum": 0.7,
+    "nominal_pose": {
+      "orientation_quat_xyzw": [
+        0.00016771477913852097,
+        0.9603333522807167,
+        0.0005606267450907588,
+        0.2788539224516782
+      ],
+      "position_mm": [
+        362.324951171875,
+        234.77987670898438,
+        441.1615295410156
+      ]
+    },
+    "nominal_velocity_mm_s": [
+      4.65908574662876,
+      32.017799647652794,
+      -51.92757904845153
+    ],
+    "phase": 0.7000000000000001,
+    "prearm_radius_mm": 40.0,
+    "segment": "S2",
+    "semantic": {
+      "contact_mode": "free_transport_assumed",
+      "entry_preconditions": [
+        "blue_block=held",
+        "gripper=closed",
+        "held_object=blue_block"
+      ],
+      "gripper_state": "closed",
+      "held_object": "blue_block",
+      "semantic_state": "lift_transport_and_align_blue_block_to_left_floor"
+    },
+    "support_episode": 17,
+    "support_frame": 424,
+    "support_orientation_radius_deg": 30.0,
+    "support_radius_mm": 90.0,
+    "task": "T10"
+  },
+  "validation": {
+    "collision_checked": false,
+    "dry_run_only": true,
+    "hard_filter_passed": false,
+    "ik_checked": false,
+    "robot_executable": false,
+    "semantic_authority": "external_planner",
+    "semantic_checks_enforced_by_runtime": false,
+    "semantic_diagnostics": []
+  }
+}

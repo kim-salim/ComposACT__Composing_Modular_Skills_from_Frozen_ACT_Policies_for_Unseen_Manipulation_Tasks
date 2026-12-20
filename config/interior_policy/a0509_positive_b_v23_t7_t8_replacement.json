@@ -1,0 +1,54 @@
+{
+  "schema_version": "a0509.positive_b_policy_replacement_manifest.v1",
+  "release_id": "a0509_v23_t7_t8_zyz_positive_b_20260909",
+  "recorded_date": "2026-09-09",
+  "source_catalog": "config/interior_policy/a0509_t1_t11_operator_catalog_v3_t4_t5_t9_t10_zyz_positive_b.json",
+  "source_registry": "docs/artifacts/t1_t11_spatial_floor_level2_t4_t5_t9_t10_zyz_positive_b_2026-09-09/edge_registry_level2_spatial_v22.json",
+  "output_catalog": "config/interior_policy/a0509_t1_t11_operator_catalog_v4_t4_t5_t7_t8_t9_t10_zyz_positive_b.json",
+  "output_root": "docs/artifacts/t1_t11_spatial_floor_level2_t4_t5_t7_t8_t9_t10_zyz_positive_b_2026-09-09",
+  "output_catalog_id": "a0509_t1_t11_semantic_v6_t4_t5_t7_t8_t9_t10_zyz_positive_b_20260909",
+  "revalidation_base_name": "edge_registry_level2_spatial_v23_revalidation_base.json",
+  "revalidation_base_composition_id": "a0509_t1_t11_level2_v23_positive_b_revalidation_base_20260909",
+  "semantic_refresh_registry_name": "edge_registry_level2_spatial_v23_semantic_refresh.json",
+  "semantic_refresh_composition_id": "a0509_t1_t11_level2_v23_semantic_refresh_t4_t5_t7_t8_t9_t10_zyz_positive_b_20260909",
+  "final_registry_name": "edge_registry_level2_spatial_v23.json",
+  "final_composition_id": "a0509_t1_t11_level2_v23_t4_t5_t7_t8_t9_t10_zyz_positive_b_20260909",
+  "replacements": {
+    "T7": {
+      "old_dataset": "external/datasets/a0509_blue_block_t7",
+      "old_dataset_first_parquet_sha256": "689ea65c9d2e41acdc997f009a609c18208d2bc100878684bf4cdd794c2238b8",
+      "old_checkpoint": "external/checkpoints/act_a0509_blue_block_t7_bs32_40k_20260828/040000/pretrained_model",
+      "old_model_sha256": "10a22f3ad0b9f9654ca7f8bd45d6a8d58200496fe2e4f3bc2cd5efc88183ee72",
+      "dataset_root": "external/datasets/a0509_blue_block_t7_zyz_positive_b_v1_20260909",
+      "canonicalization_sha256": "2ad969404ba75eefaa21533776e3f81d1520e97e5ee2a87af282a6ad83f82fb8",
+      "dataset_parquet_sha256": {
+        "data/chunk-000/file-000.parquet": "e84653d519ac0a3e08065027d85efea51e04b192f128c319ff21dd5e525ded8c",
+        "data/chunk-000/file-001.parquet": "f54f94d970a3d02381baf20e5684c80c399c77cb9ad6b1fd33a650f5713091e2",
+        "data/chunk-000/file-002.parquet": "2677932dab2ce3a8f5634e9384d68362b146756bbc237d3e7c262af2c52c78f8",
+        "data/chunk-000/file-003.parquet": "55aee76a453fad4f027d39942257b95cc798bcd88ea55393fae4885c7b4231f3"
+      },
+      "checkpoint": "external/checkpoints/act_a0509_blue_block_t7_zyz_positive_b_v1_bs32_40k_20260909/040000/pretrained_model",
+      "model_sha256": "92664d6d5036da39231aff4ce0955145a9c1e60e9ac28cb04ac974526f9d478e",
+      "training_steps": 40000,
+      "batch_size": 32,
+      "final_eval_loss": 0.2069
+    },
+    "T8": {
+      "old_dataset": "external/datasets/a0509_blue_block_t8",
+      "old_dataset_first_parquet_sha256": "f48ae031cb3db769c8be6a894f3ee1c5e3cd9f1e4df8dceef2c9bb12bea158be",
+      "old_checkpoint": "external/checkpoints/act_a0509_blue_block_t8_bs32_50k_20260828/050000/pretrained_model",
+      "old_model_sha256": "b6892cb963cea1b3bfc0a269dd9adc84bc7c8850d949e2349b92726d18f1a8cd",
+      "dataset_root": "external/datasets/a0509_blue_block_t8_zyz_positive_b_v1_20260909",
+      "canonicalization_sha256": "664b6c25846ccbbad73898bcaedfc9286bc3775634c02794571d311c082a3b53",
+      "dataset_parquet_sha256": {
+        "data/chunk-000/file-000.parquet": "42b0dee2f62cc8340d3f924a774a5bb10306e3c23c0860c7d43e1518b9daff66",
+        "data/chunk-000/file-001.parquet": "8068cf693d843e634b870679f40d2d89be9731381f1ffca9fe7cccf5e8f7e377"
+      },
+      "checkpoint": "external/checkpoints/act_a0509_blue_block_t8_zyz_positive_b_v1_bs32_50k_20260909/050000/pretrained_model",
+      "model_sha256": "18461eda9074c9dd1b3e55820fa8f8425620a58f467f3103c5605c5c27e18b90",
+      "training_steps": 50000,
+      "batch_size": 32,
+      "final_eval_loss": 0.3215
+    }
+  }
+}

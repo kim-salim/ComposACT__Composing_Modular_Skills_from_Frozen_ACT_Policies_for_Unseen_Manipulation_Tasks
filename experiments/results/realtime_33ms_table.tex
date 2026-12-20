@@ -1,0 +1,25 @@
+% Required package: \usepackage{booktabs}
+% Exact baseline: 30 Hz = 33.333 ms (not rounded 33.000 ms).
+\begin{table}[!t]
+\caption{30-Hz 제어주기 기준 A--Bridge 전환 경계의 실시간성.}
+\label{tab:composact_33ms_realtime}
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+지표 & Mean $\pm$ SD & Median [IQR] & P95 & N \\
+\midrule
+Boundary interval (ms)
+& 37.705 $\pm$ 2.911 & 37.779 [4.381] & 41.868 & 31 \\
+Overrun over 33.333 ms (ms)
+& 4.371 $\pm$ 2.911 & 4.446 [4.381] & 8.535 & 31 \\
+Normalized overrun (\%)
+& 13.114 $\pm$ 8.732 & 13.338 [13.144] & 25.605 & 31 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}
+\begin{minipage}{0.98\columnwidth}
+\footnotesize
+The nominal period is 33.333 ms at 30 Hz. Strict period misses were 29/31; no interval reached two periods (66.667 ms). Values are command-production timing, not physical TCP response latency.
+\end{minipage}
+\end{table}

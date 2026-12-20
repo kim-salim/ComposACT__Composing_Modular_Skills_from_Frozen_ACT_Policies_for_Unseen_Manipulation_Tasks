@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>A0509 Dijkstra Control Supervisor</title>
+    <link rel="stylesheet" href="assets/control-styles.css" />
+  </head>
+  <body>
+    <header class="control-header">
+      <div>
+        <p class="eyebrow">A0509 · LOOPBACK CONTROL SUPERVISOR</p>
+        <h1>Semantic Dijkstra → Multi‑V2</h1>
+        <p>웹의 선택값을 Python Level‑2 planner가 다시 검증한 뒤 기존 V2 gate에 전달합니다. · <a href="whole-policy.html">W 원본 정책 전체 실행·자동기록</a></p>
+      </div>
+      <div class="status-group">
+        <span id="backend-status" class="pill neutral">백엔드 확인 중</span>
+        <span id="profile-status" class="pill neutral">명령 profile 확인 중</span>
+        <span id="motion-status" class="pill danger">실기 비활성</span>
+        <span id="runtime-status" class="pill neutral">IDLE</span>
+      </div>
+    </header>
+
+    <div class="safety-banner">
+      <strong>중요:</strong> 브라우저는 30 Hz 명령을 publish하지 않습니다. 실제 동작은 Python 재계획·exact edge 검증·외부 MUX/Live gate를 모두 통과한 경우에만 시작됩니다.
+    </div>
+
+    <main class="control-layout">
+      <section class="planner-frame-card">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">EXISTING DIJKSTRA LAB</p>
+            <h2>초기 상태·목표·Operator 설정</h2>
+          </div>
+          <a href="index.html" target="_blank" rel="noopener">새 창에서 열기</a>
+        </div>
+        <iframe id="planner-frame" src="index.html?v=20260830-flex1" title="기존 Semantic Dijkstra Lab"></iframe>
+      </section>
+
+      <aside class="supervisor-panel">
+        <section class="panel-card">
+          <p class="step-label">STEP 1</p>
+          <h2>서버 권위 Level‑2 계획</h2>
+          <p class="hint">왼쪽 입력을 읽어 현재 Python catalog와 서버가 로드한 FLEXIBLE verified registry로 다시 계산합니다.</p>
+          <button id="validate-plan" class="primary" type="button">서버에서 재검증·컴파일</button>
+          <div id="plan-result" class="result-box empty">아직 서버 검증 계획이 없습니다.</div>
+        </section>
+
+        <section class="panel-card">
+          <p class="step-label">STEP 2</p>
+          <h2>작업자 확인</h2>
+          <label class="check-row"><input id="check-plan" type="checkbox" /> 표시된 operator·policy 순서를 검토함</label>
+          <label class="check-row"><input id="check-state" type="checkbox" /> 실제 drawer/block 상태가 초기 WorldState와 일치함</label>
+          <label id="check-two-block-row" class="check-row" hidden><input id="check-two-block" type="checkbox" /> T6/T8용 파란 블록 2개(검은 테이블 support + 이동/상단 블록)가 계획과 같은 상태로 배치됨</label>
+          <label class="check-row"><input id="check-clear" type="checkbox" /> 로봇 작업공간에 손·장애물이 없음</label>
+          <label class="check-row"><input id="check-estop" type="checkbox" /> 물리 E‑stop을 즉시 사용할 수 있음</label>
+          <p class="warning">초기 WorldState는 카메라가 자동 판정한 값이 아니라 작업자의 확인값입니다.</p>
+        </section>
+
+        <section class="panel-card">
+          <p class="step-label">STEP 3</p>
+          <h2>실행 순서</h2>
+          <p class="warning">사전 조건: 기존 A0509 full bringup이 정확히 하나 실행 중이어야 합니다. 이 웹은 bringup을 시작하지 않습니다.</p>
+          <div class="button-grid">
+            <button id="prepare-robot" type="button">1. 준비자세 + gripper open</button>
+            <button id="start-runtime" type="button">2. 정책 runtime 로드</button>
+            <button id="run-preflight" type="button">3. Live OFF preflight</button>
+          </div>
+          <label class="auth-field">
+            <span>실기 승인 문구</span>
+            <input id="authorization" autocomplete="off" spellcheck="false" />
+          </label>
+          <button id="execute-plan" class="execute" type="button">4. 전체 Multi‑V2 실행</button>
+          <div class="stop-grid">
+            <button id="safe-stop" class="stop" type="button">안전 중단</button>
+            <button id="emergency-stop" class="emergency" type="button">비상 정지</button>
+          </div>
+          <p id="runtime-detail" class="hint">상태를 불러오는 중입니다.</p>
+        </section>
+
+        <section class="panel-card logs-card">
+          <div class="section-heading compact">
+            <div><p class="step-label">AUDIT</p><h2>최근 로그</h2></div>
+            <button id="refresh-logs" class="ghost" type="button">새로고침</button>
+          </div>
+          <pre id="runtime-logs">로그 없음</pre>
+        </section>
+      </aside>
+    </main>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="assets/control-app.js?v=20260910-experiment-gates"></script>
+  </body>
+</html>

@@ -1,0 +1,453 @@
+{
+  "attempt_contract": "5 tasks x 5 rounds = 25 scheduled attempts; failures are retained and never replaced",
+  "level_2_max_switch_count": 2,
+  "level_2_max_tie_count": 8,
+  "max_selection_note": "all eight scoped L2 tasks have two switches; task 05 is a structural tie-break for drawer manipulation",
+  "schema_version": "a0509.composact.representative_25.v1",
+  "selected_tasks": [
+    {
+      "audit_id": "E001",
+      "empirical_history": "사용자 보고 성공 #08",
+      "goal": {
+        "blue_block_location": "right_floor",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "initial_state": {
+        "blue_block_location": "left_floor",
+        "contact_mode": "free_space",
+        "cursor_t1": 0,
+        "cursor_t10": 0,
+        "cursor_t11": 0,
+        "cursor_t2": 0,
+        "cursor_t3": 0,
+        "cursor_t4": 0,
+        "cursor_t5": 0,
+        "cursor_t6": 0,
+        "cursor_t7": 0,
+        "cursor_t8": 0,
+        "cursor_t9": 0,
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "last_policy": null,
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "level": "L1",
+      "name_ko": "LEVEL 2 · 01. 왼쪽 바닥 → 오른쪽 바닥",
+      "operator_path": [
+        "T2.acquire_from_floor",
+        "T3.deliver_to_floor"
+      ],
+      "physical_warnings": [],
+      "policy_sequence": [
+        "T2",
+        "T3"
+      ],
+      "policy_switch_count": 1,
+      "selection_reason": "L1 기본 floor-to-floor; T2→T3 연결",
+      "task_id": "v27_52_01_e001",
+      "task_number": 1
+    },
+    {
+      "audit_id": "E045",
+      "empirical_history": "사용자 보고 성공 #22",
+      "goal": {
+        "blue_block_location": "stacked",
+        "gripper": "open",
+        "holding": "none",
+        "stack": "assembled",
+        "support_blue_block_location": "black_table"
+      },
+      "initial_state": {
+        "blue_block_location": "drawer_top",
+        "contact_mode": "free_space",
+        "cursor_t1": 0,
+        "cursor_t10": 0,
+        "cursor_t11": 0,
+        "cursor_t2": 0,
+        "cursor_t3": 0,
+        "cursor_t4": 0,
+        "cursor_t5": 0,
+        "cursor_t6": 0,
+        "cursor_t7": 0,
+        "cursor_t8": 0,
+        "cursor_t9": 0,
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "last_policy": null,
+        "stack": "unassembled",
+        "support_blue_block_location": "black_table",
+        "white_container": "closed"
+      },
+      "level": "L1",
+      "name_ko": "LEVEL 2 · 17. 서랍 위 → 블록 쌓기",
+      "operator_path": [
+        "T7.acquire_from_drawer_top",
+        "T6.stack_on_support_block"
+      ],
+      "physical_warnings": [],
+      "policy_sequence": [
+        "T7",
+        "T6"
+      ],
+      "policy_switch_count": 1,
+      "selection_reason": "L1 support-block/stack 조건; T7→T6 연결",
+      "task_id": "v27_52_17_e045",
+      "task_number": 17
+    },
+    {
+      "audit_id": "E059",
+      "empirical_history": "사용자 보고 성공 #26",
+      "goal": {
+        "blue_block_location": "right_floor",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "initial_state": {
+        "blue_block_location": "drawer",
+        "contact_mode": "free_space",
+        "cursor_t1": 0,
+        "cursor_t10": 0,
+        "cursor_t11": 0,
+        "cursor_t2": 0,
+        "cursor_t3": 0,
+        "cursor_t4": 0,
+        "cursor_t5": 0,
+        "cursor_t6": 0,
+        "cursor_t7": 0,
+        "cursor_t8": 0,
+        "cursor_t9": 0,
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "last_policy": null,
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "level": "L1",
+      "name_ko": "LEVEL 2 · 41. 서랍 내부 → 오른쪽 바닥",
+      "operator_path": [
+        "T5.open_drawer",
+        "T5.acquire_from_drawer",
+        "T3.deliver_to_floor"
+      ],
+      "physical_warnings": [],
+      "policy_sequence": [
+        "T5",
+        "T3"
+      ],
+      "policy_switch_count": 1,
+      "selection_reason": "L1 닫힌 서랍의 same-policy open/acquire 뒤 T5→T3 연결",
+      "task_id": "v27_52_41_e059",
+      "task_number": 41
+    },
+    {
+      "audit_id": "E015",
+      "empirical_history": "사용자 보고 성공 #12",
+      "goal": {
+        "blue_block_location": "white_container",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "initial_state": {
+        "blue_block_location": "left_floor",
+        "contact_mode": "free_space",
+        "cursor_t1": 0,
+        "cursor_t10": 0,
+        "cursor_t11": 0,
+        "cursor_t2": 0,
+        "cursor_t3": 0,
+        "cursor_t4": 0,
+        "cursor_t5": 0,
+        "cursor_t6": 0,
+        "cursor_t7": 0,
+        "cursor_t8": 0,
+        "cursor_t9": 0,
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "last_policy": null,
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "level": "L2",
+      "name_ko": "LEVEL 2 · 07. 왼쪽 바닥 → 흰 컨테이너",
+      "operator_path": [
+        "T1.open_white_container",
+        "T2.acquire_from_floor",
+        "T1.deliver_to_white_container"
+      ],
+      "physical_warnings": [],
+      "policy_sequence": [
+        "T1",
+        "T2",
+        "T1"
+      ],
+      "policy_switch_count": 2,
+      "selection_reason": "L2 닫힌 컨테이너를 여는 T1→T2→T1 반복-policy 경로",
+      "task_id": "v27_52_07_e015",
+      "task_number": 7
+    },
+    {
+      "audit_id": "E013",
+      "empirical_history": "과거 성공 #11; 이후 높이 회귀 보고(해결 근거 없음)",
+      "goal": {
+        "blue_block_location": "drawer",
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none"
+      },
+      "initial_state": {
+        "blue_block_location": "left_floor",
+        "contact_mode": "free_space",
+        "cursor_t1": 0,
+        "cursor_t10": 0,
+        "cursor_t11": 0,
+        "cursor_t2": 0,
+        "cursor_t3": 0,
+        "cursor_t4": 0,
+        "cursor_t5": 0,
+        "cursor_t6": 0,
+        "cursor_t7": 0,
+        "cursor_t8": 0,
+        "cursor_t9": 0,
+        "drawer": "closed",
+        "gripper": "open",
+        "holding": "none",
+        "last_policy": null,
+        "stack": "unknown",
+        "support_blue_block_location": "unknown",
+        "white_container": "closed"
+      },
+      "level": "L2",
+      "name_ko": "LEVEL 2 · 05. 왼쪽 바닥 → 서랍 내부",
+      "operator_path": [
+        "T4.open_drawer",
+        "T2.acquire_from_floor",
+        "T4.deliver_to_drawer",
+        "T4.close_drawer"
+      ],
+      "physical_warnings": [
+        "HEIGHT_REGRESSION_REPORTED_NO_RESOLUTION_EVIDENCE"
+      ],
+      "policy_sequence": [
+        "T4",
+        "T2",
+        "T4"
+      ],
+      "policy_switch_count": 2,
+      "selection_reason": "L2 최대 전환수 동률 중 drawer open/deliver/close를 포함한 T4→T2→T4 경로",
+      "task_id": "v27_52_05_e013",
+      "task_number": 5
+    }
+  ],
+  "selection_basis": "task structure only; no latency sample value is read by this builder",
+  "trial_schedule": [
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 1,
+      "round": 1,
+      "task_id": "v27_52_01_e001",
+      "trial_id": "round01_v27_52_01_e001_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 2,
+      "round": 1,
+      "task_id": "v27_52_17_e045",
+      "trial_id": "round01_v27_52_17_e045_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 3,
+      "round": 1,
+      "task_id": "v27_52_41_e059",
+      "trial_id": "round01_v27_52_41_e059_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 4,
+      "round": 1,
+      "task_id": "v27_52_07_e015",
+      "trial_id": "round01_v27_52_07_e015_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 5,
+      "round": 1,
+      "task_id": "v27_52_05_e013",
+      "trial_id": "round01_v27_52_05_e013_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 1,
+      "round": 2,
+      "task_id": "v27_52_17_e045",
+      "trial_id": "round02_v27_52_17_e045_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 2,
+      "round": 2,
+      "task_id": "v27_52_41_e059",
+      "trial_id": "round02_v27_52_41_e059_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 3,
+      "round": 2,
+      "task_id": "v27_52_07_e015",
+      "trial_id": "round02_v27_52_07_e015_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 4,
+      "round": 2,
+      "task_id": "v27_52_05_e013",
+      "trial_id": "round02_v27_52_05_e013_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 5,
+      "round": 2,
+      "task_id": "v27_52_01_e001",
+      "trial_id": "round02_v27_52_01_e001_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 1,
+      "round": 3,
+      "task_id": "v27_52_41_e059",
+      "trial_id": "round03_v27_52_41_e059_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 2,
+      "round": 3,
+      "task_id": "v27_52_07_e015",
+      "trial_id": "round03_v27_52_07_e015_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 3,
+      "round": 3,
+      "task_id": "v27_52_05_e013",
+      "trial_id": "round03_v27_52_05_e013_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 4,
+      "round": 3,
+      "task_id": "v27_52_01_e001",
+      "trial_id": "round03_v27_52_01_e001_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 5,
+      "round": 3,
+      "task_id": "v27_52_17_e045",
+      "trial_id": "round03_v27_52_17_e045_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 1,
+      "round": 4,
+      "task_id": "v27_52_07_e015",
+      "trial_id": "round04_v27_52_07_e015_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 2,
+      "round": 4,
+      "task_id": "v27_52_05_e013",
+      "trial_id": "round04_v27_52_05_e013_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 3,
+      "round": 4,
+      "task_id": "v27_52_01_e001",
+      "trial_id": "round04_v27_52_01_e001_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 4,
+      "round": 4,
+      "task_id": "v27_52_17_e045",
+      "trial_id": "round04_v27_52_17_e045_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 5,
+      "round": 4,
+      "task_id": "v27_52_41_e059",
+      "trial_id": "round04_v27_52_41_e059_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 1,
+      "round": 5,
+      "task_id": "v27_52_05_e013",
+      "trial_id": "round05_v27_52_05_e013_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 2,
+      "round": 5,
+      "task_id": "v27_52_01_e001",
+      "trial_id": "round05_v27_52_01_e001_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 3,
+      "round": 5,
+      "task_id": "v27_52_17_e045",
+      "trial_id": "round05_v27_52_17_e045_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 4,
+      "round": 5,
+      "task_id": "v27_52_41_e059",
+      "trial_id": "round05_v27_52_41_e059_attempt01"
+    },
+    {
+      "attempt": 1,
+      "planned_status": "attempt_once_even_if_failed",
+      "position_in_round": 5,
+      "round": 5,
+      "task_id": "v27_52_07_e015",
+      "trial_id": "round05_v27_52_07_e015_attempt01"
+    }
+  ]
+}

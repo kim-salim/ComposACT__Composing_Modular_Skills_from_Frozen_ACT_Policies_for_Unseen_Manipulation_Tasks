@@ -1,0 +1,146 @@
+{
+  "bridge": {
+    "duration_s": 4.0,
+    "nominal_length_mm": 212.91676342387308,
+    "transport_floor_mm": null
+  },
+  "composition_id": "t8_acquire_top_block_from_stack__to__t6_stack_on_support_block",
+  "generation": {
+    "bridge_admission_mode": "flexible_level2",
+    "bridge_algorithm": "cubic_bezier_tangent_regularized_v1",
+    "method": "flexible_reference",
+    "reference_only": true,
+    "runtime_source_reference": {
+      "phase_window": [
+        0.16,
+        0.21
+      ],
+      "selection_method": "minimum_window_rms_to_component_median_real_episode_v1",
+      "support_bank": "t8_s2_execution_tail_source_bank.json"
+    },
+    "runtime_successor_reference": {
+      "authority": "bridge_reference_and_metadata_only",
+      "interior_path_margin_mm": 15.0,
+      "phase_window": [
+        0.11,
+        0.76
+      ],
+      "runtime_phase_gate": false,
+      "selected_reference_phase": 0.65,
+      "selection_method": "minimum_semantic_prefix_bridge_suffix_with_empirical_interior_margin_v1",
+      "semantic_local_objective": {
+        "bridge_length_mm": 212.91676342387308,
+        "source_prefix_mm": 103.25526032414415,
+        "successor_suffix_mm": 190.2119646327542,
+        "total_length_mm": 506.3839883807714
+      },
+      "support_bank": "t6_s2_entry_reference_bank.json"
+    },
+    "tangent_regularization": {
+      "maximum_endpoint_speed_adjustment_mm_s": 12.0,
+      "minimum_handle_chord_ratio": 0.04
+    }
+  },
+  "handoff_id": "h_semantic_d9446350aa2e",
+  "schema_version": "a0509.task_c_handoff_episode.v2",
+  "source": {
+    "approach_frames": 3,
+    "commit_radius_mm": 20.0,
+    "commit_stable_frames": 3,
+    "direction_cosine_minimum": 0.7,
+    "nominal_pose": {
+      "orientation_quat_xyzw": [
+        -0.0003463692944899654,
+        0.9547167171552701,
+        0.001056425450630212,
+        0.2975142920564379
+      ],
+      "position_mm": [
+        559.4678955078125,
+        241.08230590820312,
+        425.7012939453125
+      ]
+    },
+    "nominal_velocity_mm_s": [
+      -40.99416958439565,
+      -18.90733565594482,
+      91.78987661676987
+    ],
+    "phase": 0.16,
+    "prearm_radius_mm": 40.0,
+    "segment": "S2",
+    "semantic": {
+      "contact_mode": "free_transport_assumed",
+      "entry_preconditions": [
+        "gripper=closed",
+        "held_object=moving_blue_block",
+        "moving_blue_block=held",
+        "stack=disassembling",
+        "support_blue_block=on_black_table"
+      ],
+      "gripper_state": "closed",
+      "held_object": "moving_blue_block",
+      "semantic_state": "lift_separate_transport_and_align_top_block_to_black_table"
+    },
+    "support_episode": 7,
+    "support_frame": 308,
+    "support_orientation_radius_deg": 30.0,
+    "support_radius_mm": 16.18228855781664,
+    "task": "T8"
+  },
+  "successor": {
+    "approach_frames": 3,
+    "commit_radius_mm": 20.0,
+    "commit_stable_frames": 3,
+    "direction_cosine_minimum": 0.7,
+    "nominal_pose": {
+      "orientation_quat_xyzw": [
+        -4.762905130863614e-05,
+        0.9756576459411145,
+        0.00041340881454055256,
+        0.21929884801628252
+      ],
+      "position_mm": [
+        505.8692626953125,
+        197.19175720214844,
+        475.6927795410156
+      ]
+    },
+    "nominal_velocity_mm_s": [
+      77.89415641208343,
+      20.26889201049526,
+      -39.10513867697302
+    ],
+    "phase": 0.65,
+    "prearm_radius_mm": 40.0,
+    "segment": "S2",
+    "semantic": {
+      "contact_mode": "free_transport_assumed",
+      "entry_preconditions": [
+        "gripper=closed",
+        "held_object=moving_blue_block",
+        "moving_blue_block=held",
+        "stack=unassembled",
+        "support_blue_block=on_black_table"
+      ],
+      "gripper_state": "closed",
+      "held_object": "moving_blue_block",
+      "semantic_state": "lift_transport_align_and_stack_blue_block_on_support_block"
+    },
+    "support_episode": 11,
+    "support_frame": 403,
+    "support_orientation_radius_deg": 30.0,
+    "support_radius_mm": 90.0,
+    "task": "T6"
+  },
+  "validation": {
+    "collision_checked": false,
+    "dry_run_only": true,
+    "hard_filter_passed": false,
+    "ik_checked": false,
+    "robot_executable": false,
+    "semantic_authority": "external_planner",
+    "semantic_checks_enforced_by_runtime": false,
+    "semantic_diagnostics": []
+  }
+}

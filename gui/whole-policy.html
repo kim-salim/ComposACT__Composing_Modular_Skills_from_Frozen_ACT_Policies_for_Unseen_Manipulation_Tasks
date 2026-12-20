@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>A0509 W Whole-Policy Supervisor</title>
+    <link rel="stylesheet" href="assets/control-styles.css" />
+  </head>
+  <body>
+    <header class="control-header">
+      <div>
+        <p class="eyebrow">A0509 · W BASELINE · LOOPBACK SUPERVISOR</p>
+        <h1>Frozen ACT Whole‑Policy 실행·자동기록</h1>
+        <p>원본 정책을 semantic 절단 없이 정상 horizon 끝까지 실행합니다.</p>
+      </div>
+      <div class="status-group">
+        <span id="backend-status" class="pill neutral">백엔드 확인 중</span>
+        <span id="motion-status" class="pill danger">실기 비활성</span>
+        <span id="whole-status" class="pill neutral">IDLE</span>
+      </div>
+    </header>
+
+    <div class="safety-banner">
+      <strong>W 실행 계약:</strong> Bridge·connector·handoff·crossfade는 사용하지 않습니다.
+      정책마다 새 run을 만들며 실제 TCP, Live, MUX, ACT target과 gripper 신호를 rosbag으로 자동 저장합니다.
+      브라우저는 30 Hz 로봇 명령을 직접 publish하지 않습니다.
+    </div>
+
+    <main class="whole-policy-layout">
+      <section class="whole-main">
+        <section class="panel-card">
+          <div class="section-heading compact">
+            <div>
+              <p class="step-label">STEP 1</p>
+              <h2>원본 frozen ACT 정책 선택</h2>
+            </div>
+            <a href="control.html">O · ComposACT 화면</a>
+          </div>
+          <div class="policy-select-row">
+            <label>
+              <span>Whole policy</span>
+              <select id="policy-select"></select>
+            </label>
+            <button id="select-policy" class="primary" type="button">새 W 시행 생성</button>
+          </div>
+          <div id="policy-result" class="result-box empty">정책 목록을 불러오는 중입니다.</div>
+        </section>
+
+        <section class="panel-card">
+          <p class="step-label">W COMPARISON GUIDE</p>
+          <h2>논문 비교용 개별 실행 순서</h2>
+          <p class="hint">각 정책은 반드시 별도의 새 W 시행으로 실행합니다. 이후 분석에서 정책 사이 인위적 대기시간을 0으로 두고 합산할 수 있습니다.</p>
+          <div class="sequence-grid">
+            <div><strong>Task A</strong><span>T2 whole → T3 whole</span></div>
+            <div><strong>Task B</strong><span>T8 whole → T9 whole</span></div>
+            <div><strong>Task C</strong><span>T2 whole → T4 whole</span><small>각 정책의 학습 초기조건으로 별도 시행. 직접 연속 W 실행과 동일하다고 간주하지 않음.</small></div>
+            <div><strong>Task D</strong><span>T7 whole → T1 whole</span></div>
+          </div>
+        </section>
+
+        <section class="panel-card">
+          <p class="step-label">AUTOMATIC RECORD</p>
+          <h2>시행별 저장 내용</h2>
+          <p class="hint">Live 상승·하강 구간을 실제 실행 시간 경계로 사용할 수 있으며, rosbag과 모든 gate/runtime 로그는 표시된 run 디렉터리에 함께 남습니다.</p>
+          <div id="record-path" class="record-path">새 시행을 선택하면 저장 경로가 표시됩니다.</div>
+        </section>
+      </section>
+
+      <aside class="supervisor-panel">
+        <section class="panel-card">
+          <p class="step-label">STEP 2</p>
+          <h2>작업자 확인</h2>
+          <label class="check-row"><input id="check-policy" type="checkbox" /> 표시된 정책·전체 horizon·초기 배치를 검토함</label>
+          <label class="check-row"><input id="check-state" type="checkbox" /> 실제 물체·서랍·컨테이너 상태가 표시된 초기 배치와 일치함</label>
+          <label id="check-two-block-row" class="check-row" hidden><input id="check-two-block" type="checkbox" /> 이동 블록과 support 블록 2개가 표시된 상태로 배치됨</label>
+          <label class="check-row"><input id="check-clear" type="checkbox" /> 로봇 작업공간에 손·장애물이 없음</label>
+          <label class="check-row"><input id="check-estop" type="checkbox" /> 물리 E‑stop을 즉시 사용할 수 있음</label>
+          <p class="warning">이 화면은 상태를 카메라로 자동 판정하지 않습니다. 체크는 실제 장면 확인 후 선택하세요.</p>
+        </section>
+
+        <section class="panel-card">
+          <p class="step-label">STEP 3</p>
+          <h2>실행 순서</h2>
+          <p class="warning">기존 A0509 full bringup이 정확히 하나 실행 중이어야 합니다. ZED2 입력이 없으면 runtime은 fail‑closed로 종료되고 로그와 rosbag은 보존됩니다.</p>
+          <div class="button-grid">
+            <button id="prepare-robot" type="button">1. 준비자세 + gripper open</button>
+            <button id="start-runtime" type="button">2. 정책 runtime + 자동기록 시작</button>
+            <button id="run-preflight" type="button">3. Live OFF preflight</button>
+          </div>
+          <label class="auth-field">
+            <span>실기 승인 문구</span>
+            <input id="authorization" autocomplete="off" spellcheck="false" />
+          </label>
+          <button id="execute-policy" class="execute" type="button">4. 원본 whole policy 실행</button>
+          <div class="stop-grid">
+            <button id="safe-stop" class="stop" type="button">안전 중단</button>
+            <button id="emergency-stop" class="emergency" type="button">비상 정지</button>
+          </div>
+          <p id="runtime-detail" class="hint">상태를 불러오는 중입니다.</p>
+        </section>
+
+        <section class="panel-card logs-card">
+          <div class="section-heading compact">
+            <div><p class="step-label">AUDIT</p><h2>W 시행 로그</h2></div>
+            <button id="refresh-logs" class="ghost" type="button">새로고침</button>
+          </div>
+          <pre id="runtime-logs">로그 없음</pre>
+        </section>
+      </aside>
+    </main>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="assets/whole-policy-app.js?v=20260915-w2"></script>
+  </body>
+</html>

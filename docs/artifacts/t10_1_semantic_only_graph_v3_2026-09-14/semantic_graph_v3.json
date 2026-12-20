@@ -1,0 +1,234 @@
+{
+  "schema_version": "a0509.semantic_only_graph.v3",
+  "task_id": "t10",
+  "dataset_repo_id": "local/a0509_blue_block_t10_1_zyz_positive_b_v1_20260914",
+  "dataset_root": "external/datasets/a0509_blue_block_t10_1_zyz_positive_b_v1_20260914",
+  "associated_model_path": "external/checkpoints/act_a0509_blue_block_t10_1_zyz_positive_b_v1_bs32_40k_20260914/040000/pretrained_model",
+  "model_used_for_semantic_extraction": false,
+  "task_description": "Pick up the blue block from the black table and place it on the left floor.",
+  "task_semantic_label": "move_blue_block_from_black_table_to_left_floor",
+  "episode_count": 30,
+  "event_grammar": [
+    "C1",
+    "O1"
+  ],
+  "events": {
+    "C1": {
+      "semantic_label": "grasp_blue_block_on_black_table",
+      "label_ko": "검은 테이블의 파란 블록 파지",
+      "gripper_change": "open_to_closed",
+      "manipulated_object": "blue_block",
+      "semantic_effect": "blue_block_held",
+      "confidence": "high",
+      "representative_position_mm": [
+        354.8314514160156,
+        6.450704336166382,
+        347.1959533691406
+      ]
+    },
+    "O1": {
+      "semantic_label": "release_blue_block_on_left_floor",
+      "label_ko": "왼쪽 바닥에 파란 블록 방출",
+      "gripper_change": "closed_to_open",
+      "manipulated_object": "blue_block",
+      "semantic_effect": "blue_block_on_left_floor",
+      "confidence": "high",
+      "representative_position_mm": [
+        361.98512268066406,
+        233.45416259765625,
+        294.75685119628906
+      ]
+    }
+  },
+  "hierarchy": {
+    "task": "move_blue_block_from_black_table_to_left_floor",
+    "subgoals": [
+      "acquire_blue_block_from_black_table",
+      "place_blue_block_on_left_floor",
+      "finish_task"
+    ]
+  },
+  "state_nodes": [
+    {
+      "node_id": "START",
+      "summary": "G: open\nBlock: black_table\nHeld: none",
+      "semantic_state": {
+        "gripper": "open",
+        "blue_block": "on_black_table",
+        "held_object": "none"
+      }
+    },
+    {
+      "node_id": "C1",
+      "summary": "G: closed\nBlock: held\nHeld: blue block",
+      "semantic_state": {
+        "gripper": "closed",
+        "blue_block": "held",
+        "held_object": "blue_block"
+      }
+    },
+    {
+      "node_id": "O1",
+      "summary": "G: open\nBlock: left_floor\nHeld: none",
+      "semantic_state": {
+        "gripper": "open",
+        "blue_block": "on_left_floor",
+        "held_object": "none"
+      }
+    },
+    {
+      "node_id": "TAIL",
+      "summary": "G: open\nState unchanged",
+      "semantic_state": {
+        "gripper": "open",
+        "blue_block": "on_left_floor",
+        "held_object": "none"
+      }
+    }
+  ],
+  "semantic_notes": [
+    "All 30 episodes share the audited C1-O1 gripper-event grammar.",
+    "TASK_DESCRIPTION explicitly identifies both the source and destination support surfaces.",
+    "S2 remains one lift-transport-align-place semantic span; no unobserved contact boundary before O1 is invented.",
+    "Semantic object roles come from TASK_DESCRIPTION, event order, and Cartesian motion; no image/frame averaging is used."
+  ],
+  "segments": [
+    {
+      "spec": {
+        "segment_id": "S1",
+        "parent_subgoal": "acquire_blue_block_from_black_table",
+        "semantic_label": "approach_blue_block_on_black_table",
+        "label_ko": "검은 테이블의 파란 블록으로 접근",
+        "start_anchor": "START",
+        "end_anchor": "C1",
+        "gripper_semantics": "open; closes at C1",
+        "manipulated_object": "blue_block",
+        "entry_state": {
+          "gripper": "open",
+          "blue_block": "on_black_table",
+          "held_object": "none"
+        },
+        "exit_state": {
+          "gripper": "closed",
+          "blue_block": "held",
+          "held_object": "blue_block"
+        },
+        "evidence": [
+          "TASK_DESCRIPTION",
+          "C1",
+          "TCP approach motion"
+        ],
+        "confidence": "high"
+      },
+      "path_length_mm": {
+        "median": 263.26011893062355,
+        "mean": 262.1813047649113,
+        "std": 40.25249529938617,
+        "min": 177.73319836901263,
+        "max": 340.4537617130184
+      },
+      "phase_residual_mm": {
+        "p90_mean": 32.439075437571915,
+        "p95_max": 46.63851179895711
+      }
+    },
+    {
+      "spec": {
+        "segment_id": "S2",
+        "parent_subgoal": "place_blue_block_on_left_floor",
+        "semantic_label": "lift_transport_and_align_blue_block_to_left_floor",
+        "label_ko": "파란 블록을 들어 왼쪽 바닥로 운반·정렬",
+        "start_anchor": "C1",
+        "end_anchor": "O1",
+        "gripper_semantics": "closed; opens at O1",
+        "manipulated_object": "blue_block",
+        "entry_state": {
+          "gripper": "closed",
+          "blue_block": "held",
+          "held_object": "blue_block"
+        },
+        "exit_state": {
+          "gripper": "open",
+          "blue_block": "on_left_floor",
+          "held_object": "none"
+        },
+        "evidence": [
+          "TASK_DESCRIPTION",
+          "C1-O1",
+          "TCP lift/transport motion"
+        ],
+        "confidence": "high"
+      },
+      "path_length_mm": {
+        "median": 527.78805906309,
+        "mean": 521.2696117847448,
+        "std": 32.779463105486386,
+        "min": 433.194760464809,
+        "max": 563.8502280648784
+      },
+      "phase_residual_mm": {
+        "p90_mean": 39.35456920867941,
+        "p95_max": 51.14248000298592
+      }
+    },
+    {
+      "spec": {
+        "segment_id": "S3",
+        "parent_subgoal": "finish_task",
+        "semantic_label": "retract_after_placing_blue_block_on_left_floor",
+        "label_ko": "왼쪽 바닥에 블록을 놓은 뒤 후퇴",
+        "start_anchor": "O1",
+        "end_anchor": "END",
+        "gripper_semantics": "open",
+        "manipulated_object": null,
+        "entry_state": {
+          "gripper": "open",
+          "blue_block": "on_left_floor",
+          "held_object": "none"
+        },
+        "exit_state": {
+          "gripper": "open",
+          "blue_block": "on_left_floor",
+          "held_object": "none"
+        },
+        "evidence": [
+          "O1",
+          "TCP post-release motion"
+        ],
+        "confidence": "medium"
+      },
+      "path_length_mm": {
+        "median": 387.0720685463938,
+        "mean": 381.2369894281864,
+        "std": 33.90268736958737,
+        "min": 293.0628676749102,
+        "max": 434.4096545883997
+      },
+      "phase_residual_mm": {
+        "p90_mean": 42.23251000309556,
+        "p95_max": 54.298435199190756
+      }
+    }
+  ],
+  "representative": {
+    "synthetic": "component median XYZ at each semantic phase",
+    "individual_episode_selected": false
+  },
+  "standardization": {
+    "axis": "per-segment Cartesian arc-length phase 0..1",
+    "coordinate_frame": "Doosan base",
+    "units": "mm",
+    "phase_points": 101,
+    "frame_number_average_used": false,
+    "image_pixel_average_used": false
+  },
+  "scope": {
+    "semantic_information_only": true,
+    "transition_fitness_included": false,
+    "spherical_boundaries_included": false,
+    "bridge_planning_included": false,
+    "robot_executable": false,
+    "original_dataset_modified": false,
+    "model_modified": false
+  }
+}
